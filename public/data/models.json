@@ -161030,7 +161030,7 @@
     "release_date": "2026-07-13",
     "hf_id": "SZLHOLDINGS/SZL-Forge-1.5B-ReceiptAgent",
     "provider": "SZLHOLDINGS",
-    "hf_downloads": 113,
+    "hf_downloads": 114,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -161085,7 +161085,7 @@
     "release_date": "2026-07-14",
     "hf_id": "SZLHOLDINGS/SZL-Khipu-1.5B",
     "provider": "SZLHOLDINGS",
-    "hf_downloads": 1180,
+    "hf_downloads": 1308,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -161356,7 +161356,7 @@
     "release_date": "2026-07-14",
     "hf_id": "SZLHOLDINGS/SZL-Khipu-1.5B",
     "provider": "SZLHOLDINGS",
-    "hf_downloads": 1180,
+    "hf_downloads": 1308,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -284586,6 +284586,116 @@
         "level": "FP16",
         "bpw": 16.0,
         "vram_mb": 2600,
+        "quality": 1.0
+      }
+    ],
+    "benchmarks": {
+      "humaneval": null,
+      "mmlu_pro": null,
+      "math": null,
+      "ifeval": null,
+      "bbh": null,
+      "mmmu": null,
+      "gpqa": null,
+      "musr": null,
+      "mbpp": null,
+      "bigcodebench": null,
+      "alpacaeval": null,
+      "mmbench": null
+    }
+  },
+  {
+    "id": "humanizer",
+    "name": "humanizer",
+    "family": "humanizer",
+    "params_b": 3.2,
+    "architecture": "dense",
+    "capabilities": [
+      "chat"
+    ],
+    "context_length": 131072,
+    "release_date": "2026-10-25",
+    "hf_id": "aksern/humanizer",
+    "provider": "aksern",
+    "hf_downloads": 1131,
+    "quantizations": [
+      {
+        "level": "Q4_K_M",
+        "bpw": 4.5,
+        "vram_mb": 1800,
+        "quality": 0.94
+      },
+      {
+        "level": "Q6_K",
+        "bpw": 6.5,
+        "vram_mb": 2600,
+        "quality": 0.97
+      },
+      {
+        "level": "Q8_0",
+        "bpw": 8.0,
+        "vram_mb": 3200,
+        "quality": 0.995
+      },
+      {
+        "level": "FP16",
+        "bpw": 16.0,
+        "vram_mb": 6400,
+        "quality": 1.0
+      }
+    ],
+    "benchmarks": {
+      "humaneval": null,
+      "mmlu_pro": null,
+      "math": null,
+      "ifeval": null,
+      "bbh": null,
+      "mmmu": null,
+      "gpqa": null,
+      "musr": null,
+      "mbpp": null,
+      "bigcodebench": null,
+      "alpacaeval": null,
+      "mmbench": null
+    }
+  },
+  {
+    "id": "teapot1",
+    "name": "teapot1",
+    "family": "teapot1",
+    "params_b": 0.2,
+    "architecture": "dense",
+    "capabilities": [
+      "chat"
+    ],
+    "context_length": 2048,
+    "release_date": "2026-11-28",
+    "hf_id": "teapotai/teapot1",
+    "provider": "teapotai",
+    "hf_downloads": 993,
+    "quantizations": [
+      {
+        "level": "Q4_K_M",
+        "bpw": 4.5,
+        "vram_mb": 112,
+        "quality": 0.94
+      },
+      {
+        "level": "Q6_K",
+        "bpw": 6.5,
+        "vram_mb": 162,
+        "quality": 0.97
+      },
+      {
+        "level": "Q8_0",
+        "bpw": 8.0,
+        "vram_mb": 200,
+        "quality": 0.995
+      },
+      {
+        "level": "FP16",
+        "bpw": 16.0,
+        "vram_mb": 400,
         "quality": 1.0
       }
     ],
