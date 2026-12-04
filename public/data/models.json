@@ -186,7 +186,7 @@
     "release_date": "2023-09-06",
     "hf_id": "baichuan-inc/Baichuan2-7B-Chat",
     "provider": "Baichuan AI",
-    "hf_downloads": 56141,
+    "hf_downloads": 56756,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -248,7 +248,7 @@
     "release_date": "2023-09-06",
     "hf_id": "baichuan-inc/Baichuan2-13B-Chat",
     "provider": "Baichuan AI",
-    "hf_downloads": 6986,
+    "hf_downloads": 7177,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -310,7 +310,7 @@
     "release_date": "2022-11-03",
     "hf_id": "bigscience/bloomz-7b1",
     "provider": "BigScience",
-    "hf_downloads": 1784,
+    "hf_downloads": 1804,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -372,7 +372,7 @@
     "release_date": "2022-07-06",
     "hf_id": "bigscience/bloom",
     "provider": "BigScience",
-    "hf_downloads": 6315,
+    "hf_downloads": 6442,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -428,7 +428,7 @@
     "release_date": "2023-06-25",
     "hf_id": "zai-org/chatglm2-6b",
     "provider": "Tsinghua/Zhipu AI",
-    "hf_downloads": 304316,
+    "hf_downloads": 308269,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -491,7 +491,7 @@
     "release_date": "2023-10-27",
     "hf_id": "zai-org/chatglm3-6b",
     "provider": "Tsinghua/Zhipu AI",
-    "hf_downloads": 39243,
+    "hf_downloads": 39812,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -607,7 +607,7 @@
     "release_date": "2024-03-11",
     "hf_id": "CohereLabs/c4ai-command-r-v01",
     "provider": "Cohere",
-    "hf_downloads": 136592,
+    "hf_downloads": 136651,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -656,7 +656,7 @@
     "release_date": "2024-04-03",
     "hf_id": "CohereLabs/c4ai-command-r-plus",
     "provider": "Cohere",
-    "hf_downloads": 175,
+    "hf_downloads": 176,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -813,7 +813,7 @@
       "alpacaeval": null,
       "mmbench": null
     },
-    "hf_downloads": 39933,
+    "hf_downloads": 40644,
     "gguf_sources": [
       {
         "repo": "TheBloke/deepseek-coder-1.3b-instruct-GGUF",
@@ -879,7 +879,7 @@
       "alpacaeval": null,
       "mmbench": null
     },
-    "hf_downloads": 54440,
+    "hf_downloads": 54773,
     "gguf_sources": [
       {
         "repo": "TheBloke/deepseek-coder-6.7B-instruct-GGUF",
@@ -1276,7 +1276,7 @@
       "alpacaeval": null,
       "mmbench": null
     },
-    "hf_downloads": 150901,
+    "hf_downloads": 152158,
     "gguf_sources": [],
     "active_params_b": 2.4
   },
@@ -1409,7 +1409,7 @@
       "alpacaeval": null,
       "mmbench": null
     },
-    "hf_downloads": 3673,
+    "hf_downloads": 3727,
     "gguf_sources": [
       {
         "repo": "TheBloke/deepseek-coder-33B-instruct-GGUF",
@@ -1545,7 +1545,7 @@
       "alpacaeval": null,
       "mmbench": null
     },
-    "hf_downloads": 31989,
+    "hf_downloads": 32807,
     "gguf_sources": [
       {
         "repo": "bartowski/DeepSeek-V2-Chat-GGUF",
@@ -2251,7 +2251,7 @@
     },
     "hf_id": "tiiuae/falcon-7b-instruct",
     "provider": "TII",
-    "hf_downloads": 62234,
+    "hf_downloads": 62867,
     "gguf_sources": []
   },
   {
@@ -2396,7 +2396,7 @@
     "release_date": "2024-05-15",
     "hf_id": "tiiuae/falcon-11B",
     "provider": "TII",
-    "hf_downloads": 5795,
+    "hf_downloads": 5901,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -2457,7 +2457,7 @@
     "release_date": "2023-05-25",
     "hf_id": "tiiuae/falcon-40b-instruct",
     "provider": "TII",
-    "hf_downloads": 3124,
+    "hf_downloads": 3157,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -2645,7 +2645,7 @@
     "release_date": "2024-04-09",
     "hf_id": "google/codegemma-2b",
     "provider": "Google",
-    "hf_downloads": 2146,
+    "hf_downloads": 2155,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -2906,7 +2906,7 @@
     "release_date": "2024-04-09",
     "hf_id": "google/codegemma-7b-it",
     "provider": "Google",
-    "hf_downloads": 1437,
+    "hf_downloads": 1447,
     "ollama_base": "codegemma:7b",
     "quantizations": [
       {
@@ -3358,7 +3358,7 @@
     },
     "hf_id": "zai-org/glm-4-9b-chat",
     "provider": "Zhipu AI",
-    "hf_downloads": 38977,
+    "hf_downloads": 39499,
     "gguf_sources": []
   },
   {
@@ -3374,7 +3374,7 @@
     "release_date": "2019-02-14",
     "hf_id": "openai-community/gpt2",
     "provider": "OpenAI",
-    "hf_downloads": 30883591,
+    "hf_downloads": 31472145,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -3435,7 +3435,7 @@
     "release_date": "2019-02-14",
     "hf_id": "openai-community/gpt2-medium",
     "provider": "OpenAI",
-    "hf_downloads": 164904,
+    "hf_downloads": 168304,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -3496,7 +3496,7 @@
     "release_date": "2019-02-14",
     "hf_id": "openai-community/gpt2-large",
     "provider": "OpenAI",
-    "hf_downloads": 1397652,
+    "hf_downloads": 1433323,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -3551,7 +3551,7 @@
     "release_date": "2019-11-05",
     "hf_id": "openai-community/gpt2-xl",
     "provider": "OpenAI",
-    "hf_downloads": 62869,
+    "hf_downloads": 63447,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -3854,7 +3854,7 @@
     "release_date": "2024-01-17",
     "hf_id": "internlm/internlm2-chat-1_8b",
     "provider": "Shanghai AI Lab",
-    "hf_downloads": 5856,
+    "hf_downloads": 5963,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -4040,7 +4040,7 @@
     "release_date": "2024-01-17",
     "hf_id": "internlm/internlm2-chat-20b",
     "provider": "Shanghai AI Lab",
-    "hf_downloads": 22461,
+    "hf_downloads": 22834,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -4272,7 +4272,7 @@
       "alpacaeval": null,
       "mmbench": null
     },
-    "hf_downloads": 917585,
+    "hf_downloads": 930901,
     "gguf_sources": [
       {
         "repo": "TheBloke/TinyLlama-1.1B-Chat-v1.0-GGUF",
@@ -4338,7 +4338,7 @@
       "alpacaeval": null,
       "mmbench": null
     },
-    "hf_downloads": 917585,
+    "hf_downloads": 930901,
     "gguf_sources": [
       {
         "repo": "TheBloke/TinyLlama-1.1B-Chat-v1.0-GGUF",
@@ -4519,7 +4519,7 @@
       "alpacaeval": null,
       "mmbench": null
     },
-    "hf_downloads": 2366,
+    "hf_downloads": 2367,
     "gguf_sources": [
       {
         "repo": "TheBloke/CodeLlama-7B-Instruct-GGUF",
@@ -4585,7 +4585,7 @@
       "alpacaeval": null,
       "mmbench": null
     },
-    "hf_downloads": 80022,
+    "hf_downloads": 82057,
     "gguf_sources": [
       {
         "repo": "TheBloke/Llama-2-7B-Chat-GGUF",
@@ -4651,7 +4651,7 @@
       "alpacaeval": null,
       "mmbench": null
     },
-    "hf_downloads": 2366,
+    "hf_downloads": 2367,
     "gguf_sources": [
       {
         "repo": "TheBloke/CodeLlama-7B-Instruct-GGUF",
@@ -4717,7 +4717,7 @@
       "alpacaeval": null,
       "mmbench": null
     },
-    "hf_downloads": 53583,
+    "hf_downloads": 55972,
     "gguf_sources": [
       {
         "repo": "TheBloke/vicuna-7B-v1.5-GGUF",
@@ -4738,7 +4738,7 @@
     "release_date": "2023-02-24",
     "hf_id": "huggyllama/llama-7b",
     "provider": "Meta",
-    "hf_downloads": 75088,
+    "hf_downloads": 76174,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -4867,7 +4867,7 @@
     "release_date": "2024-04-20",
     "hf_id": "dphn/dolphin-2.9-llama3-8b",
     "provider": "dphn",
-    "hf_downloads": 2818,
+    "hf_downloads": 2878,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -4922,7 +4922,7 @@
     "release_date": "2024-04-18",
     "hf_id": "meta-llama/Meta-Llama-3-8B-Instruct",
     "provider": "Meta",
-    "hf_downloads": 528559,
+    "hf_downloads": 535407,
     "ollama_base": "llama3:8b",
     "quantizations": [
       {
@@ -5100,7 +5100,7 @@
       "alpacaeval": null,
       "mmbench": null
     },
-    "hf_downloads": 377,
+    "hf_downloads": 378,
     "gguf_sources": [
       {
         "repo": "TheBloke/CodeLlama-13B-Instruct-GGUF",
@@ -5166,7 +5166,7 @@
       "alpacaeval": null,
       "mmbench": null
     },
-    "hf_downloads": 139189,
+    "hf_downloads": 140238,
     "gguf_sources": [
       {
         "repo": "TheBloke/Llama-2-13B-chat-GGUF",
@@ -5232,7 +5232,7 @@
       "alpacaeval": null,
       "mmbench": null
     },
-    "hf_downloads": 377,
+    "hf_downloads": 378,
     "gguf_sources": [
       {
         "repo": "TheBloke/CodeLlama-13B-Instruct-GGUF",
@@ -5298,7 +5298,7 @@
       "alpacaeval": null,
       "mmbench": null
     },
-    "hf_downloads": 7128,
+    "hf_downloads": 7239,
     "gguf_sources": [
       {
         "repo": "TheBloke/vicuna-13B-v1.5-GGUF",
@@ -5319,7 +5319,7 @@
     "release_date": "2023-02-24",
     "hf_id": "huggyllama/llama-13b",
     "provider": "Meta",
-    "hf_downloads": 1768,
+    "hf_downloads": 1789,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -5425,7 +5425,7 @@
       "alpacaeval": null,
       "mmbench": null
     },
-    "hf_downloads": 732,
+    "hf_downloads": 743,
     "gguf_sources": [
       {
         "repo": "TheBloke/vicuna-33B-v1.3-GGUF",
@@ -5446,7 +5446,7 @@
     "release_date": "2023-02-24",
     "hf_id": "huggyllama/llama-30b",
     "provider": "Meta",
-    "hf_downloads": 1140,
+    "hf_downloads": 1155,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -5552,7 +5552,7 @@
       "alpacaeval": null,
       "mmbench": null
     },
-    "hf_downloads": 266,
+    "hf_downloads": 267,
     "gguf_sources": [
       {
         "repo": "TheBloke/CodeLlama-34B-Instruct-GGUF",
@@ -5618,7 +5618,7 @@
       "alpacaeval": null,
       "mmbench": null
     },
-    "hf_downloads": 266,
+    "hf_downloads": 267,
     "gguf_sources": [
       {
         "repo": "TheBloke/CodeLlama-34B-Instruct-GGUF",
@@ -5639,7 +5639,7 @@
     "release_date": "2023-02-24",
     "hf_id": "huggyllama/llama-65b",
     "provider": "Meta",
-    "hf_downloads": 1364,
+    "hf_downloads": 1380,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -5745,7 +5745,7 @@
       "alpacaeval": null,
       "mmbench": null
     },
-    "hf_downloads": 2217,
+    "hf_downloads": 2240,
     "gguf_sources": [
       {
         "repo": "TheBloke/Llama-2-70B-Chat-GGUF",
@@ -5811,7 +5811,7 @@
       "alpacaeval": null,
       "mmbench": null
     },
-    "hf_downloads": 161,
+    "hf_downloads": 162,
     "gguf_sources": [
       {
         "repo": "bartowski/CodeLlama-70B-Instruct-GGUF",
@@ -6032,7 +6032,7 @@
     "release_date": "2024-04-18",
     "hf_id": "meta-llama/Meta-Llama-3-70B-Instruct",
     "provider": "Meta",
-    "hf_downloads": 51551,
+    "hf_downloads": 51936,
     "ollama_base": "llama3:70b",
     "quantizations": [
       {
@@ -6363,7 +6363,7 @@
     "release_date": "2023-10-05",
     "hf_id": "llava-hf/llava-1.5-7b-hf",
     "provider": "LLaVA",
-    "hf_downloads": 719402,
+    "hf_downloads": 729936,
     "ollama_base": "llava:7b",
     "quantizations": [
       {
@@ -6430,7 +6430,7 @@
     "release_date": "2024-01-30",
     "hf_id": "llava-hf/llava-v1.6-mistral-7b-hf",
     "provider": "LLaVA",
-    "hf_downloads": 139762,
+    "hf_downloads": 140859,
     "ollama_base": "llava:7b-v1.6",
     "quantizations": [
       {
@@ -6497,7 +6497,7 @@
     "release_date": "2023-10-05",
     "hf_id": "llava-hf/llava-1.5-13b-hf",
     "provider": "LLaVA",
-    "hf_downloads": 21597,
+    "hf_downloads": 21636,
     "ollama_base": "llava:13b",
     "quantizations": [
       {
@@ -6564,7 +6564,7 @@
     "release_date": "2024-01-30",
     "hf_id": "llava-hf/llava-v1.6-34b-hf",
     "provider": "LLaVA",
-    "hf_downloads": 2087,
+    "hf_downloads": 2108,
     "ollama_base": "llava:34b",
     "quantizations": [
       {
@@ -6743,7 +6743,7 @@
     },
     "hf_id": "mistralai/Mistral-7B-Instruct-v0.3",
     "provider": "Mistral",
-    "hf_downloads": 1654258,
+    "hf_downloads": 1688217,
     "gguf_sources": []
   },
   {
@@ -6821,7 +6821,7 @@
     "release_date": "2023-09-27",
     "hf_id": "mistralai/Mistral-7B-Instruct-v0.1",
     "provider": "Mistral AI",
-    "hf_downloads": 148814,
+    "hf_downloads": 150024,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -7137,7 +7137,7 @@
     "release_date": "2024-05-29",
     "hf_id": "mistralai/Codestral-22B-v0.1",
     "provider": "Mistral AI",
-    "hf_downloads": 3595,
+    "hf_downloads": 3649,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -7511,7 +7511,7 @@
     },
     "hf_id": "mistralai/Mixtral-8x7B-Instruct-v0.1",
     "provider": "Mistral",
-    "hf_downloads": 292919,
+    "hf_downloads": 297781,
     "gguf_sources": [],
     "active_params_b": 13
   },
@@ -7574,7 +7574,7 @@
       "alpacaeval": null,
       "mmbench": null
     },
-    "hf_downloads": 20995,
+    "hf_downloads": 21186,
     "gguf_sources": [],
     "active_params_b": 13
   },
@@ -7637,7 +7637,7 @@
       "alpacaeval": null,
       "mmbench": null
     },
-    "hf_downloads": 20995,
+    "hf_downloads": 21186,
     "gguf_sources": [],
     "active_params_b": 13
   },
@@ -7700,7 +7700,7 @@
       "alpacaeval": null,
       "mmbench": null
     },
-    "hf_downloads": 9429,
+    "hf_downloads": 9588,
     "gguf_sources": [],
     "active_params_b": 13
   },
@@ -7889,7 +7889,7 @@
     },
     "hf_id": "mistralai/Mixtral-8x22B-Instruct-v0.1",
     "provider": "Mistral AI",
-    "hf_downloads": 31620,
+    "hf_downloads": 31933,
     "gguf_sources": [],
     "active_params_b": 39
   },
@@ -7970,7 +7970,7 @@
     "release_date": "2024-03-05",
     "hf_id": "vikhyatk/moondream2",
     "provider": "Moondream",
-    "hf_downloads": 2219895,
+    "hf_downloads": 2240991,
     "ollama_base": "moondream",
     "quantizations": [
       {
@@ -8278,7 +8278,7 @@
     "release_date": "2024-06-14",
     "hf_id": "nvidia/Nemotron-4-340B-Instruct",
     "provider": "NVIDIA",
-    "hf_downloads": 495,
+    "hf_downloads": 501,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -8333,7 +8333,7 @@
     "release_date": "2022-05-03",
     "hf_id": "facebook/opt-1.3b",
     "provider": "Meta",
-    "hf_downloads": 49771,
+    "hf_downloads": 50369,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -8394,7 +8394,7 @@
     "release_date": "2022-05-03",
     "hf_id": "facebook/opt-2.7b",
     "provider": "Meta",
-    "hf_downloads": 18221,
+    "hf_downloads": 18508,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -8455,7 +8455,7 @@
     "release_date": "2022-05-03",
     "hf_id": "facebook/opt-6.7b",
     "provider": "Meta",
-    "hf_downloads": 24830,
+    "hf_downloads": 25257,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -8516,7 +8516,7 @@
     "release_date": "2022-05-03",
     "hf_id": "facebook/opt-13b",
     "provider": "Meta",
-    "hf_downloads": 6421,
+    "hf_downloads": 6597,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -8577,7 +8577,7 @@
     "release_date": "2022-05-03",
     "hf_id": "facebook/opt-30b",
     "provider": "Meta",
-    "hf_downloads": 1961,
+    "hf_downloads": 1981,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -8632,7 +8632,7 @@
     "release_date": "2022-05-03",
     "hf_id": "facebook/opt-66b",
     "provider": "Meta",
-    "hf_downloads": 4767,
+    "hf_downloads": 4796,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -8732,7 +8732,7 @@
       "alpacaeval": null,
       "mmbench": null
     },
-    "hf_downloads": 12040,
+    "hf_downloads": 12236,
     "gguf_sources": [
       {
         "repo": "TheBloke/openchat-3.5-0106-GGUF",
@@ -8799,7 +8799,7 @@
       "alpacaeval": null,
       "mmbench": null
     },
-    "hf_downloads": 871,
+    "hf_downloads": 887,
     "gguf_sources": []
   },
   {
@@ -8860,7 +8860,7 @@
       "alpacaeval": null,
       "mmbench": null
     },
-    "hf_downloads": 15594,
+    "hf_downloads": 15842,
     "gguf_sources": []
   },
   {
@@ -8921,7 +8921,7 @@
       "alpacaeval": null,
       "mmbench": null
     },
-    "hf_downloads": 633,
+    "hf_downloads": 640,
     "gguf_sources": []
   },
   {
@@ -9049,7 +9049,7 @@
       "alpacaeval": null,
       "mmbench": null
     },
-    "hf_downloads": 56621,
+    "hf_downloads": 57317,
     "gguf_sources": []
   },
   {
@@ -9065,7 +9065,7 @@
     "release_date": "2023-11-01",
     "hf_id": "teknium/OpenHermes-2.5-Mistral-7B",
     "provider": "Teknium",
-    "hf_downloads": 3515,
+    "hf_downloads": 3573,
     "ollama_base": "openhermes",
     "quantizations": [
       {
@@ -9176,7 +9176,7 @@
       "alpacaeval": null,
       "mmbench": null
     },
-    "hf_downloads": 1264,
+    "hf_downloads": 1295,
     "gguf_sources": []
   },
   {
@@ -9237,7 +9237,7 @@
       "alpacaeval": null,
       "mmbench": null
     },
-    "hf_downloads": 35247,
+    "hf_downloads": 36023,
     "gguf_sources": [
       {
         "repo": "TheBloke/SOLAR-10.7B-Instruct-v1.0-GGUF",
@@ -9304,7 +9304,7 @@
       "alpacaeval": null,
       "mmbench": null
     },
-    "hf_downloads": 1125,
+    "hf_downloads": 1141,
     "gguf_sources": []
   },
   {
@@ -9382,7 +9382,7 @@
     "release_date": "2024-02-01",
     "hf_id": "NousResearch/Nous-Hermes-2-Yi-34B",
     "provider": "Nous Research",
-    "hf_downloads": 9730,
+    "hf_downloads": 9891,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -9443,7 +9443,7 @@
     "release_date": "2023-08-27",
     "hf_id": "Phind/Phind-CodeLlama-34B-v2",
     "provider": "Phind",
-    "hf_downloads": 757,
+    "hf_downloads": 778,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -9504,7 +9504,7 @@
     "release_date": "2023-12-01",
     "hf_id": "NousResearch/Nous-Capybara-34B",
     "provider": "Nous Research",
-    "hf_downloads": 1073,
+    "hf_downloads": 1415,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -9610,7 +9610,7 @@
       "alpacaeval": null,
       "mmbench": null
     },
-    "hf_downloads": 8817,
+    "hf_downloads": 8987,
     "gguf_sources": []
   },
   {
@@ -9672,7 +9672,7 @@
       "alpacaeval": null,
       "mmbench": null
     },
-    "hf_downloads": 72981,
+    "hf_downloads": 73833,
     "gguf_sources": []
   },
   {
@@ -9735,7 +9735,7 @@
       "alpacaeval": null,
       "mmbench": null
     },
-    "hf_downloads": 190051,
+    "hf_downloads": 192337,
     "gguf_sources": [
       {
         "repo": "TheBloke/phi-2-GGUF",
@@ -9801,7 +9801,7 @@
     },
     "hf_id": "microsoft/Phi-3-mini-4k-instruct",
     "provider": "Microsoft",
-    "hf_downloads": 304180,
+    "hf_downloads": 307933,
     "gguf_sources": [
       {
         "repo": "bartowski/phi-3-mini-4k-instruct-GGUF",
@@ -10329,7 +10329,7 @@
       "alpacaeval": null,
       "mmbench": null
     },
-    "hf_downloads": 41703,
+    "hf_downloads": 42391,
     "gguf_sources": []
   },
   {
@@ -10911,7 +10911,7 @@
       "alpacaeval": null,
       "mmbench": null
     },
-    "hf_downloads": 105925,
+    "hf_downloads": 108155,
     "gguf_sources": []
   },
   {
@@ -11228,7 +11228,7 @@
       "alpacaeval": null,
       "mmbench": null
     },
-    "hf_downloads": 15396,
+    "hf_downloads": 15652,
     "gguf_sources": []
   },
   {
@@ -11423,7 +11423,7 @@
       "alpacaeval": null,
       "mmbench": null
     },
-    "hf_downloads": 11464,
+    "hf_downloads": 11578,
     "gguf_sources": [
       {
         "repo": "bartowski/Qwen1.5-7B-Chat-GGUF",
@@ -12165,7 +12165,7 @@
       "alpacaeval": null,
       "mmbench": null
     },
-    "hf_downloads": 11949,
+    "hf_downloads": 12138,
     "gguf_sources": [
       {
         "repo": "bartowski/Qwen1.5-14B-Chat-GGUF",
@@ -12574,7 +12574,7 @@
       "alpacaeval": null,
       "mmbench": null
     },
-    "hf_downloads": 13533,
+    "hf_downloads": 13729,
     "gguf_sources": [
       {
         "repo": "bartowski/Qwen1.5-32B-Chat-GGUF",
@@ -13059,7 +13059,7 @@
       "alpacaeval": null,
       "mmbench": null
     },
-    "hf_downloads": 11464,
+    "hf_downloads": 11657,
     "gguf_sources": [
       {
         "repo": "bartowski/Qwen1.5-72B-Chat-GGUF",
@@ -13391,7 +13391,7 @@
       "alpacaeval": null,
       "mmbench": null
     },
-    "hf_downloads": 2550,
+    "hf_downloads": 2605,
     "gguf_sources": []
   },
   {
@@ -13826,7 +13826,7 @@
     },
     "hf_id": "stabilityai/stablelm-2-1_6b-chat",
     "provider": "Stability AI",
-    "hf_downloads": 1551,
+    "hf_downloads": 1569,
     "gguf_sources": []
   },
   {
@@ -13842,7 +13842,7 @@
     "release_date": "2023-11-03",
     "hf_id": "stabilityai/stablelm-zephyr-3b",
     "provider": "Stability AI",
-    "hf_downloads": 15735,
+    "hf_downloads": 15875,
     "ollama_base": "stablelm-zephyr:3b",
     "quantizations": [
       {
@@ -13908,7 +13908,7 @@
     "release_date": "2024-03-22",
     "hf_id": "stabilityai/stablelm-2-12b-chat",
     "provider": "Stability AI",
-    "hf_downloads": 588,
+    "hf_downloads": 600,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -14014,7 +14014,7 @@
       "alpacaeval": null,
       "mmbench": null
     },
-    "hf_downloads": 35422,
+    "hf_downloads": 35731,
     "gguf_sources": [
       {
         "repo": "bartowski/starcoder2-3b-GGUF",
@@ -14081,7 +14081,7 @@
     },
     "hf_id": "bigcode/starcoder2-7b",
     "provider": "BigCode",
-    "hf_downloads": 14229,
+    "hf_downloads": 14384,
     "gguf_sources": []
   },
   {
@@ -14143,7 +14143,7 @@
     },
     "hf_id": "bigcode/starcoder2-7b",
     "provider": "BigCode",
-    "hf_downloads": 14229,
+    "hf_downloads": 14384,
     "gguf_sources": []
   },
   {
@@ -14204,7 +14204,7 @@
       "alpacaeval": null,
       "mmbench": null
     },
-    "hf_downloads": 8181,
+    "hf_downloads": 8271,
     "gguf_sources": [
       {
         "repo": "bartowski/starcoder2-15b-GGUF",
@@ -14347,7 +14347,7 @@
     "release_date": "2023-08-26",
     "hf_id": "WizardLMTeam/WizardCoder-Python-13B-V1.0",
     "provider": "Microsoft",
-    "hf_downloads": 183,
+    "hf_downloads": 185,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -14408,7 +14408,7 @@
     "release_date": "2023-08-26",
     "hf_id": "WizardLMTeam/WizardCoder-Python-34B-V1.0",
     "provider": "Microsoft",
-    "hf_downloads": 408,
+    "hf_downloads": 414,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -14530,7 +14530,7 @@
     "release_date": "2023-07-03",
     "hf_id": "WizardLMTeam/WizardLM-13B-V1.2",
     "provider": "Microsoft",
-    "hf_downloads": 707,
+    "hf_downloads": 718,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -14591,7 +14591,7 @@
     "release_date": "2023-08-11",
     "hf_id": "WizardLMTeam/WizardLM-70B-V1.0",
     "provider": "Microsoft",
-    "hf_downloads": 21427,
+    "hf_downloads": 21571,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -14758,7 +14758,7 @@
     },
     "hf_id": "01-ai/Yi-6B-Chat",
     "provider": "01.ai",
-    "hf_downloads": 34295,
+    "hf_downloads": 34641,
     "gguf_sources": []
   },
   {
@@ -14826,7 +14826,7 @@
     },
     "hf_id": "01-ai/Yi-1.5-6B-Chat",
     "provider": "01.AI",
-    "hf_downloads": 6605,
+    "hf_downloads": 6735,
     "gguf_sources": []
   },
   {
@@ -14887,7 +14887,7 @@
     },
     "hf_id": "01-ai/Yi-6B-Chat",
     "provider": "01.ai",
-    "hf_downloads": 34295,
+    "hf_downloads": 34641,
     "gguf_sources": []
   },
   {
@@ -14955,7 +14955,7 @@
     },
     "hf_id": "01-ai/Yi-1.5-9B-Chat",
     "provider": "01.AI",
-    "hf_downloads": 17906,
+    "hf_downloads": 18203,
     "gguf_sources": []
   },
   {
@@ -15089,7 +15089,7 @@
     },
     "hf_id": "01-ai/Yi-1.5-9B-Chat",
     "provider": "01.AI",
-    "hf_downloads": 17906,
+    "hf_downloads": 18203,
     "gguf_sources": []
   },
   {
@@ -15150,7 +15150,7 @@
       "alpacaeval": null,
       "mmbench": null
     },
-    "hf_downloads": 33917,
+    "hf_downloads": 34321,
     "gguf_sources": [
       {
         "repo": "TheBloke/Yi-34B-Chat-GGUF",
@@ -15171,7 +15171,7 @@
     "release_date": "2024-05-13",
     "hf_id": "01-ai/Yi-1.5-34B-Chat",
     "provider": "01.AI",
-    "hf_downloads": 18089,
+    "hf_downloads": 18382,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -15338,7 +15338,7 @@
     },
     "hf_id": "HuggingFaceH4/zephyr-7b-beta",
     "provider": "HuggingFace",
-    "hf_downloads": 50015,
+    "hf_downloads": 51313,
     "gguf_sources": []
   },
   {
@@ -15400,7 +15400,7 @@
     },
     "hf_id": "liuhaotian/llava-v1.6-mistral-7b",
     "provider": "LLaVA Team",
-    "hf_downloads": 7423,
+    "hf_downloads": 7513,
     "gguf_sources": [
       {
         "repo": "mys/ggml_llava-v1.6-mistral-7b",
@@ -15467,7 +15467,7 @@
     },
     "hf_id": "liuhaotian/llava-v1.6-vicuna-13b",
     "provider": "LLaVA Team",
-    "hf_downloads": 715,
+    "hf_downloads": 716,
     "gguf_sources": [
       {
         "repo": "mys/ggml_llava-v1.6-vicuna-13b",
@@ -15861,7 +15861,7 @@
     },
     "hf_id": "nomic-ai/nomic-embed-text-v1.5",
     "provider": "Nomic AI",
-    "hf_downloads": 10319575,
+    "hf_downloads": 10433600,
     "gguf_sources": []
   },
   {
@@ -16023,7 +16023,7 @@
     },
     "hf_id": "Snowflake/snowflake-arctic-embed-l",
     "provider": "Snowflake",
-    "hf_downloads": 304131,
+    "hf_downloads": 304486,
     "gguf_sources": []
   },
   {
@@ -16917,7 +16917,7 @@
     },
     "hf_id": "01-ai/Yi-1.5-6B-Chat",
     "provider": "01.AI",
-    "hf_downloads": 6605,
+    "hf_downloads": 6735,
     "gguf_sources": []
   },
   {
@@ -16985,7 +16985,7 @@
     },
     "hf_id": "01-ai/Yi-1.5-9B-Chat",
     "provider": "01.AI",
-    "hf_downloads": 17906,
+    "hf_downloads": 18203,
     "gguf_sources": []
   },
   {
@@ -17395,7 +17395,7 @@
     },
     "hf_id": "zai-org/glm-4-9b-chat",
     "provider": "Zhipu AI",
-    "hf_downloads": 38977,
+    "hf_downloads": 39499,
     "gguf_sources": []
   },
   {
@@ -18008,7 +18008,7 @@
     },
     "hf_id": "mistralai/Mistral-7B-Instruct-v0.3",
     "provider": "Mistral",
-    "hf_downloads": 1654258,
+    "hf_downloads": 1688217,
     "gguf_sources": []
   },
   {
@@ -18213,7 +18213,7 @@
     },
     "hf_id": "deepseek-ai/deepseek-coder-7b-base-v1.5",
     "provider": "DeepSeek",
-    "hf_downloads": 1304,
+    "hf_downloads": 1339,
     "gguf_sources": []
   },
   {
@@ -18281,7 +18281,7 @@
     },
     "hf_id": "mistralai/Mixtral-8x7B-Instruct-v0.1",
     "provider": "Mistral",
-    "hf_downloads": 292919,
+    "hf_downloads": 297781,
     "gguf_sources": [],
     "active_params_b": 13
   },
@@ -19452,7 +19452,7 @@
     "release_date": "2022-03-02",
     "hf_id": "distilbert/distilgpt2",
     "provider": "distilbert",
-    "hf_downloads": 1317695,
+    "hf_downloads": 1373591,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -19507,7 +19507,7 @@
     "release_date": "2022-03-02",
     "hf_id": "openai-community/openai-gpt",
     "provider": "OpenAI",
-    "hf_downloads": 44512,
+    "hf_downloads": 45218,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -19562,7 +19562,7 @@
     "release_date": "2022-03-02",
     "hf_id": "EleutherAI/gpt-neo-125m",
     "provider": "EleutherAI",
-    "hf_downloads": 172405,
+    "hf_downloads": 173355,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -19617,7 +19617,7 @@
     "release_date": "2022-03-02",
     "hf_id": "Vamsi/T5_Paraphrase_Paws",
     "provider": "Vamsi",
-    "hf_downloads": 63572,
+    "hf_downloads": 64717,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -19672,7 +19672,7 @@
     "release_date": "2022-03-02",
     "hf_id": "facebook/xglm-564M",
     "provider": "facebook",
-    "hf_downloads": 7784,
+    "hf_downloads": 7919,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -19727,7 +19727,7 @@
     "release_date": "2022-03-02",
     "hf_id": "EleutherAI/gpt-neo-2.7B",
     "provider": "EleutherAI",
-    "hf_downloads": 11867,
+    "hf_downloads": 12016,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -19782,7 +19782,7 @@
     "release_date": "2022-03-02",
     "hf_id": "EleutherAI/gpt-j-6b",
     "provider": "EleutherAI",
-    "hf_downloads": 72181,
+    "hf_downloads": 73922,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -19837,7 +19837,7 @@
     "release_date": "2022-04-07",
     "hf_id": "EleutherAI/gpt-neox-20b",
     "provider": "EleutherAI",
-    "hf_downloads": 232657,
+    "hf_downloads": 236977,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -19893,7 +19893,7 @@
     "release_date": "2022-04-11",
     "hf_id": "Salesforce/codegen-350M-mono",
     "provider": "Salesforce",
-    "hf_downloads": 20822,
+    "hf_downloads": 21110,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -19948,7 +19948,7 @@
     "release_date": "2022-05-11",
     "hf_id": "facebook/opt-125m",
     "provider": "facebook",
-    "hf_downloads": 5204355,
+    "hf_downloads": 5278580,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -20003,7 +20003,7 @@
     "release_date": "2022-05-11",
     "hf_id": "facebook/opt-350m",
     "provider": "facebook",
-    "hf_downloads": 180417,
+    "hf_downloads": 184123,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -20058,7 +20058,7 @@
     "release_date": "2022-05-19",
     "hf_id": "bigscience/bloom-560m",
     "provider": "bigscience",
-    "hf_downloads": 441982,
+    "hf_downloads": 448867,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -20113,7 +20113,7 @@
     "release_date": "2022-08-29",
     "hf_id": "abeja/gpt-neox-japanese-2.7b",
     "provider": "abeja",
-    "hf_downloads": 2981,
+    "hf_downloads": 3057,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -20168,7 +20168,7 @@
     "release_date": "2022-08-31",
     "hf_id": "rinna/japanese-gpt-neox-small",
     "provider": "rinna",
-    "hf_downloads": 633694,
+    "hf_downloads": 644305,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -20223,7 +20223,7 @@
     "release_date": "2022-09-17",
     "hf_id": "Gustavosta/MagicPrompt-Stable-Diffusion",
     "provider": "Gustavosta",
-    "hf_downloads": 6309,
+    "hf_downloads": 6406,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -20278,7 +20278,7 @@
     "release_date": "2022-09-17",
     "hf_id": "bigscience/bloomz",
     "provider": "bigscience",
-    "hf_downloads": 980,
+    "hf_downloads": 997,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -20327,7 +20327,7 @@
     "release_date": "2022-10-08",
     "hf_id": "bigscience/bloomz-560m",
     "provider": "bigscience",
-    "hf_downloads": 787575,
+    "hf_downloads": 802044,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -20437,7 +20437,7 @@
     "release_date": "2023-01-07",
     "hf_id": "PygmalionAI/pygmalion-6b",
     "provider": "PygmalionAI",
-    "hf_downloads": 714,
+    "hf_downloads": 726,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -20492,7 +20492,7 @@
     "release_date": "2023-02-08",
     "hf_id": "EleutherAI/pythia-160m",
     "provider": "EleutherAI",
-    "hf_downloads": 1260852,
+    "hf_downloads": 1267763,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -20547,7 +20547,7 @@
     "release_date": "2023-02-08",
     "hf_id": "EleutherAI/pythia-160m-deduped",
     "provider": "EleutherAI",
-    "hf_downloads": 68488,
+    "hf_downloads": 69366,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -20602,7 +20602,7 @@
     "release_date": "2023-02-09",
     "hf_id": "EleutherAI/pythia-1.4b",
     "provider": "EleutherAI",
-    "hf_downloads": 72321,
+    "hf_downloads": 72785,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -20657,7 +20657,7 @@
     "release_date": "2023-02-13",
     "hf_id": "EleutherAI/pythia-70m-deduped",
     "provider": "EleutherAI",
-    "hf_downloads": 590174,
+    "hf_downloads": 598719,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -20712,7 +20712,7 @@
     "release_date": "2023-02-13",
     "hf_id": "EleutherAI/pythia-410m",
     "provider": "EleutherAI",
-    "hf_downloads": 147070,
+    "hf_downloads": 148519,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -20767,7 +20767,7 @@
     "release_date": "2023-03-03",
     "hf_id": "togethercomputer/GPT-NeoXT-Chat-Base-20B",
     "provider": "togethercomputer",
-    "hf_downloads": 348,
+    "hf_downloads": 350,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -20877,7 +20877,7 @@
     "release_date": "2023-04-03",
     "hf_id": "OpenAssistant/oasst-sft-4-pythia-12b-epoch-3.5",
     "provider": "OpenAssistant",
-    "hf_downloads": 995,
+    "hf_downloads": 1006,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -20932,7 +20932,7 @@
     "release_date": "2023-04-03",
     "hf_id": "lmsys/vicuna-13b-delta-v0",
     "provider": "lmsys",
-    "hf_downloads": 744,
+    "hf_downloads": 753,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -20987,7 +20987,7 @@
     "release_date": "2023-04-08",
     "hf_id": "yahma/llama-7b-hf",
     "provider": "yahma",
-    "hf_downloads": 3368,
+    "hf_downloads": 3394,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -21042,7 +21042,7 @@
     "release_date": "2023-04-12",
     "hf_id": "lmsys/vicuna-13b-delta-v1.1",
     "provider": "lmsys",
-    "hf_downloads": 164,
+    "hf_downloads": 165,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -21097,7 +21097,7 @@
     "release_date": "2023-04-19",
     "hf_id": "stabilityai/stablelm-tuned-alpha-7b",
     "provider": "Stability AI",
-    "hf_downloads": 1085,
+    "hf_downloads": 1100,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -21152,7 +21152,7 @@
     "release_date": "2023-04-24",
     "hf_id": "tiiuae/falcon-7b",
     "provider": "TII",
-    "hf_downloads": 128564,
+    "hf_downloads": 130282,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -21208,7 +21208,7 @@
     "release_date": "2023-04-24",
     "hf_id": "bigcode/starcoder",
     "provider": "BigCode",
-    "hf_downloads": 7190,
+    "hf_downloads": 7391,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -21319,7 +21319,7 @@
     "release_date": "2023-04-28",
     "hf_id": "replit/replit-code-v1-3b",
     "provider": "replit",
-    "hf_downloads": 2188,
+    "hf_downloads": 2246,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -21374,7 +21374,7 @@
     "release_date": "2023-05-10",
     "hf_id": "sambanovasystems/BLOOMChat-176B-v1",
     "provider": "sambanovasystems",
-    "hf_downloads": 190,
+    "hf_downloads": 191,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -21424,7 +21424,7 @@
     "release_date": "2023-05-15",
     "hf_id": "cyberagent/open-calm-3b",
     "provider": "cyberagent",
-    "hf_downloads": 697,
+    "hf_downloads": 708,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -21479,7 +21479,7 @@
     "release_date": "2023-05-24",
     "hf_id": "tiiuae/falcon-40b",
     "provider": "TII",
-    "hf_downloads": 12684,
+    "hf_downloads": 12947,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -21528,7 +21528,7 @@
     "release_date": "2023-06-03",
     "hf_id": "NousResearch/Nous-Hermes-13b",
     "provider": "NousResearch",
-    "hf_downloads": 812,
+    "hf_downloads": 830,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -21583,7 +21583,7 @@
     "release_date": "2023-06-13",
     "hf_id": "baichuan-inc/Baichuan-7B",
     "provider": "baichuan-inc",
-    "hf_downloads": 44076,
+    "hf_downloads": 44569,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -21639,7 +21639,7 @@
     "release_date": "2023-06-14",
     "hf_id": "WizardLMTeam/WizardCoder-15B-V1.0",
     "provider": "WizardLMTeam",
-    "hf_downloads": 1045,
+    "hf_downloads": 1062,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -21694,7 +21694,7 @@
     "release_date": "2023-06-15",
     "hf_id": "openlm-research/open_llama_13b",
     "provider": "openlm-research",
-    "hf_downloads": 898,
+    "hf_downloads": 913,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -21749,7 +21749,7 @@
     "release_date": "2023-07-08",
     "hf_id": "baichuan-inc/Baichuan-13B-Chat",
     "provider": "baichuan-inc",
-    "hf_downloads": 6223,
+    "hf_downloads": 6410,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -21963,7 +21963,7 @@
     "release_date": "2023-07-11",
     "hf_id": "meta-llama/Llama-2-70b-hf",
     "provider": "Meta",
-    "hf_downloads": 14570,
+    "hf_downloads": 14653,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -22012,7 +22012,7 @@
     "release_date": "2023-07-13",
     "hf_id": "meta-llama/Llama-2-7b-hf",
     "provider": "Meta",
-    "hf_downloads": 164996,
+    "hf_downloads": 167844,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -22067,7 +22067,7 @@
     "release_date": "2023-07-13",
     "hf_id": "meta-llama/Llama-2-13b-hf",
     "provider": "Meta",
-    "hf_downloads": 11472,
+    "hf_downloads": 12355,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -22171,7 +22171,7 @@
     "release_date": "2023-07-18",
     "hf_id": "NousResearch/Llama-2-7b-hf",
     "provider": "NousResearch",
-    "hf_downloads": 93798,
+    "hf_downloads": 95006,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -22226,7 +22226,7 @@
     "release_date": "2023-07-19",
     "hf_id": "JackFram/llama-68m",
     "provider": "JackFram",
-    "hf_downloads": 48267,
+    "hf_downloads": 49186,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -22281,7 +22281,7 @@
     "release_date": "2023-07-26",
     "hf_id": "togethercomputer/LLaMA-2-7B-32K",
     "provider": "togethercomputer",
-    "hf_downloads": 3487,
+    "hf_downloads": 3531,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -22336,7 +22336,7 @@
     "release_date": "2023-08-03",
     "hf_id": "Qwen/Qwen-7B-Chat",
     "provider": "Alibaba",
-    "hf_downloads": 61786,
+    "hf_downloads": 62490,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -22391,7 +22391,7 @@
     "release_date": "2023-08-03",
     "hf_id": "Qwen/Qwen-7B",
     "provider": "Alibaba",
-    "hf_downloads": 34257,
+    "hf_downloads": 34430,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -22446,7 +22446,7 @@
     "release_date": "2023-08-10",
     "hf_id": "Gryphe/MythoMax-L2-13b",
     "provider": "Gryphe",
-    "hf_downloads": 3072,
+    "hf_downloads": 3099,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -22502,7 +22502,7 @@
     "release_date": "2023-08-24",
     "hf_id": "codellama/CodeLlama-7b-Instruct-hf",
     "provider": "Meta",
-    "hf_downloads": 16018,
+    "hf_downloads": 16216,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -22558,7 +22558,7 @@
     "release_date": "2023-08-24",
     "hf_id": "codellama/CodeLlama-7b-hf",
     "provider": "Meta",
-    "hf_downloads": 84426,
+    "hf_downloads": 85770,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -22614,7 +22614,7 @@
     "release_date": "2023-08-24",
     "hf_id": "codellama/CodeLlama-34b-Instruct-hf",
     "provider": "Meta",
-    "hf_downloads": 22906,
+    "hf_downloads": 23129,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -22712,7 +22712,7 @@
     "release_date": "2023-09-20",
     "hf_id": "mistralai/Mistral-7B-v0.1",
     "provider": "Mistral AI",
-    "hf_downloads": 306261,
+    "hf_downloads": 307918,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -22767,7 +22767,7 @@
     "release_date": "2023-09-24",
     "hf_id": "Qwen/Qwen-14B-Chat",
     "provider": "Alibaba",
-    "hf_downloads": 5028,
+    "hf_downloads": 5065,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -22822,7 +22822,7 @@
     "release_date": "2023-09-29",
     "hf_id": "Open-Orca/Mistral-7B-OpenOrca",
     "provider": "Open-Orca",
-    "hf_downloads": 467,
+    "hf_downloads": 471,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -22877,7 +22877,7 @@
     "release_date": "2023-10-09",
     "hf_id": "HuggingFaceH4/zephyr-7b-alpha",
     "provider": "HuggingFace",
-    "hf_downloads": 8196,
+    "hf_downloads": 8273,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -22987,7 +22987,7 @@
     "release_date": "2023-10-31",
     "hf_id": "NousResearch/Yarn-Mistral-7b-128k",
     "provider": "NousResearch",
-    "hf_downloads": 583,
+    "hf_downloads": 594,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -23042,7 +23042,7 @@
     "release_date": "2023-11-01",
     "hf_id": "01-ai/Yi-6B",
     "provider": "01.AI",
-    "hf_downloads": 17577,
+    "hf_downloads": 17872,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -23097,7 +23097,7 @@
     "release_date": "2023-11-01",
     "hf_id": "01-ai/Yi-34B",
     "provider": "01.AI",
-    "hf_downloads": 14487,
+    "hf_downloads": 14765,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -23146,7 +23146,7 @@
     "release_date": "2023-11-14",
     "hf_id": "Intel/neural-chat-7b-v3-1",
     "provider": "Intel",
-    "hf_downloads": 474,
+    "hf_downloads": 479,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -23201,7 +23201,7 @@
     "release_date": "2023-11-25",
     "hf_id": "berkeley-nest/Starling-LM-7B-alpha",
     "provider": "berkeley-nest",
-    "hf_downloads": 2033,
+    "hf_downloads": 2074,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -23256,7 +23256,7 @@
     "release_date": "2023-11-26",
     "hf_id": "Qwen/Qwen-72B",
     "provider": "Alibaba",
-    "hf_downloads": 1967,
+    "hf_downloads": 2000,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -23305,7 +23305,7 @@
     "release_date": "2023-11-29",
     "hf_id": "deepseek-ai/deepseek-llm-7b-chat",
     "provider": "DeepSeek",
-    "hf_downloads": 16694,
+    "hf_downloads": 16900,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -23415,7 +23415,7 @@
     "release_date": "2023-12-11",
     "hf_id": "mistralai/Mistral-7B-Instruct-v0.2",
     "provider": "Mistral AI",
-    "hf_downloads": 861257,
+    "hf_downloads": 874254,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -23470,7 +23470,7 @@
     "release_date": "2023-12-14",
     "hf_id": "dphn/dolphin-2.5-mixtral-8x7b",
     "provider": "dphn",
-    "hf_downloads": 1534,
+    "hf_downloads": 1564,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -23520,7 +23520,7 @@
     "release_date": "2023-12-17",
     "hf_id": "WhiteRabbitNeo/WhiteRabbitNeo-13B-v1",
     "provider": "WhiteRabbitNeo",
-    "hf_downloads": 704,
+    "hf_downloads": 710,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -23575,7 +23575,7 @@
     "release_date": "2023-12-29",
     "hf_id": "mtgv/MobileLLaMA-1.4B-Chat",
     "provider": "mtgv",
-    "hf_downloads": 467,
+    "hf_downloads": 475,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -23630,7 +23630,7 @@
     "release_date": "2024-01-05",
     "hf_id": "NousResearch/Genstruct-7B",
     "provider": "NousResearch",
-    "hf_downloads": 496,
+    "hf_downloads": 505,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -23685,7 +23685,7 @@
     "release_date": "2024-01-09",
     "hf_id": "allenai/OLMo-7B",
     "provider": "Allen Institute",
-    "hf_downloads": 3172,
+    "hf_downloads": 3201,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -23740,7 +23740,7 @@
     "release_date": "2024-01-20",
     "hf_id": "vikhyatk/moondream1",
     "provider": "vikhyatk",
-    "hf_downloads": 11482,
+    "hf_downloads": 11730,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -23795,7 +23795,7 @@
     "release_date": "2024-01-22",
     "hf_id": "Qwen/Qwen1.5-7B",
     "provider": "Alibaba",
-    "hf_downloads": 97209,
+    "hf_downloads": 98393,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -23850,7 +23850,7 @@
     "release_date": "2024-02-02",
     "hf_id": "abacusai/Smaug-72B-v0.1",
     "provider": "abacusai",
-    "hf_downloads": 9429,
+    "hf_downloads": 9579,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -23899,7 +23899,7 @@
     "release_date": "2024-02-03",
     "hf_id": "cais/HarmBench-Llama-2-13b-cls",
     "provider": "cais",
-    "hf_downloads": 60723,
+    "hf_downloads": 61148,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -23954,7 +23954,7 @@
     "release_date": "2024-02-14",
     "hf_id": "BioMistral/BioMistral-7B",
     "provider": "BioMistral",
-    "hf_downloads": 5948,
+    "hf_downloads": 6002,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -24009,7 +24009,7 @@
     "release_date": "2024-02-29",
     "hf_id": "Qwen/Qwen1.5-MoE-A2.7B",
     "provider": "Alibaba",
-    "hf_downloads": 40365,
+    "hf_downloads": 41146,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -24065,7 +24065,7 @@
     "release_date": "2024-03-06",
     "hf_id": "state-spaces/mamba-130m-hf",
     "provider": "state-spaces",
-    "hf_downloads": 45687,
+    "hf_downloads": 46678,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -24120,7 +24120,7 @@
     "release_date": "2024-03-11",
     "hf_id": "NousResearch/Hermes-2-Pro-Mistral-7B",
     "provider": "NousResearch",
-    "hf_downloads": 2860,
+    "hf_downloads": 2885,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -24175,7 +24175,7 @@
     "release_date": "2024-03-16",
     "hf_id": "NexaAI/Octopus-v2",
     "provider": "NexaAI",
-    "hf_downloads": 648,
+    "hf_downloads": 658,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -24230,7 +24230,7 @@
     "release_date": "2024-04-10",
     "hf_id": "mistral-community/Mixtral-8x22B-v0.1",
     "provider": "mistral-community",
-    "hf_downloads": 357,
+    "hf_downloads": 366,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -24280,7 +24280,7 @@
     "release_date": "2024-04-12",
     "hf_id": "apple/OpenELM-1_1B-Instruct",
     "provider": "apple",
-    "hf_downloads": 525,
+    "hf_downloads": 535,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -24335,7 +24335,7 @@
     "release_date": "2024-04-16",
     "hf_id": "alpindale/WizardLM-2-8x22B",
     "provider": "alpindale",
-    "hf_downloads": 11203,
+    "hf_downloads": 11386,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -24385,7 +24385,7 @@
     "release_date": "2024-04-17",
     "hf_id": "meta-llama/Meta-Llama-3-8B",
     "provider": "Meta",
-    "hf_downloads": 113657,
+    "hf_downloads": 117267,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -24440,7 +24440,7 @@
     "release_date": "2024-04-17",
     "hf_id": "meta-llama/Meta-Llama-3-70B",
     "provider": "Meta",
-    "hf_downloads": 105625,
+    "hf_downloads": 106449,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -24489,7 +24489,7 @@
     "release_date": "2024-04-18",
     "hf_id": "IlyaGusev/saiga_llama3_8b",
     "provider": "IlyaGusev",
-    "hf_downloads": 419122,
+    "hf_downloads": 425821,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -24544,7 +24544,7 @@
     "release_date": "2024-04-20",
     "hf_id": "dphn/dolphin-2.9-llama3-8b",
     "provider": "dphn",
-    "hf_downloads": 2818,
+    "hf_downloads": 2878,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -24599,7 +24599,7 @@
     "release_date": "2024-04-21",
     "hf_id": "shenzhi-wang/Llama3-8B-Chinese-Chat",
     "provider": "shenzhi-wang",
-    "hf_downloads": 9606,
+    "hf_downloads": 9768,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -24654,7 +24654,7 @@
     "release_date": "2024-04-24",
     "hf_id": "TitanML/tiny-mixtral",
     "provider": "TitanML",
-    "hf_downloads": 2984,
+    "hf_downloads": 3089,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -24710,7 +24710,7 @@
     "release_date": "2024-04-24",
     "hf_id": "aaditya/Llama3-OpenBioLLM-70B",
     "provider": "aaditya",
-    "hf_downloads": 853,
+    "hf_downloads": 861,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -24759,7 +24759,7 @@
     "release_date": "2024-04-25",
     "hf_id": "MLP-KTLim/llama-3-Korean-Bllossom-8B",
     "provider": "MLP-KTLim",
-    "hf_downloads": 1305,
+    "hf_downloads": 1317,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -24814,7 +24814,7 @@
     "release_date": "2024-04-28",
     "hf_id": "nvidia/Llama3-ChatQA-1.5-8B",
     "provider": "NVIDIA",
-    "hf_downloads": 14065,
+    "hf_downloads": 14294,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -24869,7 +24869,7 @@
     "release_date": "2024-04-29",
     "hf_id": "gradientai/Llama-3-8B-Instruct-Gradient-1048k",
     "provider": "gradientai",
-    "hf_downloads": 9991,
+    "hf_downloads": 10154,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -24924,7 +24924,7 @@
     "release_date": "2024-04-30",
     "hf_id": "NousResearch/Hermes-2-Pro-Llama-3-8B",
     "provider": "NousResearch",
-    "hf_downloads": 3512,
+    "hf_downloads": 3568,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -24979,7 +24979,7 @@
     "release_date": "2024-05-15",
     "hf_id": "deepseek-ai/DeepSeek-V2-Lite",
     "provider": "DeepSeek",
-    "hf_downloads": 105776,
+    "hf_downloads": 107029,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -25034,7 +25034,7 @@
     "release_date": "2024-05-18",
     "hf_id": "dphn/dolphin-2.9.1-yi-1.5-34b",
     "provider": "dphn",
-    "hf_downloads": 4836278,
+    "hf_downloads": 4912104,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -25084,7 +25084,7 @@
     "release_date": "2024-05-19",
     "hf_id": "CohereLabs/aya-23-8B",
     "provider": "Cohere",
-    "hf_downloads": 5313,
+    "hf_downloads": 5314,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -25139,7 +25139,7 @@
     "release_date": "2024-05-28",
     "hf_id": "Qwen/Qwen2-72B-Instruct",
     "provider": "Alibaba",
-    "hf_downloads": 23779,
+    "hf_downloads": 24177,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -25188,7 +25188,7 @@
     "release_date": "2024-05-31",
     "hf_id": "Qwen/Qwen2-0.5B",
     "provider": "Alibaba",
-    "hf_downloads": 148819,
+    "hf_downloads": 151131,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -25243,7 +25243,7 @@
     "release_date": "2024-05-31",
     "hf_id": "Qwen/Qwen2-1.5B",
     "provider": "Alibaba",
-    "hf_downloads": 91612,
+    "hf_downloads": 93296,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -25298,7 +25298,7 @@
     "release_date": "2024-06-03",
     "hf_id": "Qwen/Qwen2-0.5B-Instruct",
     "provider": "Alibaba",
-    "hf_downloads": 183573,
+    "hf_downloads": 185797,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -25353,7 +25353,7 @@
     "release_date": "2024-06-03",
     "hf_id": "Qwen/Qwen2-1.5B-Instruct",
     "provider": "Alibaba",
-    "hf_downloads": 71593,
+    "hf_downloads": 72406,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -25408,7 +25408,7 @@
     "release_date": "2024-06-04",
     "hf_id": "Qwen/Qwen2-7B-Instruct",
     "provider": "Alibaba",
-    "hf_downloads": 246299,
+    "hf_downloads": 248277,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -25463,7 +25463,7 @@
     "release_date": "2024-06-05",
     "hf_id": "Sao10K/L3-8B-Stheno-v3.2",
     "provider": "Sao10K",
-    "hf_downloads": 3931,
+    "hf_downloads": 3966,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -25519,7 +25519,7 @@
     "release_date": "2024-06-14",
     "hf_id": "deepseek-ai/DeepSeek-Coder-V2-Lite-Instruct",
     "provider": "DeepSeek",
-    "hf_downloads": 78118,
+    "hf_downloads": 79008,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -25575,7 +25575,7 @@
     "release_date": "2024-06-14",
     "hf_id": "deepseek-ai/DeepSeek-Coder-V2-Instruct",
     "provider": "DeepSeek",
-    "hf_downloads": 3879,
+    "hf_downloads": 3940,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -25624,7 +25624,7 @@
     "release_date": "2024-06-24",
     "hf_id": "google/gemma-2-9b",
     "provider": "Google",
-    "hf_downloads": 18059,
+    "hf_downloads": 18259,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -35592,7 +35592,7 @@
     "release_date": "2022-03-02",
     "hf_id": "sentence-transformers/all-mpnet-base-v2",
     "provider": "Sentence Transformers",
-    "hf_downloads": 17624235,
+    "hf_downloads": 17958533,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -35647,7 +35647,7 @@
     "release_date": "2022-03-02",
     "hf_id": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
     "provider": "Sentence Transformers",
-    "hf_downloads": 24048949,
+    "hf_downloads": 24402388,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -35702,7 +35702,7 @@
     "release_date": "2022-03-02",
     "hf_id": "sentence-transformers/multi-qa-mpnet-base-dot-v1",
     "provider": "Sentence Transformers",
-    "hf_downloads": 1274654,
+    "hf_downloads": 1293484,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -35757,7 +35757,7 @@
     "release_date": "2022-03-02",
     "hf_id": "sentence-transformers/paraphrase-mpnet-base-v2",
     "provider": "Sentence Transformers",
-    "hf_downloads": 2092586,
+    "hf_downloads": 2120545,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -35812,7 +35812,7 @@
     "release_date": "2022-03-02",
     "hf_id": "sentence-transformers/distiluse-base-multilingual-cased-v1",
     "provider": "Sentence Transformers",
-    "hf_downloads": 1732936,
+    "hf_downloads": 1763292,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -35867,7 +35867,7 @@
     "release_date": "2022-03-02",
     "hf_id": "sentence-transformers/all-distilroberta-v1",
     "provider": "Sentence Transformers",
-    "hf_downloads": 335022,
+    "hf_downloads": 338414,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -35922,7 +35922,7 @@
     "release_date": "2022-03-02",
     "hf_id": "sentence-transformers/distiluse-base-multilingual-cased-v2",
     "provider": "Sentence Transformers",
-    "hf_downloads": 954824,
+    "hf_downloads": 967287,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -35977,7 +35977,7 @@
     "release_date": "2022-03-02",
     "hf_id": "VoVanPhuc/sup-SimCSE-VietNamese-phobert-base",
     "provider": "VoVanPhuc",
-    "hf_downloads": 532051,
+    "hf_downloads": 535580,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -36032,7 +36032,7 @@
     "release_date": "2022-03-02",
     "hf_id": "sentence-transformers/msmarco-bert-base-dot-v5",
     "provider": "Sentence Transformers",
-    "hf_downloads": 528230,
+    "hf_downloads": 535000,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -36087,7 +36087,7 @@
     "release_date": "2022-03-02",
     "hf_id": "shibing624/text2vec-base-chinese",
     "provider": "shibing624",
-    "hf_downloads": 579096,
+    "hf_downloads": 587060,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -36142,7 +36142,7 @@
     "release_date": "2022-03-02",
     "hf_id": "sentence-transformers/multi-qa-mpnet-base-cos-v1",
     "provider": "Sentence Transformers",
-    "hf_downloads": 132044,
+    "hf_downloads": 133295,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -36197,7 +36197,7 @@
     "release_date": "2022-03-02",
     "hf_id": "sentence-transformers/stsb-roberta-base",
     "provider": "Sentence Transformers",
-    "hf_downloads": 673,
+    "hf_downloads": 680,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -36252,7 +36252,7 @@
     "release_date": "2022-03-02",
     "hf_id": "hiiamsid/sentence_similarity_spanish_es",
     "provider": "hiiamsid",
-    "hf_downloads": 143796,
+    "hf_downloads": 149142,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -36307,7 +36307,7 @@
     "release_date": "2022-03-02",
     "hf_id": "sentence-transformers/bert-base-nli-mean-tokens",
     "provider": "Sentence Transformers",
-    "hf_downloads": 285976,
+    "hf_downloads": 291819,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -36362,7 +36362,7 @@
     "release_date": "2022-03-02",
     "hf_id": "sentence-transformers/nli-mpnet-base-v2",
     "provider": "Sentence Transformers",
-    "hf_downloads": 589444,
+    "hf_downloads": 591181,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -36417,7 +36417,7 @@
     "release_date": "2022-03-02",
     "hf_id": "sentence-transformers/sentence-t5-base",
     "provider": "Sentence Transformers",
-    "hf_downloads": 135767,
+    "hf_downloads": 137960,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -36472,7 +36472,7 @@
     "release_date": "2022-03-02",
     "hf_id": "sentence-transformers/msmarco-distilbert-base-v4",
     "provider": "Sentence Transformers",
-    "hf_downloads": 75856,
+    "hf_downloads": 76366,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -36527,7 +36527,7 @@
     "release_date": "2022-03-02",
     "hf_id": "sentence-transformers/gtr-t5-base",
     "provider": "Sentence Transformers",
-    "hf_downloads": 13349,
+    "hf_downloads": 13523,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -36582,7 +36582,7 @@
     "release_date": "2022-03-02",
     "hf_id": "emrecan/bert-base-turkish-cased-mean-nli-stsb-tr",
     "provider": "emrecan",
-    "hf_downloads": 362944,
+    "hf_downloads": 368662,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -36637,7 +36637,7 @@
     "release_date": "2022-03-02",
     "hf_id": "sentence-transformers/clip-ViT-B-32-multilingual-v1",
     "provider": "Sentence Transformers",
-    "hf_downloads": 90535,
+    "hf_downloads": 91533,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -36692,7 +36692,7 @@
     "release_date": "2022-03-02",
     "hf_id": "sentence-transformers/paraphrase-distilroberta-base-v1",
     "provider": "Sentence Transformers",
-    "hf_downloads": 34231,
+    "hf_downloads": 34601,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -36747,7 +36747,7 @@
     "release_date": "2022-03-02",
     "hf_id": "sentence-transformers/msmarco-distilbert-base-tas-b",
     "provider": "Sentence Transformers",
-    "hf_downloads": 480217,
+    "hf_downloads": 483284,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -36802,7 +36802,7 @@
     "release_date": "2022-03-02",
     "hf_id": "sentence-transformers/stsb-roberta-base-v2",
     "provider": "Sentence Transformers",
-    "hf_downloads": 3886,
+    "hf_downloads": 3911,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -36857,7 +36857,7 @@
     "release_date": "2022-03-02",
     "hf_id": "sentence-transformers/multi-qa-distilbert-dot-v1",
     "provider": "Sentence Transformers",
-    "hf_downloads": 65416,
+    "hf_downloads": 66490,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -36912,7 +36912,7 @@
     "release_date": "2022-03-02",
     "hf_id": "sentence-transformers/msmarco-distilbert-cos-v5",
     "provider": "Sentence Transformers",
-    "hf_downloads": 73468,
+    "hf_downloads": 74615,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -36967,7 +36967,7 @@
     "release_date": "2022-03-02",
     "hf_id": "sentence-transformers/distilbert-base-nli-stsb-mean-tokens",
     "provider": "Sentence Transformers",
-    "hf_downloads": 154880,
+    "hf_downloads": 155648,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -37022,7 +37022,7 @@
     "release_date": "2022-03-02",
     "hf_id": "sentence-transformers/allenai-specter",
     "provider": "Sentence Transformers",
-    "hf_downloads": 130243,
+    "hf_downloads": 132848,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -37077,7 +37077,7 @@
     "release_date": "2022-03-02",
     "hf_id": "facebook/bart-base",
     "provider": "facebook",
-    "hf_downloads": 231934,
+    "hf_downloads": 236614,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -37132,7 +37132,7 @@
     "release_date": "2022-03-02",
     "hf_id": "cambridgeltl/SapBERT-from-PubMedBERT-fulltext-mean-token",
     "provider": "cambridgeltl",
-    "hf_downloads": 4944,
+    "hf_downloads": 5062,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -37187,7 +37187,7 @@
     "release_date": "2022-03-02",
     "hf_id": "sentence-transformers/distilbert-base-nli-mean-tokens",
     "provider": "Sentence Transformers",
-    "hf_downloads": 66568,
+    "hf_downloads": 68055,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -37242,7 +37242,7 @@
     "release_date": "2022-03-02",
     "hf_id": "cambridgeltl/SapBERT-from-PubMedBERT-fulltext",
     "provider": "cambridgeltl",
-    "hf_downloads": 1383239,
+    "hf_downloads": 1405618,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -37297,7 +37297,7 @@
     "release_date": "2022-03-02",
     "hf_id": "sonoisa/sentence-bert-base-ja-mean-tokens",
     "provider": "sonoisa",
-    "hf_downloads": 10921,
+    "hf_downloads": 11078,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -37352,7 +37352,7 @@
     "release_date": "2022-03-02",
     "hf_id": "malteos/scincl",
     "provider": "malteos",
-    "hf_downloads": 4612,
+    "hf_downloads": 4696,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -37407,7 +37407,7 @@
     "release_date": "2022-03-02",
     "hf_id": "sonoisa/sentence-bert-base-ja-mean-tokens-v2",
     "provider": "sonoisa",
-    "hf_downloads": 35391,
+    "hf_downloads": 36072,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -37462,7 +37462,7 @@
     "release_date": "2022-03-02",
     "hf_id": "distilbert/distilbert-base-uncased-finetuned-sst-2-english",
     "provider": "distilbert",
-    "hf_downloads": 3174097,
+    "hf_downloads": 3258737,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -37517,7 +37517,7 @@
     "release_date": "2022-03-02",
     "hf_id": "openai-community/roberta-base-openai-detector",
     "provider": "OpenAI",
-    "hf_downloads": 164342,
+    "hf_downloads": 166681,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -37572,7 +37572,7 @@
     "release_date": "2022-03-02",
     "hf_id": "bhadresh-savani/distilbert-base-uncased-emotion",
     "provider": "bhadresh-savani",
-    "hf_downloads": 47465,
+    "hf_downloads": 47559,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -37627,7 +37627,7 @@
     "release_date": "2022-03-02",
     "hf_id": "pysentimiento/robertuito-sentiment-analysis",
     "provider": "pysentimiento",
-    "hf_downloads": 496125,
+    "hf_downloads": 499398,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -37682,7 +37682,7 @@
     "release_date": "2022-03-02",
     "hf_id": "unitary/toxic-bert",
     "provider": "unitary",
-    "hf_downloads": 85573,
+    "hf_downloads": 86883,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -37737,7 +37737,7 @@
     "release_date": "2022-03-02",
     "hf_id": "mrm8488/distilroberta-finetuned-financial-news-sentiment-analysis",
     "provider": "mrm8488",
-    "hf_downloads": 83533,
+    "hf_downloads": 84460,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -37792,7 +37792,7 @@
     "release_date": "2022-03-02",
     "hf_id": "oliverguhr/german-sentiment-bert",
     "provider": "oliverguhr",
-    "hf_downloads": 314280,
+    "hf_downloads": 316402,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -37847,7 +37847,7 @@
     "release_date": "2022-03-02",
     "hf_id": "joeddav/distilbert-base-uncased-go-emotions-student",
     "provider": "joeddav",
-    "hf_downloads": 1731,
+    "hf_downloads": 1777,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -37902,7 +37902,7 @@
     "release_date": "2022-03-02",
     "hf_id": "w11wo/indonesian-roberta-base-sentiment-classifier",
     "provider": "w11wo",
-    "hf_downloads": 41313,
+    "hf_downloads": 42030,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -37957,7 +37957,7 @@
     "release_date": "2022-03-02",
     "hf_id": "madhurjindal/autonlp-Gibberish-Detector-492513457",
     "provider": "madhurjindal",
-    "hf_downloads": 44181,
+    "hf_downloads": 45866,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -38013,7 +38013,7 @@
     "release_date": "2022-03-02",
     "hf_id": "nlptown/bert-base-multilingual-uncased-sentiment",
     "provider": "nlptown",
-    "hf_downloads": 481529,
+    "hf_downloads": 486853,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -38068,7 +38068,7 @@
     "release_date": "2022-03-02",
     "hf_id": "blanchefort/rubert-base-cased-sentiment-rusentiment",
     "provider": "blanchefort",
-    "hf_downloads": 5742,
+    "hf_downloads": 5782,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -38123,7 +38123,7 @@
     "release_date": "2022-03-02",
     "hf_id": "blanchefort/rubert-base-cased-sentiment",
     "provider": "blanchefort",
-    "hf_downloads": 19823,
+    "hf_downloads": 20028,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -38178,7 +38178,7 @@
     "release_date": "2022-03-02",
     "hf_id": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
     "provider": "Sentence Transformers",
-    "hf_downloads": 9168352,
+    "hf_downloads": 9305216,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -38233,7 +38233,7 @@
     "release_date": "2022-03-02",
     "hf_id": "dangvantuan/sentence-camembert-large",
     "provider": "dangvantuan",
-    "hf_downloads": 28668,
+    "hf_downloads": 29121,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -38288,7 +38288,7 @@
     "release_date": "2022-03-02",
     "hf_id": "sentence-transformers/stsb-xlm-r-multilingual",
     "provider": "Sentence Transformers",
-    "hf_downloads": 37727,
+    "hf_downloads": 37965,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -38343,7 +38343,7 @@
     "release_date": "2022-03-02",
     "hf_id": "sentence-transformers/paraphrase-xlm-r-multilingual-v1",
     "provider": "Sentence Transformers",
-    "hf_downloads": 175510,
+    "hf_downloads": 175768,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -38398,7 +38398,7 @@
     "release_date": "2022-03-02",
     "hf_id": "sentence-transformers/gtr-t5-large",
     "provider": "Sentence Transformers",
-    "hf_downloads": 3000,
+    "hf_downloads": 3022,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -38453,7 +38453,7 @@
     "release_date": "2022-03-02",
     "hf_id": "cambridgeltl/SapBERT-UMLS-2020AB-all-lang-from-XLMR",
     "provider": "cambridgeltl",
-    "hf_downloads": 216618,
+    "hf_downloads": 220025,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -38508,7 +38508,7 @@
     "release_date": "2022-03-02",
     "hf_id": "papluca/xlm-roberta-base-language-detection",
     "provider": "papluca",
-    "hf_downloads": 108910,
+    "hf_downloads": 110338,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -38563,7 +38563,7 @@
     "release_date": "2022-03-02",
     "hf_id": "sentence-transformers/all-roberta-large-v1",
     "provider": "Sentence Transformers",
-    "hf_downloads": 590128,
+    "hf_downloads": 600313,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -38618,7 +38618,7 @@
     "release_date": "2022-03-02",
     "hf_id": "ai-forever/sbert_large_nlu_ru",
     "provider": "ai-forever",
-    "hf_downloads": 8796,
+    "hf_downloads": 8889,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -38673,7 +38673,7 @@
     "release_date": "2022-03-02",
     "hf_id": "FacebookAI/roberta-large-mnli",
     "provider": "FacebookAI",
-    "hf_downloads": 196270,
+    "hf_downloads": 200666,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -38728,7 +38728,7 @@
     "release_date": "2022-03-02",
     "hf_id": "sentence-transformers/LaBSE",
     "provider": "Sentence Transformers",
-    "hf_downloads": 1000887,
+    "hf_downloads": 1015453,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -38783,7 +38783,7 @@
     "release_date": "2022-03-11",
     "hf_id": "dangvantuan/sentence-camembert-base",
     "provider": "dangvantuan",
-    "hf_downloads": 29395,
+    "hf_downloads": 29973,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -38838,7 +38838,7 @@
     "release_date": "2022-04-27",
     "hf_id": "rinna/japanese-clip-vit-b-16",
     "provider": "rinna",
-    "hf_downloads": 39082,
+    "hf_downloads": 39653,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -38893,7 +38893,7 @@
     "release_date": "2022-06-09",
     "hf_id": "TimKond/S-PubMedBert-MedQuAD",
     "provider": "TimKond",
-    "hf_downloads": 422904,
+    "hf_downloads": 430052,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -38948,7 +38948,7 @@
     "release_date": "2022-06-10",
     "hf_id": "facebook/roberta-hate-speech-dynabench-r4-target",
     "provider": "facebook",
-    "hf_downloads": 49222,
+    "hf_downloads": 49627,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -39003,7 +39003,7 @@
     "release_date": "2022-06-20",
     "hf_id": "ElKulako/cryptobert",
     "provider": "ElKulako",
-    "hf_downloads": 237415,
+    "hf_downloads": 240967,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -39058,7 +39058,7 @@
     "release_date": "2022-09-29",
     "hf_id": "SCUT-DLVCLab/lilt-roberta-en-base",
     "provider": "SCUT-DLVCLab",
-    "hf_downloads": 23867,
+    "hf_downloads": 24097,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -39113,7 +39113,7 @@
     "release_date": "2022-11-08",
     "hf_id": "NbAiLab/nb-sbert-base",
     "provider": "NbAiLab",
-    "hf_downloads": 18606,
+    "hf_downloads": 19176,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -39168,7 +39168,7 @@
     "release_date": "2022-11-17",
     "hf_id": "aari1995/German_Semantic_STS_V2",
     "provider": "aari1995",
-    "hf_downloads": 57263,
+    "hf_downloads": 57348,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -39223,7 +39223,7 @@
     "release_date": "2022-12-26",
     "hf_id": "intfloat/e5-base",
     "provider": "Microsoft",
-    "hf_downloads": 589753,
+    "hf_downloads": 593719,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -39278,7 +39278,7 @@
     "release_date": "2023-04-12",
     "hf_id": "jitesh/emotion-english",
     "provider": "jitesh",
-    "hf_downloads": 207312,
+    "hf_downloads": 210642,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -39334,7 +39334,7 @@
     "release_date": "2023-05-05",
     "hf_id": "lxyuan/distilbert-base-multilingual-cased-sentiments-student",
     "provider": "lxyuan",
-    "hf_downloads": 1044807,
+    "hf_downloads": 1074416,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -39389,7 +39389,7 @@
     "release_date": "2023-05-19",
     "hf_id": "intfloat/multilingual-e5-base",
     "provider": "Microsoft",
-    "hf_downloads": 4933855,
+    "hf_downloads": 5006910,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -39444,7 +39444,7 @@
     "release_date": "2023-05-19",
     "hf_id": "intfloat/e5-large-v2",
     "provider": "Microsoft",
-    "hf_downloads": 780894,
+    "hf_downloads": 789147,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -39499,7 +39499,7 @@
     "release_date": "2023-06-15",
     "hf_id": "facebook/encodec_32khz",
     "provider": "facebook",
-    "hf_downloads": 29816,
+    "hf_downloads": 30019,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -39554,7 +39554,7 @@
     "release_date": "2023-06-19",
     "hf_id": "shibing624/text2vec-base-chinese-paraphrase",
     "provider": "shibing624",
-    "hf_downloads": 21244,
+    "hf_downloads": 21466,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -39609,7 +39609,7 @@
     "release_date": "2023-06-22",
     "hf_id": "shibing624/text2vec-base-multilingual",
     "provider": "shibing624",
-    "hf_downloads": 1004,
+    "hf_downloads": 1017,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -39664,7 +39664,7 @@
     "release_date": "2023-06-23",
     "hf_id": "E-MIMIC/inclusively-classification",
     "provider": "E-MIMIC",
-    "hf_downloads": 295195,
+    "hf_downloads": 300112,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -39719,7 +39719,7 @@
     "release_date": "2023-06-30",
     "hf_id": "intfloat/multilingual-e5-small",
     "provider": "Microsoft",
-    "hf_downloads": 10248320,
+    "hf_downloads": 10413715,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -39774,7 +39774,7 @@
     "release_date": "2023-06-30",
     "hf_id": "intfloat/multilingual-e5-large",
     "provider": "Microsoft",
-    "hf_downloads": 7883876,
+    "hf_downloads": 8010581,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -39829,7 +39829,7 @@
     "release_date": "2023-07-27",
     "hf_id": "thenlper/gte-base",
     "provider": "thenlper",
-    "hf_downloads": 158115,
+    "hf_downloads": 160070,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -39884,7 +39884,7 @@
     "release_date": "2023-07-27",
     "hf_id": "thenlper/gte-large",
     "provider": "thenlper",
-    "hf_downloads": 275647,
+    "hf_downloads": 280659,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -39939,7 +39939,7 @@
     "release_date": "2023-08-02",
     "hf_id": "BAAI/bge-large-en",
     "provider": "BAAI",
-    "hf_downloads": 47174,
+    "hf_downloads": 47904,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -39994,7 +39994,7 @@
     "release_date": "2023-08-05",
     "hf_id": "BAAI/bge-base-en",
     "provider": "BAAI",
-    "hf_downloads": 575516,
+    "hf_downloads": 575847,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -40049,7 +40049,7 @@
     "release_date": "2023-08-05",
     "hf_id": "BAAI/bge-base-zh",
     "provider": "BAAI",
-    "hf_downloads": 1397,
+    "hf_downloads": 1406,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -40104,7 +40104,7 @@
     "release_date": "2023-08-11",
     "hf_id": "dell-research-harvard/lt-wikidata-comp-en",
     "provider": "dell-research-harvard",
-    "hf_downloads": 2189,
+    "hf_downloads": 2197,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -40159,7 +40159,7 @@
     "release_date": "2023-09-03",
     "hf_id": "Arunavaonly/Bangla-twoclass-Sentiment-Analyzer",
     "provider": "Arunavaonly",
-    "hf_downloads": 3502116,
+    "hf_downloads": 3562253,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -40214,7 +40214,7 @@
     "release_date": "2023-09-09",
     "hf_id": "bkai-foundation-models/vietnamese-bi-encoder",
     "provider": "bkai-foundation-models",
-    "hf_downloads": 612396,
+    "hf_downloads": 616426,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -40269,7 +40269,7 @@
     "release_date": "2023-09-11",
     "hf_id": "BAAI/bge-base-en-v1.5",
     "provider": "BAAI",
-    "hf_downloads": 8635668,
+    "hf_downloads": 8769880,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -40324,7 +40324,7 @@
     "release_date": "2023-09-11",
     "hf_id": "BAAI/bge-reranker-base",
     "provider": "BAAI",
-    "hf_downloads": 1491737,
+    "hf_downloads": 1512482,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -40379,7 +40379,7 @@
     "release_date": "2023-09-12",
     "hf_id": "BAAI/bge-reranker-large",
     "provider": "BAAI",
-    "hf_downloads": 1726338,
+    "hf_downloads": 1762425,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -40434,7 +40434,7 @@
     "release_date": "2023-09-27",
     "hf_id": "jinaai/jina-embeddings-v2-base-en",
     "provider": "Jina AI",
-    "hf_downloads": 328301,
+    "hf_downloads": 333214,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -40489,7 +40489,7 @@
     "release_date": "2023-10-05",
     "hf_id": "mesolitica/llama2-embedding-1b-8k",
     "provider": "mesolitica",
-    "hf_downloads": 460975,
+    "hf_downloads": 461229,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -40544,7 +40544,7 @@
     "release_date": "2023-10-18",
     "hf_id": "NeuML/pubmedbert-base-embeddings",
     "provider": "NeuML",
-    "hf_downloads": 790922,
+    "hf_downloads": 816230,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -40599,7 +40599,7 @@
     "release_date": "2023-10-18",
     "hf_id": "sdadas/mmlw-retrieval-roberta-large",
     "provider": "sdadas",
-    "hf_downloads": 240250,
+    "hf_downloads": 244039,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -40654,7 +40654,7 @@
     "release_date": "2023-10-24",
     "hf_id": "ncbi/MedCPT-Query-Encoder",
     "provider": "ncbi",
-    "hf_downloads": 29940,
+    "hf_downloads": 31334,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -40709,7 +40709,7 @@
     "release_date": "2023-10-24",
     "hf_id": "ncbi/MedCPT-Article-Encoder",
     "provider": "ncbi",
-    "hf_downloads": 34567,
+    "hf_downloads": 35143,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -40764,7 +40764,7 @@
     "release_date": "2023-11-14",
     "hf_id": "davebulaval/MeaningBERT",
     "provider": "davebulaval",
-    "hf_downloads": 606,
+    "hf_downloads": 642,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -40819,7 +40819,7 @@
     "release_date": "2023-11-17",
     "hf_id": "jinaai/jina-embeddings-v2-base-code",
     "provider": "Jina AI",
-    "hf_downloads": 104912,
+    "hf_downloads": 106016,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -40874,7 +40874,7 @@
     "release_date": "2023-11-25",
     "hf_id": "protectai/deberta-v3-base-prompt-injection",
     "provider": "protectai",
-    "hf_downloads": 27346,
+    "hf_downloads": 27716,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -40929,7 +40929,7 @@
     "release_date": "2023-12-14",
     "hf_id": "qandos0/SentimentArEng",
     "provider": "qandos0",
-    "hf_downloads": 96131,
+    "hf_downloads": 97818,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -40984,7 +40984,7 @@
     "release_date": "2023-12-15",
     "hf_id": "ac0hik/Sentiment_Analysis_French",
     "provider": "ac0hik",
-    "hf_downloads": 78,
+    "hf_downloads": 80,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -41039,7 +41039,7 @@
     "release_date": "2023-12-19",
     "hf_id": "facebook/w2v-bert-2.0",
     "provider": "facebook",
-    "hf_downloads": 741925,
+    "hf_downloads": 750453,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -41094,7 +41094,7 @@
     "release_date": "2023-12-20",
     "hf_id": "intfloat/e5-mistral-7b-instruct",
     "provider": "Microsoft",
-    "hf_downloads": 47308,
+    "hf_downloads": 47974,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -41149,7 +41149,7 @@
     "release_date": "2024-01-12",
     "hf_id": "jinaai/jina-embeddings-v2-base-de",
     "provider": "Jina AI",
-    "hf_downloads": 130597,
+    "hf_downloads": 131867,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -41204,7 +41204,7 @@
     "release_date": "2024-01-14",
     "hf_id": "nie3e/sentiment-polish-gpt2-small",
     "provider": "nie3e",
-    "hf_downloads": 2284,
+    "hf_downloads": 2298,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -41259,7 +41259,7 @@
     "release_date": "2024-01-14",
     "hf_id": "Ray2333/gpt2-large-harmless-reward_model",
     "provider": "Ray2333",
-    "hf_downloads": 1891,
+    "hf_downloads": 1957,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -41314,7 +41314,7 @@
     "release_date": "2024-01-15",
     "hf_id": "Ray2333/gpt2-large-helpful-reward_model",
     "provider": "Ray2333",
-    "hf_downloads": 2843,
+    "hf_downloads": 2906,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -41369,7 +41369,7 @@
     "release_date": "2024-01-21",
     "hf_id": "mrm8488/deberta-v3-ft-financial-news-sentiment-analysis",
     "provider": "mrm8488",
-    "hf_downloads": 5706,
+    "hf_downloads": 5797,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -41424,7 +41424,7 @@
     "release_date": "2024-01-31",
     "hf_id": "nomic-ai/nomic-embed-text-v1",
     "provider": "Nomic",
-    "hf_downloads": 1169434,
+    "hf_downloads": 1190134,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -41479,7 +41479,7 @@
     "release_date": "2024-01-31",
     "hf_id": "avsolatorio/GIST-Embedding-v0",
     "provider": "avsolatorio",
-    "hf_downloads": 81869,
+    "hf_downloads": 82877,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -41534,7 +41534,7 @@
     "release_date": "2024-02-06",
     "hf_id": "yiyanghkust/finbert-tone-chinese",
     "provider": "yiyanghkust",
-    "hf_downloads": 18766,
+    "hf_downloads": 19230,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -41589,7 +41589,7 @@
     "release_date": "2024-02-08",
     "hf_id": "intfloat/multilingual-e5-large-instruct",
     "provider": "Microsoft",
-    "hf_downloads": 1952514,
+    "hf_downloads": 1979274,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -41644,7 +41644,7 @@
     "release_date": "2024-02-12",
     "hf_id": "FremyCompany/BioLORD-2023-C",
     "provider": "FremyCompany",
-    "hf_downloads": 36383,
+    "hf_downloads": 36841,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -41699,7 +41699,7 @@
     "release_date": "2024-03-14",
     "hf_id": "utter-project/mHuBERT-147",
     "provider": "utter-project",
-    "hf_downloads": 22188,
+    "hf_downloads": 22730,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -41754,7 +41754,7 @@
     "release_date": "2024-03-15",
     "hf_id": "BAAI/bge-reranker-v2-m3",
     "provider": "BAAI",
-    "hf_downloads": 13939226,
+    "hf_downloads": 14141092,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -41809,7 +41809,7 @@
     "release_date": "2024-04-11",
     "hf_id": "Snowflake/snowflake-arctic-embed-m",
     "provider": "Snowflake",
-    "hf_downloads": 374277,
+    "hf_downloads": 379844,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -41919,7 +41919,7 @@
     "release_date": "2024-04-20",
     "hf_id": "protectai/deberta-v3-base-prompt-injection-v2",
     "provider": "protectai",
-    "hf_downloads": 358422,
+    "hf_downloads": 365221,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -41974,7 +41974,7 @@
     "release_date": "2024-04-30",
     "hf_id": "McGill-NLP/LLM2Vec-Meta-Llama-3-8B-Instruct-mntp",
     "provider": "McGill-NLP",
-    "hf_downloads": 424586,
+    "hf_downloads": 431044,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -42029,7 +42029,7 @@
     "release_date": "2024-05-15",
     "hf_id": "LazarusNLP/all-indo-e5-small-v4",
     "provider": "LazarusNLP",
-    "hf_downloads": 115769,
+    "hf_downloads": 117577,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -42084,7 +42084,7 @@
     "release_date": "2024-05-21",
     "hf_id": "jinaai/jina-clip-v1",
     "provider": "Jina AI",
-    "hf_downloads": 252210,
+    "hf_downloads": 255771,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -42139,7 +42139,7 @@
     "release_date": "2024-06-06",
     "hf_id": "histai/hibou-b",
     "provider": "histai",
-    "hf_downloads": 3208,
+    "hf_downloads": 3219,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -42249,7 +42249,7 @@
     "release_date": "2024-06-14",
     "hf_id": "Salesforce/SFR-Embedding-2_R",
     "provider": "Salesforce",
-    "hf_downloads": 18316,
+    "hf_downloads": 18590,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -42304,7 +42304,7 @@
     "release_date": "2024-06-15",
     "hf_id": "Alibaba-NLP/gte-Qwen2-7B-instruct",
     "provider": "Alibaba-NLP",
-    "hf_downloads": 7120,
+    "hf_downloads": 7181,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -42359,7 +42359,7 @@
     "release_date": "2024-06-18",
     "hf_id": "descript/dac_44khz",
     "provider": "descript",
-    "hf_downloads": 109809,
+    "hf_downloads": 112398,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -42414,7 +42414,7 @@
     "release_date": "2024-06-27",
     "hf_id": "internlm/internlm2-1_8b-reward",
     "provider": "Shanghai AI Lab",
-    "hf_downloads": 22502,
+    "hf_downloads": 22653,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -42469,7 +42469,7 @@
     "release_date": "2024-06-29",
     "hf_id": "Alibaba-NLP/gte-Qwen2-1.5B-instruct",
     "provider": "Alibaba-NLP",
-    "hf_downloads": 81640,
+    "hf_downloads": 83315,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -42524,7 +42524,7 @@
     "release_date": "2024-07-04",
     "hf_id": "PORTULAN/serafim-335m-portuguese-pt-sentence-encoder-ir",
     "provider": "PORTULAN",
-    "hf_downloads": 9997,
+    "hf_downloads": 10093,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -42579,7 +42579,7 @@
     "release_date": "2024-07-04",
     "hf_id": "PORTULAN/serafim-900m-portuguese-pt-sentence-encoder-ir",
     "provider": "PORTULAN",
-    "hf_downloads": 623,
+    "hf_downloads": 655,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -42634,7 +42634,7 @@
     "release_date": "2024-07-05",
     "hf_id": "deepvk/USER-bge-m3",
     "provider": "deepvk",
-    "hf_downloads": 541222,
+    "hf_downloads": 553521,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -48738,7 +48738,7 @@
     "release_date": "2022-03-02",
     "hf_id": "sentence-transformers/msmarco-distilbert-dot-v5",
     "provider": "Sentence Transformers",
-    "hf_downloads": 18911,
+    "hf_downloads": 19141,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -48793,7 +48793,7 @@
     "release_date": "2022-03-18",
     "hf_id": "yangheng/deberta-v3-base-absa-v1.1",
     "provider": "yangheng",
-    "hf_downloads": 46770,
+    "hf_downloads": 46874,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -48848,7 +48848,7 @@
     "release_date": "2024-02-02",
     "hf_id": "textdetox/xlmr-large-toxicity-classifier",
     "provider": "textdetox",
-    "hf_downloads": 1601,
+    "hf_downloads": 1618,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -51207,7 +51207,7 @@
     "release_date": "2023-09-12",
     "hf_id": "BAAI/bge-large-en-v1.5",
     "provider": "BAAI",
-    "hf_downloads": 15305062,
+    "hf_downloads": 15399180,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -51846,7 +51846,7 @@
     "release_date": "2022-03-02",
     "hf_id": "sentence-transformers/bert-large-nli-max-tokens",
     "provider": "Sentence Transformers",
-    "hf_downloads": 441,
+    "hf_downloads": 446,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -53689,7 +53689,7 @@
     "release_date": "2022-03-02",
     "hf_id": "sentence-transformers/distilbert-multilingual-nli-stsb-quora-ranking",
     "provider": "Sentence Transformers",
-    "hf_downloads": 3923,
+    "hf_downloads": 3948,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -53799,7 +53799,7 @@
     "release_date": "2024-02-15",
     "hf_id": "zhx123/ftrobertallm",
     "provider": "zhx123",
-    "hf_downloads": 199800,
+    "hf_downloads": 205962,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -57102,7 +57102,7 @@
     "release_date": "2023-02-13",
     "hf_id": "EleutherAI/pythia-2.8b",
     "provider": "EleutherAI",
-    "hf_downloads": 44436,
+    "hf_downloads": 44998,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -57157,7 +57157,7 @@
     "release_date": "2024-07-04",
     "hf_id": "PORTULAN/serafim-100m-portuguese-pt-sentence-encoder-ir",
     "provider": "PORTULAN",
-    "hf_downloads": 4804,
+    "hf_downloads": 4825,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -57763,7 +57763,7 @@
     "release_date": "2023-10-23",
     "hf_id": "deepseek-ai/deepseek-coder-6.7b-base",
     "provider": "DeepSeek",
-    "hf_downloads": 32691,
+    "hf_downloads": 33130,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -57819,7 +57819,7 @@
     "release_date": "2023-10-28",
     "hf_id": "deepseek-ai/deepseek-coder-33b-base",
     "provider": "DeepSeek",
-    "hf_downloads": 1280,
+    "hf_downloads": 1308,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -57868,7 +57868,7 @@
     "release_date": "2023-12-05",
     "hf_id": "meta-llama/LlamaGuard-7b",
     "provider": "Meta",
-    "hf_downloads": 1695,
+    "hf_downloads": 1735,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -57923,7 +57923,7 @@
     "release_date": "2024-02-05",
     "hf_id": "deepseek-ai/deepseek-math-7b-rl",
     "provider": "DeepSeek",
-    "hf_downloads": 1632,
+    "hf_downloads": 1671,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -57979,7 +57979,7 @@
     "release_date": "2024-03-13",
     "hf_id": "meta-llama/CodeLlama-7b-Python-hf",
     "provider": "Meta",
-    "hf_downloads": 502,
+    "hf_downloads": 504,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -58140,7 +58140,7 @@
     "release_date": "2024-04-17",
     "hf_id": "meta-llama/Meta-Llama-Guard-2-8B",
     "provider": "Meta",
-    "hf_downloads": 2335,
+    "hf_downloads": 2342,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -58195,7 +58195,7 @@
     "release_date": "2024-04-22",
     "hf_id": "deepseek-ai/DeepSeek-V2",
     "provider": "DeepSeek",
-    "hf_downloads": 5736,
+    "hf_downloads": 5805,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -58245,7 +58245,7 @@
     "release_date": "2024-06-14",
     "hf_id": "deepseek-ai/DeepSeek-Coder-V2-Lite-Base",
     "provider": "DeepSeek",
-    "hf_downloads": 5539,
+    "hf_downloads": 5592,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -58301,7 +58301,7 @@
     "release_date": "2024-06-14",
     "hf_id": "deepseek-ai/DeepSeek-Coder-V2-Base",
     "provider": "DeepSeek",
-    "hf_downloads": 3264,
+    "hf_downloads": 3304,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -58350,7 +58350,7 @@
     "release_date": "2024-07-18",
     "hf_id": "deepseek-ai/DeepSeek-V2-Chat-0628",
     "provider": "DeepSeek",
-    "hf_downloads": 2546,
+    "hf_downloads": 2566,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -58399,7 +58399,7 @@
     "release_date": "2024-07-20",
     "hf_id": "meta-llama/Llama-3.1-405B-FP8",
     "provider": "Meta",
-    "hf_downloads": 432562,
+    "hf_downloads": 440273,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -58448,7 +58448,7 @@
     "release_date": "2024-07-20",
     "hf_id": "meta-llama/Llama-3.1-405B-Instruct-FP8",
     "provider": "Meta",
-    "hf_downloads": 325,
+    "hf_downloads": 331,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -63327,7 +63327,7 @@
     "release_date": "2023-02-06",
     "hf_id": "Salesforce/blip2-opt-2.7b",
     "provider": "Salesforce",
-    "hf_downloads": 253346,
+    "hf_downloads": 255114,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -63383,7 +63383,7 @@
     "release_date": "2023-10-05",
     "hf_id": "liuhaotian/llava-v1.5-7b",
     "provider": "liuhaotian",
-    "hf_downloads": 74147,
+    "hf_downloads": 74765,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -63439,7 +63439,7 @@
     "release_date": "2023-12-18",
     "hf_id": "vikp/texify",
     "provider": "vikp",
-    "hf_downloads": 44694,
+    "hf_downloads": 44978,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -63495,7 +63495,7 @@
     "release_date": "2024-02-26",
     "hf_id": "microsoft/udop-large",
     "provider": "Microsoft",
-    "hf_downloads": 2953,
+    "hf_downloads": 3026,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -63551,7 +63551,7 @@
     "release_date": "2024-04-09",
     "hf_id": "HuggingFaceM4/idefics2-8b",
     "provider": "HuggingFaceM4",
-    "hf_downloads": 4321,
+    "hf_downloads": 4384,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -63607,7 +63607,7 @@
     "release_date": "2024-05-12",
     "hf_id": "google/paligemma-3b-mix-224",
     "provider": "Google",
-    "hf_downloads": 70409,
+    "hf_downloads": 71583,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -63663,7 +63663,7 @@
     "release_date": "2024-06-12",
     "hf_id": "EPFL-VILAB/4M-21_B",
     "provider": "EPFL-VILAB",
-    "hf_downloads": 219,
+    "hf_downloads": 220,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -63719,7 +63719,7 @@
     "release_date": "2024-06-15",
     "hf_id": "microsoft/Florence-2-base",
     "provider": "Microsoft",
-    "hf_downloads": 20748420,
+    "hf_downloads": 20891809,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -63775,7 +63775,7 @@
     "release_date": "2024-06-15",
     "hf_id": "microsoft/Florence-2-large",
     "provider": "Microsoft",
-    "hf_downloads": 249617,
+    "hf_downloads": 251652,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -63831,7 +63831,7 @@
     "release_date": "2024-06-27",
     "hf_id": "OpenGVLab/InternVL2-2B",
     "provider": "OpenGVLab",
-    "hf_downloads": 110270,
+    "hf_downloads": 110585,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -63887,7 +63887,7 @@
     "release_date": "2024-07-08",
     "hf_id": "OpenGVLab/InternVL2-1B",
     "provider": "OpenGVLab",
-    "hf_downloads": 1068281,
+    "hf_downloads": 1102938,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -63943,7 +63943,7 @@
     "release_date": "2024-07-10",
     "hf_id": "llava-hf/llava-interleave-qwen-0.5b-hf",
     "provider": "llava-hf",
-    "hf_downloads": 20242,
+    "hf_downloads": 20538,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -63998,7 +63998,7 @@
     "release_date": "2024-07-21",
     "hf_id": "meta-llama/Prompt-Guard-86M",
     "provider": "Meta",
-    "hf_downloads": 19682,
+    "hf_downloads": 20107,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -64054,7 +64054,7 @@
     "release_date": "2024-07-29",
     "hf_id": "Alpha-VLLM/Lumina-mGPT-7B-768",
     "provider": "Alpha-VLLM",
-    "hf_downloads": 316,
+    "hf_downloads": 323,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -64110,7 +64110,7 @@
     "release_date": "2024-08-05",
     "hf_id": "HuggingFaceM4/Idefics3-8B-Llama3",
     "provider": "HuggingFaceM4",
-    "hf_downloads": 35040,
+    "hf_downloads": 35548,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -72582,7 +72582,7 @@
     "release_date": "2022-03-02",
     "hf_id": "climatebert/distilroberta-base-climate-detector",
     "provider": "climatebert",
-    "hf_downloads": 1030,
+    "hf_downloads": 1047,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -72638,7 +72638,7 @@
     "release_date": "2024-05-12",
     "hf_id": "google/paligemma-3b-pt-224",
     "provider": "Google",
-    "hf_downloads": 155608,
+    "hf_downloads": 157045,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -73020,7 +73020,7 @@
     "release_date": "2024-04-30",
     "hf_id": "McGill-NLP/LLM2Vec-Meta-Llama-3-8B-Instruct-mntp-supervised",
     "provider": "McGill-NLP",
-    "hf_downloads": 256736,
+    "hf_downloads": 260900,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -73075,7 +73075,7 @@
     "release_date": "2024-08-09",
     "hf_id": "upskyy/bge-m3-korean",
     "provider": "upskyy",
-    "hf_downloads": 36759,
+    "hf_downloads": 37635,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -74059,7 +74059,7 @@
     "release_date": "2023-03-10",
     "hf_id": "EleutherAI/pythia-1b",
     "provider": "EleutherAI",
-    "hf_downloads": 44981,
+    "hf_downloads": 45421,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -76010,7 +76010,7 @@
     "release_date": "2022-09-15",
     "hf_id": "SamLowe/roberta-base-go_emotions",
     "provider": "SamLowe",
-    "hf_downloads": 166001,
+    "hf_downloads": 168943,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -76280,7 +76280,7 @@
     "release_date": "2023-02-14",
     "hf_id": "EleutherAI/pythia-6.9b",
     "provider": "EleutherAI",
-    "hf_downloads": 22420,
+    "hf_downloads": 22774,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -79930,7 +79930,7 @@
     "release_date": "2022-03-02",
     "hf_id": "sentence-transformers/paraphrase-distilroberta-base-v2",
     "provider": "Sentence Transformers",
-    "hf_downloads": 4316,
+    "hf_downloads": 4381,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -79985,7 +79985,7 @@
     "release_date": "2023-06-24",
     "hf_id": "TrustSafeAI/RADAR-Vicuna-7B",
     "provider": "TrustSafeAI",
-    "hf_downloads": 21814,
+    "hf_downloads": 22052,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -81491,7 +81491,7 @@
     "release_date": "2023-12-09",
     "hf_id": "OrdalieTech/Solon-embeddings-large-0.1",
     "provider": "OrdalieTech",
-    "hf_downloads": 306351,
+    "hf_downloads": 310255,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -81546,7 +81546,7 @@
     "release_date": "2023-12-21",
     "hf_id": "danielheinz/e5-base-sts-en-de",
     "provider": "danielheinz",
-    "hf_downloads": 1742,
+    "hf_downloads": 1770,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -81601,7 +81601,7 @@
     "release_date": "2024-06-15",
     "hf_id": "allenai/wildguard",
     "provider": "Allen Institute",
-    "hf_downloads": 211859,
+    "hf_downloads": 214098,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -85543,7 +85543,7 @@
     "release_date": "2024-07-04",
     "hf_id": "omni-research/Tarsier-7b",
     "provider": "omni-research",
-    "hf_downloads": 460,
+    "hf_downloads": 462,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -85598,7 +85598,7 @@
     "release_date": "2024-07-15",
     "hf_id": "HuggingFaceTB/SmolLM-360M-Instruct",
     "provider": "HuggingFace",
-    "hf_downloads": 8539,
+    "hf_downloads": 8686,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -87298,7 +87298,7 @@
     "release_date": "2022-11-05",
     "hf_id": "l3cube-pune/hindi-sentence-similarity-sbert",
     "provider": "l3cube-pune",
-    "hf_downloads": 93917,
+    "hf_downloads": 93978,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -87353,7 +87353,7 @@
     "release_date": "2024-01-10",
     "hf_id": "jinaai/jina-embeddings-v2-base-zh",
     "provider": "Jina AI",
-    "hf_downloads": 14363,
+    "hf_downloads": 14625,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -88176,7 +88176,7 @@
     "release_date": "2023-05-11",
     "hf_id": "entropy/gpt2_zinc_87m",
     "provider": "entropy",
-    "hf_downloads": 842,
+    "hf_downloads": 854,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -88231,7 +88231,7 @@
     "release_date": "2024-06-27",
     "hf_id": "yuhuili/EAGLE-LLaMA3-Instruct-8B",
     "provider": "yuhuili",
-    "hf_downloads": 3458,
+    "hf_downloads": 3521,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -89302,7 +89302,7 @@
     "release_date": "2024-09-12",
     "hf_id": "LxzGordon/URM-LLaMa-3.1-8B",
     "provider": "LxzGordon",
-    "hf_downloads": 5368,
+    "hf_downloads": 5416,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -90691,7 +90691,7 @@
     "release_date": "2022-04-04",
     "hf_id": "bespin-global/klue-sroberta-base-continue-learning-by-mnr",
     "provider": "bespin-global",
-    "hf_downloads": 5049,
+    "hf_downloads": 5172,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -91673,7 +91673,7 @@
     "release_date": "2023-03-17",
     "hf_id": "humarin/chatgpt_paraphraser_on_T5_base",
     "provider": "humarin",
-    "hf_downloads": 11697,
+    "hf_downloads": 11814,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -92498,7 +92498,7 @@
     "release_date": "2024-04-20",
     "hf_id": "dangvantuan/vietnamese-embedding",
     "provider": "dangvantuan",
-    "hf_downloads": 769,
+    "hf_downloads": 786,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -94567,7 +94567,7 @@
     "release_date": "2024-06-08",
     "hf_id": "hugohrban/progen2-large",
     "provider": "hugohrban",
-    "hf_downloads": 3351,
+    "hf_downloads": 3362,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -94897,7 +94897,7 @@
     "release_date": "2023-12-28",
     "hf_id": "TinyLlama/TinyLlama-1.1B-intermediate-step-1431k-3T",
     "provider": "TinyLlama",
-    "hf_downloads": 48647,
+    "hf_downloads": 49472,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -94952,7 +94952,7 @@
     "release_date": "2024-01-13",
     "hf_id": "SanjiWatsuki/Kunoichi-DPO-v2-7B",
     "provider": "SanjiWatsuki",
-    "hf_downloads": 242,
+    "hf_downloads": 243,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -95007,7 +95007,7 @@
     "release_date": "2024-01-18",
     "hf_id": "ragavsachdeva/magi",
     "provider": "ragavsachdeva",
-    "hf_downloads": 2183,
+    "hf_downloads": 2241,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -95062,7 +95062,7 @@
     "release_date": "2024-03-26",
     "hf_id": "google/gemma-1.1-2b-it",
     "provider": "Google",
-    "hf_downloads": 4455,
+    "hf_downloads": 4522,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -95117,7 +95117,7 @@
     "release_date": "2024-05-05",
     "hf_id": "omi-health/sum-small",
     "provider": "omi-health",
-    "hf_downloads": 61,
+    "hf_downloads": 63,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -96255,7 +96255,7 @@
     "release_date": "2023-11-27",
     "hf_id": "FremyCompany/BioLORD-2023",
     "provider": "FremyCompany",
-    "hf_downloads": 410681,
+    "hf_downloads": 417335,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -96311,7 +96311,7 @@
     "release_date": "2024-07-17",
     "hf_id": "RedHatAI/DeepSeek-Coder-V2-Lite-Instruct-FP8",
     "provider": "RedHatAI",
-    "hf_downloads": 7599,
+    "hf_downloads": 7903,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -97350,7 +97350,7 @@
     "release_date": "2023-05-15",
     "hf_id": "bigcode/tiny_starcoder_py",
     "provider": "BigCode",
-    "hf_downloads": 57106,
+    "hf_downloads": 58674,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -98550,7 +98550,7 @@
     "release_date": "2023-05-17",
     "hf_id": "Aeala/VicUnlocked-alpaca-30b",
     "provider": "Aeala",
-    "hf_downloads": 55,
+    "hf_downloads": 56,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -98599,7 +98599,7 @@
     "release_date": "2024-04-22",
     "hf_id": "FinLang/finance-embeddings-investopedia",
     "provider": "FinLang",
-    "hf_downloads": 10595,
+    "hf_downloads": 10709,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -100512,7 +100512,7 @@
     "release_date": "2024-04-21",
     "hf_id": "ibm-granite/granite-8b-code-base-4k",
     "provider": "IBM",
-    "hf_downloads": 2298,
+    "hf_downloads": 2334,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -100568,7 +100568,7 @@
     "release_date": "2024-04-21",
     "hf_id": "ibm-granite/granite-20b-code-base-8k",
     "provider": "IBM",
-    "hf_downloads": 1259,
+    "hf_downloads": 1286,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -100624,7 +100624,7 @@
     "release_date": "2024-04-21",
     "hf_id": "ibm-granite/granite-34b-code-base-8k",
     "provider": "IBM",
-    "hf_downloads": 818,
+    "hf_downloads": 840,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -100674,7 +100674,7 @@
     "release_date": "2024-04-23",
     "hf_id": "ibm-granite/granite-3b-code-base-2k",
     "provider": "IBM",
-    "hf_downloads": 40693,
+    "hf_downloads": 41406,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -100730,7 +100730,7 @@
     "release_date": "2024-04-26",
     "hf_id": "ibm-granite/granite-3b-code-instruct-2k",
     "provider": "IBM",
-    "hf_downloads": 1417,
+    "hf_downloads": 1474,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -100786,7 +100786,7 @@
     "release_date": "2024-04-26",
     "hf_id": "ibm-granite/granite-20b-code-instruct-8k",
     "provider": "IBM",
-    "hf_downloads": 1497,
+    "hf_downloads": 1535,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -100842,7 +100842,7 @@
     "release_date": "2024-04-26",
     "hf_id": "ibm-granite/granite-34b-code-instruct-8k",
     "provider": "IBM",
-    "hf_downloads": 964,
+    "hf_downloads": 990,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -100892,7 +100892,7 @@
     "release_date": "2024-07-12",
     "hf_id": "ibm-granite/granite-3b-code-instruct-128k",
     "provider": "IBM",
-    "hf_downloads": 1152,
+    "hf_downloads": 1180,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -100948,7 +100948,7 @@
     "release_date": "2024-07-12",
     "hf_id": "ibm-granite/granite-8b-code-instruct-128k",
     "provider": "IBM",
-    "hf_downloads": 2539,
+    "hf_downloads": 2604,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -101444,7 +101444,7 @@
     "release_date": "2024-03-04",
     "hf_id": "mixedbread-ai/mxbai-embed-2d-large-v1",
     "provider": "mixedbread-ai",
-    "hf_downloads": 26374,
+    "hf_downloads": 26413,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -101499,7 +101499,7 @@
     "release_date": "2024-06-10",
     "hf_id": "deepvk/USER-base",
     "provider": "deepvk",
-    "hf_downloads": 30146,
+    "hf_downloads": 30655,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -102259,7 +102259,7 @@
     "release_date": "2023-11-27",
     "hf_id": "FremyCompany/BioLORD-2023-M",
     "provider": "FremyCompany",
-    "hf_downloads": 73285,
+    "hf_downloads": 73726,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -102970,7 +102970,7 @@
     "release_date": "2024-06-07",
     "hf_id": "ssmits/Qwen2-7B-Instruct-embed-base",
     "provider": "ssmits",
-    "hf_downloads": 381,
+    "hf_downloads": 383,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -103025,7 +103025,7 @@
     "release_date": "2024-07-31",
     "hf_id": "relik-ie/relik-reader-deberta-v3-small-re-wikipedia",
     "provider": "relik-ie",
-    "hf_downloads": 1597,
+    "hf_downloads": 1613,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -103080,7 +103080,7 @@
     "release_date": "2024-08-14",
     "hf_id": "ibm-research/PowerLM-3b",
     "provider": "ibm-research",
-    "hf_downloads": 3002,
+    "hf_downloads": 3101,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -103455,7 +103455,7 @@
     "release_date": "2024-03-07",
     "hf_id": "Kukedlc/NeuralExperiment-7b-MagicCoder-v7.5",
     "provider": "Kukedlc",
-    "hf_downloads": 8919,
+    "hf_downloads": 9068,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -103510,7 +103510,7 @@
     "release_date": "2024-05-16",
     "hf_id": "Kukedlc/NeuralLLaMa-3-8b-ORPO-v0.4",
     "provider": "Kukedlc",
-    "hf_downloads": 9220,
+    "hf_downloads": 9369,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -103822,7 +103822,7 @@
     "release_date": "2024-04-25",
     "hf_id": "pkupie/lawyer-llama-13b-v2",
     "provider": "pkupie",
-    "hf_downloads": 135,
+    "hf_downloads": 136,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -103989,7 +103989,7 @@
     "release_date": "2024-07-12",
     "hf_id": "NovaSearch/stella_en_1.5B_v5",
     "provider": "NovaSearch",
-    "hf_downloads": 11080,
+    "hf_downloads": 11169,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -104044,7 +104044,7 @@
     "release_date": "2024-07-20",
     "hf_id": "allenai/OLMoE-1B-7B-0924",
     "provider": "Allen Institute",
-    "hf_downloads": 39393,
+    "hf_downloads": 40158,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -104099,7 +104099,7 @@
     "release_date": "2024-07-29",
     "hf_id": "ai-forever/ru-en-RoSBERTa",
     "provider": "ai-forever",
-    "hf_downloads": 46938,
+    "hf_downloads": 47084,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -105092,7 +105092,7 @@
     "release_date": "2023-05-26",
     "hf_id": "JackFram/llama-160m",
     "provider": "JackFram",
-    "hf_downloads": 30259,
+    "hf_downloads": 30543,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -105148,7 +105148,7 @@
     "release_date": "2024-06-29",
     "hf_id": "ibm-granite/granite-8b-code-base-128k",
     "provider": "IBM",
-    "hf_downloads": 831,
+    "hf_downloads": 852,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -106390,7 +106390,7 @@
     "release_date": "2023-04-11",
     "hf_id": "treadon/prompt-fungineer-355M",
     "provider": "treadon",
-    "hf_downloads": 22,
+    "hf_downloads": 23,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -107480,7 +107480,7 @@
     "release_date": "2022-03-02",
     "hf_id": "sentence-transformers/roberta-base-nli-mean-tokens",
     "provider": "Sentence Transformers",
-    "hf_downloads": 689,
+    "hf_downloads": 696,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -107535,7 +107535,7 @@
     "release_date": "2022-04-24",
     "hf_id": "Hate-speech-CNERG/indic-abusive-allInOne-MuRIL",
     "provider": "Hate-speech-CNERG",
-    "hf_downloads": 735,
+    "hf_downloads": 741,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -108280,7 +108280,7 @@
     "release_date": "2024-01-25",
     "hf_id": "deepseek-ai/deepseek-coder-7b-instruct-v1.5",
     "provider": "DeepSeek",
-    "hf_downloads": 10412,
+    "hf_downloads": 10483,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -109644,7 +109644,7 @@
     "release_date": "2024-01-30",
     "hf_id": "RedHatAI/TinyLlama-1.1B-Chat-v1.0-pruned2.4",
     "provider": "RedHatAI",
-    "hf_downloads": 3860,
+    "hf_downloads": 3897,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -109921,7 +109921,7 @@
     "release_date": "2024-07-14",
     "hf_id": "royokong/e5-v",
     "provider": "royokong",
-    "hf_downloads": 1819,
+    "hf_downloads": 1829,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -110524,7 +110524,7 @@
     "release_date": "2024-03-26",
     "hf_id": "facebook/chameleon-7b",
     "provider": "facebook",
-    "hf_downloads": 1353,
+    "hf_downloads": 1376,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -111206,7 +111206,7 @@
     "release_date": "2022-03-02",
     "hf_id": "savasy/bert-base-turkish-sentiment-cased",
     "provider": "savasy",
-    "hf_downloads": 9273,
+    "hf_downloads": 9522,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -111261,7 +111261,7 @@
     "release_date": "2023-10-09",
     "hf_id": "BAAI/llm-embedder",
     "provider": "BAAI",
-    "hf_downloads": 17907,
+    "hf_downloads": 18364,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -111316,7 +111316,7 @@
     "release_date": "2024-04-18",
     "hf_id": "NousResearch/Meta-Llama-3-8B",
     "provider": "NousResearch",
-    "hf_downloads": 23166,
+    "hf_downloads": 23671,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -112395,7 +112395,7 @@
     "release_date": "2022-03-02",
     "hf_id": "skt/kobert-base-v1",
     "provider": "skt",
-    "hf_downloads": 438021,
+    "hf_downloads": 447437,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -112450,7 +112450,7 @@
     "release_date": "2022-06-01",
     "hf_id": "BM-K/KoSimCSE-roberta-multitask",
     "provider": "BM-K",
-    "hf_downloads": 27833,
+    "hf_downloads": 28134,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -113142,7 +113142,7 @@
     "release_date": "2024-09-10",
     "hf_id": "nvidia/Nemotron-Mini-4B-Instruct",
     "provider": "NVIDIA",
-    "hf_downloads": 246512,
+    "hf_downloads": 246753,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -115794,7 +115794,7 @@
     "release_date": "2023-07-06",
     "hf_id": "internlm/internlm-chat-7b",
     "provider": "Shanghai AI Lab",
-    "hf_downloads": 74790,
+    "hf_downloads": 75731,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -115849,7 +115849,7 @@
     "release_date": "2024-07-17",
     "hf_id": "tiiuae/falcon-mamba-7b",
     "provider": "TII",
-    "hf_downloads": 4470,
+    "hf_downloads": 4540,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -117847,7 +117847,7 @@
     "release_date": "2024-05-06",
     "hf_id": "HuggingFaceFW/fineweb-edu-classifier",
     "provider": "HuggingFaceFW",
-    "hf_downloads": 4454,
+    "hf_downloads": 4507,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -120848,7 +120848,7 @@
     "release_date": "2022-03-02",
     "hf_id": "hakanbogan/gpt2-turkish-cased",
     "provider": "hakanbogan",
-    "hf_downloads": 787,
+    "hf_downloads": 801,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -120903,7 +120903,7 @@
     "release_date": "2022-03-02",
     "hf_id": "jhgan/ko-sroberta-multitask",
     "provider": "jhgan",
-    "hf_downloads": 1758587,
+    "hf_downloads": 1785401,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -120958,7 +120958,7 @@
     "release_date": "2024-04-04",
     "hf_id": "McGill-NLP/LLM2Vec-Mistral-7B-Instruct-v2-mntp",
     "provider": "McGill-NLP",
-    "hf_downloads": 10288,
+    "hf_downloads": 10699,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -122330,7 +122330,7 @@
     "release_date": "2024-05-31",
     "hf_id": "numind/NuExtract-tiny",
     "provider": "numind",
-    "hf_downloads": 18367,
+    "hf_downloads": 18529,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -122385,7 +122385,7 @@
     "release_date": "2024-05-31",
     "hf_id": "numind/NuExtract",
     "provider": "numind",
-    "hf_downloads": 152,
+    "hf_downloads": 153,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -122440,7 +122440,7 @@
     "release_date": "2024-06-19",
     "hf_id": "numind/NuExtract-large",
     "provider": "numind",
-    "hf_downloads": 80,
+    "hf_downloads": 82,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -122495,7 +122495,7 @@
     "release_date": "2024-09-26",
     "hf_id": "numind/NuExtract-1.5-tiny",
     "provider": "numind",
-    "hf_downloads": 1232,
+    "hf_downloads": 1251,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -122550,7 +122550,7 @@
     "release_date": "2024-09-26",
     "hf_id": "numind/NuExtract-1.5",
     "provider": "numind",
-    "hf_downloads": 1298,
+    "hf_downloads": 1309,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -124303,7 +124303,7 @@
     "release_date": "2023-07-20",
     "hf_id": "NetherlandsForensicInstitute/robbert-2022-dutch-sentence-transformers",
     "provider": "NetherlandsForensicInstitute",
-    "hf_downloads": 13728,
+    "hf_downloads": 13941,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -124358,7 +124358,7 @@
     "release_date": "2024-04-20",
     "hf_id": "Alibaba-NLP/gte-base-en-v1.5",
     "provider": "Alibaba-NLP",
-    "hf_downloads": 620946,
+    "hf_downloads": 635101,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -124413,7 +124413,7 @@
     "release_date": "2024-04-20",
     "hf_id": "Alibaba-NLP/gte-large-en-v1.5",
     "provider": "Alibaba-NLP",
-    "hf_downloads": 2175374,
+    "hf_downloads": 2229488,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -124743,7 +124743,7 @@
     "release_date": "2024-03-11",
     "hf_id": "CohereLabs/c4ai-command-r-v01",
     "provider": "Cohere",
-    "hf_downloads": 136592,
+    "hf_downloads": 136651,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -124792,7 +124792,7 @@
     "release_date": "2024-04-03",
     "hf_id": "CohereLabs/c4ai-command-r-plus",
     "provider": "Cohere",
-    "hf_downloads": 175,
+    "hf_downloads": 176,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -124841,7 +124841,7 @@
     "release_date": "2024-07-25",
     "hf_id": "BAAI/bge-multilingual-gemma2",
     "provider": "BAAI",
-    "hf_downloads": 63937,
+    "hf_downloads": 64746,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -124896,7 +124896,7 @@
     "release_date": "2024-07-25",
     "hf_id": "BAAI/bge-reranker-v2.5-gemma2-lightweight",
     "provider": "BAAI",
-    "hf_downloads": 165427,
+    "hf_downloads": 168164,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -125168,7 +125168,7 @@
     "release_date": "2024-08-27",
     "hf_id": "HIT-TMG/KaLM-embedding-multilingual-mini-v1",
     "provider": "HIT-TMG",
-    "hf_downloads": 170570,
+    "hf_downloads": 172639,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -126918,7 +126918,7 @@
     "release_date": "2024-05-13",
     "hf_id": "vaiv/GeM2-Llamion-14B-Chat",
     "provider": "vaiv",
-    "hf_downloads": 9241,
+    "hf_downloads": 9393,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -126973,7 +126973,7 @@
     "release_date": "2024-05-13",
     "hf_id": "vaiv/GeM2-Llamion-14B-Base",
     "provider": "vaiv",
-    "hf_downloads": 9218,
+    "hf_downloads": 9368,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -127028,7 +127028,7 @@
     "release_date": "2024-05-29",
     "hf_id": "vaiv/GeM2-Llamion-14B-LongChat",
     "provider": "vaiv",
-    "hf_downloads": 9249,
+    "hf_downloads": 9401,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -127139,7 +127139,7 @@
     "release_date": "2023-08-12",
     "hf_id": "petals-team/StableBeluga2",
     "provider": "petals-team",
-    "hf_downloads": 571,
+    "hf_downloads": 577,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -127188,7 +127188,7 @@
     "release_date": "2023-10-25",
     "hf_id": "vectara/hallucination_evaluation_model",
     "provider": "vectara",
-    "hf_downloads": 93865,
+    "hf_downloads": 94468,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -127244,7 +127244,7 @@
     "release_date": "2024-04-15",
     "hf_id": "Qwen/CodeQwen1.5-7B-Chat",
     "provider": "Alibaba",
-    "hf_downloads": 5325,
+    "hf_downloads": 5378,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -127299,7 +127299,7 @@
     "release_date": "2024-04-21",
     "hf_id": "Snowflake/snowflake-arctic-instruct",
     "provider": "Snowflake",
-    "hf_downloads": 2501,
+    "hf_downloads": 2559,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -127348,7 +127348,7 @@
     "release_date": "2024-04-22",
     "hf_id": "microsoft/Phi-3-mini-128k-instruct",
     "provider": "Microsoft",
-    "hf_downloads": 175088,
+    "hf_downloads": 178713,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -127403,7 +127403,7 @@
     "release_date": "2024-05-07",
     "hf_id": "microsoft/Phi-3-medium-128k-instruct",
     "provider": "Microsoft",
-    "hf_downloads": 7178,
+    "hf_downloads": 7273,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -127459,7 +127459,7 @@
     "release_date": "2024-05-19",
     "hf_id": "microsoft/Phi-3-vision-128k-instruct",
     "provider": "Microsoft",
-    "hf_downloads": 40310,
+    "hf_downloads": 41205,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -127515,7 +127515,7 @@
     "release_date": "2024-08-16",
     "hf_id": "microsoft/Phi-3.5-vision-instruct",
     "provider": "Microsoft",
-    "hf_downloads": 274765,
+    "hf_downloads": 276824,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -128544,7 +128544,7 @@
     "release_date": "2023-12-04",
     "hf_id": "WhereIsAI/UAE-Large-V1",
     "provider": "WhereIsAI",
-    "hf_downloads": 933188,
+    "hf_downloads": 936279,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -128599,7 +128599,7 @@
     "release_date": "2024-03-28",
     "hf_id": "ai21labs/Jamba-v0.1",
     "provider": "AI21",
-    "hf_downloads": 4041,
+    "hf_downloads": 4121,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -128913,7 +128913,7 @@
     "release_date": "2024-06-24",
     "hf_id": "Lajavaness/bilingual-embedding-large",
     "provider": "Lajavaness",
-    "hf_downloads": 4827,
+    "hf_downloads": 4906,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -131607,7 +131607,7 @@
     "release_date": "2024-04-18",
     "hf_id": "NousResearch/Meta-Llama-3-8B-Instruct",
     "provider": "NousResearch",
-    "hf_downloads": 93669,
+    "hf_downloads": 96193,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -132209,7 +132209,7 @@
     "release_date": "2023-10-05",
     "hf_id": "KoalaAI/Text-Moderation",
     "provider": "KoalaAI",
-    "hf_downloads": 17842,
+    "hf_downloads": 18098,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -132265,7 +132265,7 @@
     "release_date": "2024-05-13",
     "hf_id": "google/paligemma-3b-ft-cococap-448",
     "provider": "Google",
-    "hf_downloads": 139821,
+    "hf_downloads": 143868,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -132707,7 +132707,7 @@
     "release_date": "2024-04-12",
     "hf_id": "Snowflake/snowflake-arctic-embed-m-long",
     "provider": "Snowflake",
-    "hf_downloads": 88927,
+    "hf_downloads": 90387,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -133921,7 +133921,7 @@
     "release_date": "2023-11-17",
     "hf_id": "sdadas/mmlw-roberta-large",
     "provider": "sdadas",
-    "hf_downloads": 7691,
+    "hf_downloads": 7791,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -133976,7 +133976,7 @@
     "release_date": "2024-03-16",
     "hf_id": "BAAI/bge-reranker-v2-gemma",
     "provider": "BAAI",
-    "hf_downloads": 9086,
+    "hf_downloads": 9344,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -134957,7 +134957,7 @@
     "release_date": "2022-03-02",
     "hf_id": "google/canine-c",
     "provider": "Google",
-    "hf_downloads": 74869,
+    "hf_downloads": 75409,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -135013,7 +135013,7 @@
     "release_date": "2024-09-12",
     "hf_id": "stepfun-ai/GOT-OCR2_0",
     "provider": "stepfun-ai",
-    "hf_downloads": 114817,
+    "hf_downloads": 116435,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -135877,7 +135877,7 @@
     "release_date": "2022-03-02",
     "hf_id": "sentence-transformers/multi-qa-distilbert-cos-v1",
     "provider": "Sentence Transformers",
-    "hf_downloads": 54771,
+    "hf_downloads": 55219,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -135932,7 +135932,7 @@
     "release_date": "2023-10-10",
     "hf_id": "llmrails/ember-v1",
     "provider": "llmrails",
-    "hf_downloads": 5005,
+    "hf_downloads": 5099,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -136362,7 +136362,7 @@
     "release_date": "2024-07-04",
     "hf_id": "deepseek-ai/ESFT-vanilla-lite",
     "provider": "DeepSeek",
-    "hf_downloads": 740,
+    "hf_downloads": 747,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -136858,7 +136858,7 @@
     "release_date": "2023-05-18",
     "hf_id": "DavidLanz/uuu_fine_tune_taipower",
     "provider": "DavidLanz",
-    "hf_downloads": 502,
+    "hf_downloads": 509,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -136913,7 +136913,7 @@
     "release_date": "2023-10-17",
     "hf_id": "DavidLanz/uuu_fine_tune_gpt2",
     "provider": "DavidLanz",
-    "hf_downloads": 548,
+    "hf_downloads": 553,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -136969,7 +136969,7 @@
     "release_date": "2024-10-09",
     "hf_id": "OpenGVLab/Mono-InternVL-2B",
     "provider": "OpenGVLab",
-    "hf_downloads": 410,
+    "hf_downloads": 417,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -137239,7 +137239,7 @@
     "release_date": "2024-10-06",
     "hf_id": "antoinelouis/french-bge-m3",
     "provider": "antoinelouis",
-    "hf_downloads": 425,
+    "hf_downloads": 442,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -137837,7 +137837,7 @@
     "release_date": "2023-10-30",
     "hf_id": "aisingapore/SEA-LION-v1-7B",
     "provider": "aisingapore",
-    "hf_downloads": 405,
+    "hf_downloads": 410,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -137892,7 +137892,7 @@
     "release_date": "2024-02-01",
     "hf_id": "aisingapore/SEA-LION-v1-7B-IT",
     "provider": "aisingapore",
-    "hf_downloads": 211,
+    "hf_downloads": 216,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -138728,7 +138728,7 @@
     "release_date": "2024-07-29",
     "hf_id": "NousResearch/Hermes-3-Llama-3.1-70B",
     "provider": "NousResearch",
-    "hf_downloads": 1715,
+    "hf_downloads": 1735,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -138943,7 +138943,7 @@
     "release_date": "2024-07-08",
     "hf_id": "RedHatAI/gemma-2-9b-it-FP8",
     "provider": "RedHatAI",
-    "hf_downloads": 763,
+    "hf_downloads": 772,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -138998,7 +138998,7 @@
     "release_date": "2024-07-23",
     "hf_id": "RedHatAI/Meta-Llama-3.1-8B-Instruct-FP8-dynamic",
     "provider": "RedHatAI",
-    "hf_downloads": 13524,
+    "hf_downloads": 13676,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -139582,7 +139582,7 @@
     "release_date": "2024-10-30",
     "hf_id": "aisingapore/Gemma-SEA-LION-v3-9B-IT",
     "provider": "aisingapore",
-    "hf_downloads": 3315,
+    "hf_downloads": 3329,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -141422,7 +141422,7 @@
     "release_date": "2023-02-13",
     "hf_id": "EleutherAI/pythia-410m-deduped",
     "provider": "EleutherAI",
-    "hf_downloads": 40184,
+    "hf_downloads": 40536,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -141477,7 +141477,7 @@
     "release_date": "2023-05-22",
     "hf_id": "thoriqfy/indobert-emotion-classification",
     "provider": "thoriqfy",
-    "hf_downloads": 167891,
+    "hf_downloads": 167928,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -141532,7 +141532,7 @@
     "release_date": "2024-03-29",
     "hf_id": "crypter70/IndoBERT-Sentiment-Analysis",
     "provider": "crypter70",
-    "hf_downloads": 168058,
+    "hf_downloads": 168094,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -142182,7 +142182,7 @@
     "release_date": "2024-01-22",
     "hf_id": "Qwen/Qwen1.5-0.5B",
     "provider": "Alibaba",
-    "hf_downloads": 38319,
+    "hf_downloads": 39043,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -142403,7 +142403,7 @@
     "release_date": "2022-03-02",
     "hf_id": "google/canine-s",
     "provider": "Google",
-    "hf_downloads": 6068,
+    "hf_downloads": 6208,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -142877,7 +142877,7 @@
     "release_date": "2022-03-02",
     "hf_id": "monologg/kobert",
     "provider": "monologg",
-    "hf_downloads": 444294,
+    "hf_downloads": 453610,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -144051,7 +144051,7 @@
     "release_date": "2024-05-06",
     "hf_id": "corto-ai/nomic-embed-text-v1",
     "provider": "corto-ai",
-    "hf_downloads": 4211,
+    "hf_downloads": 4223,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -144107,7 +144107,7 @@
     "release_date": "2024-10-21",
     "hf_id": "mit-han-lab/vila-u-7b-256",
     "provider": "mit-han-lab",
-    "hf_downloads": 87,
+    "hf_downloads": 90,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -144974,7 +144974,7 @@
     "release_date": "2022-04-05",
     "hf_id": "BM-K/KoSimCSE-roberta",
     "provider": "BM-K",
-    "hf_downloads": 72189,
+    "hf_downloads": 74496,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -145029,7 +145029,7 @@
     "release_date": "2023-05-21",
     "hf_id": "setu4993/LEALLA-base",
     "provider": "setu4993",
-    "hf_downloads": 142692,
+    "hf_downloads": 142733,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -145247,7 +145247,7 @@
     "release_date": "2022-03-02",
     "hf_id": "shibing624/macbert4csc-base-chinese",
     "provider": "shibing624",
-    "hf_downloads": 8157,
+    "hf_downloads": 8252,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -145302,7 +145302,7 @@
     "release_date": "2024-09-18",
     "hf_id": "CalamitousFelicitousness/Qwen2.5-32B-Instruct-fp8-dynamic",
     "provider": "CalamitousFelicitousness",
-    "hf_downloads": 61,
+    "hf_downloads": 62,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -145575,7 +145575,7 @@
     "release_date": "2022-03-02",
     "hf_id": "sonoisa/t5-base-japanese",
     "provider": "sonoisa",
-    "hf_downloads": 1430,
+    "hf_downloads": 1466,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -145630,7 +145630,7 @@
     "release_date": "2024-04-16",
     "hf_id": "DiTy/bi-encoder-russian-msmarco",
     "provider": "DiTy",
-    "hf_downloads": 174,
+    "hf_downloads": 179,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -145742,7 +145742,7 @@
     "release_date": "2024-08-22",
     "hf_id": "pkshatech/GLuCoSE-base-ja-v2",
     "provider": "pkshatech",
-    "hf_downloads": 7487,
+    "hf_downloads": 7611,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -149286,7 +149286,7 @@
     "release_date": "2023-12-22",
     "hf_id": "Dongjin-kr/ko-reranker",
     "provider": "Dongjin-kr",
-    "hf_downloads": 15165,
+    "hf_downloads": 15223,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -149390,7 +149390,7 @@
     "release_date": "2024-07-22",
     "hf_id": "CofeAI/FLM-2-52B-Instruct-2407",
     "provider": "CofeAI",
-    "hf_downloads": 965,
+    "hf_downloads": 973,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -149863,7 +149863,7 @@
     "release_date": "2022-03-02",
     "hf_id": "s-nlp/roberta-base-formality-ranker",
     "provider": "s-nlp",
-    "hf_downloads": 8444,
+    "hf_downloads": 8517,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -149918,7 +149918,7 @@
     "release_date": "2022-09-27",
     "hf_id": "Voicelab/vlt5-base-keywords",
     "provider": "Voicelab",
-    "hf_downloads": 69601,
+    "hf_downloads": 70350,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -149973,7 +149973,7 @@
     "release_date": "2023-02-28",
     "hf_id": "EleutherAI/pythia-12b",
     "provider": "EleutherAI",
-    "hf_downloads": 8771,
+    "hf_downloads": 8969,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -150028,7 +150028,7 @@
     "release_date": "2024-06-19",
     "hf_id": "snunlp/KR-SBERT-Medium-klueNLI-klueSTS",
     "provider": "snunlp",
-    "hf_downloads": 123,
+    "hf_downloads": 126,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -152609,7 +152609,7 @@
     "release_date": "2023-04-10",
     "hf_id": "baffo32/decapoda-research-llama-7B-hf",
     "provider": "baffo32",
-    "hf_downloads": 1072,
+    "hf_downloads": 1087,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -153620,7 +153620,7 @@
     "release_date": "2024-08-18",
     "hf_id": "markrodrigo/Llama-3.1-8B-Instruct-Spatial-SQL-1.0",
     "provider": "markrodrigo",
-    "hf_downloads": 32,
+    "hf_downloads": 34,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -155046,7 +155046,7 @@
     "release_date": "2024-09-20",
     "hf_id": "Vikhrmodels/Vikhr-Nemo-12B-Instruct-R-21-09-24",
     "provider": "Vikhrmodels",
-    "hf_downloads": 3125,
+    "hf_downloads": 3128,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -156561,7 +156561,7 @@
     "release_date": "2023-08-16",
     "hf_id": "ipipan/silver-retriever-base-v1",
     "provider": "ipipan",
-    "hf_downloads": 13813,
+    "hf_downloads": 13839,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -156616,7 +156616,7 @@
     "release_date": "2024-01-22",
     "hf_id": "ssary/XLM-RoBERTa-German-sentiment",
     "provider": "ssary",
-    "hf_downloads": 212,
+    "hf_downloads": 219,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -157609,7 +157609,7 @@
     "release_date": "2023-10-10",
     "hf_id": "BAAI/AquilaChat2-7B",
     "provider": "BAAI",
-    "hf_downloads": 429,
+    "hf_downloads": 437,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -157664,7 +157664,7 @@
     "release_date": "2023-10-11",
     "hf_id": "BAAI/AquilaChat2-34B",
     "provider": "BAAI",
-    "hf_downloads": 194,
+    "hf_downloads": 196,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -157762,7 +157762,7 @@
     "release_date": "2024-03-28",
     "hf_id": "SkywalkerLu/TransHLA_I",
     "provider": "SkywalkerLu",
-    "hf_downloads": 810,
+    "hf_downloads": 813,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -158364,7 +158364,7 @@
     "release_date": "2024-01-22",
     "hf_id": "Qwen/Qwen1.5-1.8B",
     "provider": "Alibaba",
-    "hf_downloads": 15751,
+    "hf_downloads": 15949,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -160696,7 +160696,7 @@
     "release_date": "2024-07-18",
     "hf_id": "SillyTilly/mistralai_Mistral-Nemo-Instruct-2407",
     "provider": "SillyTilly",
-    "hf_downloads": 59,
+    "hf_downloads": 60,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -162160,7 +162160,7 @@
     "release_date": "2024-02-27",
     "hf_id": "dunzhang/stella-mrl-large-zh-v3.5-1792d",
     "provider": "dunzhang",
-    "hf_downloads": 475,
+    "hf_downloads": 482,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -162486,7 +162486,7 @@
     "release_date": "2023-05-19",
     "hf_id": "intfloat/e5-base-v2",
     "provider": "Microsoft",
-    "hf_downloads": 945307,
+    "hf_downloads": 958350,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -162976,7 +162976,7 @@
     "release_date": "2024-07-23",
     "hf_id": "RedHatAI/Meta-Llama-3.1-70B-Instruct-FP8",
     "provider": "RedHatAI",
-    "hf_downloads": 144476,
+    "hf_downloads": 146773,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -163790,7 +163790,7 @@
     "release_date": "2022-03-02",
     "hf_id": "tals/albert-xlarge-vitaminc-mnli",
     "provider": "tals",
-    "hf_downloads": 50714,
+    "hf_downloads": 51591,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -163845,7 +163845,7 @@
     "release_date": "2024-08-09",
     "hf_id": "bespokelabs/Bespoke-MiniCheck-7B",
     "provider": "bespokelabs",
-    "hf_downloads": 2252,
+    "hf_downloads": 2279,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -164594,7 +164594,7 @@
     "release_date": "2023-09-21",
     "hf_id": "owkin/phikon",
     "provider": "owkin",
-    "hf_downloads": 33715,
+    "hf_downloads": 33960,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -166202,7 +166202,7 @@
     "release_date": "2024-10-31",
     "hf_id": "HuggingFaceTB/SmolLM2-360M",
     "provider": "HuggingFace",
-    "hf_downloads": 138343,
+    "hf_downloads": 139763,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -168820,7 +168820,7 @@
     "release_date": "2024-01-22",
     "hf_id": "EleutherAI/pythia-160m-data-seed1",
     "provider": "EleutherAI",
-    "hf_downloads": 3002,
+    "hf_downloads": 3029,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -171485,7 +171485,7 @@
     "release_date": "2022-03-02",
     "hf_id": "sentence-transformers/stsb-roberta-large",
     "provider": "Sentence Transformers",
-    "hf_downloads": 3065,
+    "hf_downloads": 3094,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -171540,7 +171540,7 @@
     "release_date": "2024-09-24",
     "hf_id": "nlpai-lab/KoE5",
     "provider": "nlpai-lab",
-    "hf_downloads": 2105,
+    "hf_downloads": 2136,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -172263,7 +172263,7 @@
     "release_date": "2022-07-25",
     "hf_id": "sdadas/st-polish-paraphrase-from-mpnet",
     "provider": "sdadas",
-    "hf_downloads": 3069,
+    "hf_downloads": 3117,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -172318,7 +172318,7 @@
     "release_date": "2024-07-14",
     "hf_id": "HuggingFaceTB/SmolLM-1.7B",
     "provider": "HuggingFace",
-    "hf_downloads": 27942,
+    "hf_downloads": 28200,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -172706,7 +172706,7 @@
     "release_date": "2024-06-15",
     "hf_id": "gokaygokay/sd3-long-captioner-v2",
     "provider": "gokaygokay",
-    "hf_downloads": 84,
+    "hf_downloads": 86,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -172762,7 +172762,7 @@
     "release_date": "2024-06-24",
     "hf_id": "gokaygokay/Florence-2-SD3-Captioner",
     "provider": "gokaygokay",
-    "hf_downloads": 3576,
+    "hf_downloads": 3595,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -172818,7 +172818,7 @@
     "release_date": "2024-08-23",
     "hf_id": "gokaygokay/Florence-2-Flux",
     "provider": "gokaygokay",
-    "hf_downloads": 1239,
+    "hf_downloads": 1258,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -172874,7 +172874,7 @@
     "release_date": "2024-08-25",
     "hf_id": "gokaygokay/Florence-2-Flux-Large",
     "provider": "gokaygokay",
-    "hf_downloads": 3809,
+    "hf_downloads": 3834,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -172929,7 +172929,7 @@
     "release_date": "2024-08-26",
     "hf_id": "gokaygokay/Flux-Prompt-Enhance",
     "provider": "gokaygokay",
-    "hf_downloads": 1135,
+    "hf_downloads": 1162,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -173469,7 +173469,7 @@
     "release_date": "2022-03-02",
     "hf_id": "sentence-transformers/distiluse-base-multilingual-cased",
     "provider": "Sentence Transformers",
-    "hf_downloads": 46224,
+    "hf_downloads": 47724,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -173524,7 +173524,7 @@
     "release_date": "2024-04-19",
     "hf_id": "mozilla-ai/Meta-Llama-3-70B-Instruct-llamafile",
     "provider": "mozilla-ai",
-    "hf_downloads": 169,
+    "hf_downloads": 170,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -173740,7 +173740,7 @@
     "release_date": "2024-08-19",
     "hf_id": "fyaronskiy/ruRoberta-large-ru-go-emotions",
     "provider": "fyaronskiy",
-    "hf_downloads": 2602,
+    "hf_downloads": 2623,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -176707,7 +176707,7 @@
     "release_date": "2024-06-15",
     "hf_id": "microsoft/Florence-2-base-ft",
     "provider": "Microsoft",
-    "hf_downloads": 223154,
+    "hf_downloads": 225620,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -177712,7 +177712,7 @@
     "release_date": "2024-10-30",
     "hf_id": "aisingapore/Gemma-SEA-LION-v3-9B",
     "provider": "aisingapore",
-    "hf_downloads": 220,
+    "hf_downloads": 226,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -177978,7 +177978,7 @@
     "release_date": "2022-03-02",
     "hf_id": "cointegrated/LaBSE-en-ru",
     "provider": "cointegrated",
-    "hf_downloads": 27146,
+    "hf_downloads": 27228,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -178033,7 +178033,7 @@
     "release_date": "2024-06-04",
     "hf_id": "yentinglin/Llama-3-Taiwan-8B-Instruct",
     "provider": "yentinglin",
-    "hf_downloads": 2093,
+    "hf_downloads": 2120,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -178088,7 +178088,7 @@
     "release_date": "2024-06-27",
     "hf_id": "orbis-marianne/deberta-v3-rel-class",
     "provider": "orbis-marianne",
-    "hf_downloads": 46860,
+    "hf_downloads": 47449,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -178143,7 +178143,7 @@
     "release_date": "2024-07-16",
     "hf_id": "orbis-marianne/deberta-v3-sta-class",
     "provider": "orbis-marianne",
-    "hf_downloads": 46830,
+    "hf_downloads": 47417,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -178198,7 +178198,7 @@
     "release_date": "2024-07-16",
     "hf_id": "orbis-marianne/deberta-v3-sta-rel",
     "provider": "orbis-marianne",
-    "hf_downloads": 46869,
+    "hf_downloads": 47458,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -179474,7 +179474,7 @@
     "release_date": "2023-05-15",
     "hf_id": "seara/rubert-base-cased-russian-sentiment",
     "provider": "seara",
-    "hf_downloads": 1121,
+    "hf_downloads": 1147,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -179529,7 +179529,7 @@
     "release_date": "2024-06-04",
     "hf_id": "Qwen/Qwen2-7B",
     "provider": "Alibaba",
-    "hf_downloads": 219788,
+    "hf_downloads": 220786,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -182473,7 +182473,7 @@
     "release_date": "2024-07-17",
     "hf_id": "StyleDistance/styledistance",
     "provider": "StyleDistance",
-    "hf_downloads": 24978,
+    "hf_downloads": 25247,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -184136,7 +184136,7 @@
     "release_date": "2024-07-23",
     "hf_id": "RedHatAI/Meta-Llama-3.1-70B-Instruct-FP8-dynamic",
     "provider": "RedHatAI",
-    "hf_downloads": 512,
+    "hf_downloads": 519,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -184185,7 +184185,7 @@
     "release_date": "2024-07-23",
     "hf_id": "RedHatAI/Meta-Llama-3.1-405B-Instruct-FP8-dynamic",
     "provider": "RedHatAI",
-    "hf_downloads": 1930,
+    "hf_downloads": 1956,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -184234,7 +184234,7 @@
     "release_date": "2024-07-23",
     "hf_id": "RedHatAI/Meta-Llama-3.1-405B-Instruct-FP8",
     "provider": "RedHatAI",
-    "hf_downloads": 813,
+    "hf_downloads": 827,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -184283,7 +184283,7 @@
     "release_date": "2024-07-25",
     "hf_id": "RedHatAI/Mistral-Large-Instruct-2407-FP8",
     "provider": "RedHatAI",
-    "hf_downloads": 173,
+    "hf_downloads": 179,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -184332,7 +184332,7 @@
     "release_date": "2024-08-01",
     "hf_id": "RedHatAI/Meta-Llama-3.1-405B-FP8",
     "provider": "RedHatAI",
-    "hf_downloads": 108,
+    "hf_downloads": 112,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -184381,7 +184381,7 @@
     "release_date": "2024-09-26",
     "hf_id": "RedHatAI/Llama-3.2-3B-Instruct-FP8",
     "provider": "RedHatAI",
-    "hf_downloads": 1497,
+    "hf_downloads": 1510,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -184639,7 +184639,7 @@
     "release_date": "2024-11-08",
     "hf_id": "Qwen/Qwen2.5-Coder-14B",
     "provider": "Alibaba",
-    "hf_downloads": 4123,
+    "hf_downloads": 4197,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -184965,7 +184965,7 @@
     "release_date": "2024-06-07",
     "hf_id": "nm-testing/tinyllama-oneshot-w4a16-group128-v2",
     "provider": "nm-testing",
-    "hf_downloads": 593,
+    "hf_downloads": 604,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -185020,7 +185020,7 @@
     "release_date": "2024-06-07",
     "hf_id": "nm-testing/tinyllama-oneshot-w4a16-channel-v2",
     "provider": "nm-testing",
-    "hf_downloads": 1207,
+    "hf_downloads": 1259,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -185075,7 +185075,7 @@
     "release_date": "2024-06-25",
     "hf_id": "nm-testing/tinyllama-oneshot-w8a16-per-channel",
     "provider": "nm-testing",
-    "hf_downloads": 54,
+    "hf_downloads": 55,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -185130,7 +185130,7 @@
     "release_date": "2024-06-26",
     "hf_id": "nm-testing/Meta-Llama-3-8B-FP8-compressed-tensors-test",
     "provider": "nm-testing",
-    "hf_downloads": 1590,
+    "hf_downloads": 1608,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -185185,7 +185185,7 @@
     "release_date": "2024-07-17",
     "hf_id": "nm-testing/Meta-Llama-3-8B-Instruct-nonuniform-test",
     "provider": "nm-testing",
-    "hf_downloads": 1044,
+    "hf_downloads": 1062,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -185240,7 +185240,7 @@
     "release_date": "2024-07-24",
     "hf_id": "nm-testing/Qwen2-1.5B-Instruct-FP8W8",
     "provider": "nm-testing",
-    "hf_downloads": 142,
+    "hf_downloads": 151,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -185890,7 +185890,7 @@
     "release_date": "2024-11-22",
     "hf_id": "sbintuitions/sarashina-embedding-v1-1b",
     "provider": "sbintuitions",
-    "hf_downloads": 717,
+    "hf_downloads": 731,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -189851,7 +189851,7 @@
     "release_date": "2022-03-02",
     "hf_id": "setu4993/LaBSE",
     "provider": "setu4993",
-    "hf_downloads": 8809,
+    "hf_downloads": 8914,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -196560,7 +196560,7 @@
     "release_date": "2024-09-02",
     "hf_id": "relik-ie/relik-reader-deberta-v3-large-re-wikipedia",
     "provider": "relik-ie",
-    "hf_downloads": 208,
+    "hf_downloads": 217,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -197731,7 +197731,7 @@
     "release_date": "2022-12-06",
     "hf_id": "dh-unibe/trocr-kurrent",
     "provider": "dh-unibe",
-    "hf_downloads": 4193,
+    "hf_downloads": 4299,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -199777,7 +199777,7 @@
     "release_date": "2023-12-13",
     "hf_id": "StephanAkkerman/FinTwitBERT-sentiment",
     "provider": "StephanAkkerman",
-    "hf_downloads": 17743,
+    "hf_downloads": 18032,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -201447,7 +201447,7 @@
     "release_date": "2022-03-02",
     "hf_id": "GroNLP/gpt2-small-dutch",
     "provider": "GroNLP",
-    "hf_downloads": 13510,
+    "hf_downloads": 13811,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -205114,7 +205114,7 @@
     "release_date": "2023-11-21",
     "hf_id": "OrdalieTech/Solon-embeddings-base-0.1",
     "provider": "OrdalieTech",
-    "hf_downloads": 669,
+    "hf_downloads": 675,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -206607,7 +206607,7 @@
     "release_date": "2023-09-26",
     "hf_id": "rrivera1849/LUAR-MUD",
     "provider": "rrivera1849",
-    "hf_downloads": 164008,
+    "hf_downloads": 164942,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -210980,7 +210980,7 @@
     "release_date": "2024-09-25",
     "hf_id": "alpindale/Llama-Guard-3-1B",
     "provider": "alpindale",
-    "hf_downloads": 716,
+    "hf_downloads": 723,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -211673,7 +211673,7 @@
     "release_date": "2024-09-25",
     "hf_id": "RedHatAI/Llama-3.2-3B-Instruct-FP8-dynamic",
     "provider": "RedHatAI",
-    "hf_downloads": 2210,
+    "hf_downloads": 2235,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -213314,7 +213314,7 @@
     "release_date": "2022-12-26",
     "hf_id": "intfloat/e5-large",
     "provider": "Microsoft",
-    "hf_downloads": 129255,
+    "hf_downloads": 136590,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -214576,7 +214576,7 @@
     "release_date": "2024-10-15",
     "hf_id": "conservationxlabs/miewid-msv3",
     "provider": "conservationxlabs",
-    "hf_downloads": 781027,
+    "hf_downloads": 802271,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -221797,7 +221797,7 @@
     "release_date": "2024-08-28",
     "hf_id": "TeeZee/Qra-13B-chat",
     "provider": "TeeZee",
-    "hf_downloads": 1814,
+    "hf_downloads": 1845,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -222222,7 +222222,7 @@
     "release_date": "2023-03-07",
     "hf_id": "dh-unibe/trocr-kurrent-XVI-XVII",
     "provider": "dh-unibe",
-    "hf_downloads": 1383,
+    "hf_downloads": 1386,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -222645,7 +222645,7 @@
     "release_date": "2024-07-24",
     "hf_id": "NousResearch/Meta-Llama-3.1-8B",
     "provider": "NousResearch",
-    "hf_downloads": 30203,
+    "hf_downloads": 30814,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -226546,7 +226546,7 @@
     "release_date": "2024-02-02",
     "hf_id": "chatdb/natural-sql-7b",
     "provider": "chatdb",
-    "hf_downloads": 880,
+    "hf_downloads": 892,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -227472,7 +227472,7 @@
     "release_date": "2024-11-10",
     "hf_id": "alea-institute/kl3m-003-1.7b",
     "provider": "alea-institute",
-    "hf_downloads": 898,
+    "hf_downloads": 909,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -233367,7 +233367,7 @@
     "release_date": "2024-01-24",
     "hf_id": "Salesforce/SFR-Embedding-Mistral",
     "provider": "Salesforce",
-    "hf_downloads": 25191,
+    "hf_downloads": 25505,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -234149,7 +234149,7 @@
     "release_date": "2024-08-06",
     "hf_id": "utter-project/EuroLLM-1.7B-Instruct",
     "provider": "utter-project",
-    "hf_downloads": 9545,
+    "hf_downloads": 9681,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -236969,7 +236969,7 @@
     "release_date": "2024-09-23",
     "hf_id": "onnx-community/Qwen2.5-0.5B-Instruct",
     "provider": "onnx-community",
-    "hf_downloads": 54786,
+    "hf_downloads": 55702,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -237025,7 +237025,7 @@
     "release_date": "2024-09-23",
     "hf_id": "onnx-community/Qwen2.5-Coder-1.5B-Instruct",
     "provider": "onnx-community",
-    "hf_downloads": 1560,
+    "hf_downloads": 1589,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -237080,7 +237080,7 @@
     "release_date": "2024-09-23",
     "hf_id": "onnx-community/Qwen2.5-1.5B-Instruct",
     "provider": "onnx-community",
-    "hf_downloads": 9391,
+    "hf_downloads": 9577,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -237136,7 +237136,7 @@
     "release_date": "2024-11-12",
     "hf_id": "onnx-community/Qwen2.5-Coder-0.5B-Instruct",
     "provider": "onnx-community",
-    "hf_downloads": 2738,
+    "hf_downloads": 2809,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -237192,7 +237192,7 @@
     "release_date": "2025-01-20",
     "hf_id": "onnx-community/DeepSeek-R1-Distill-Qwen-1.5B-ONNX",
     "provider": "onnx-community",
-    "hf_downloads": 1618,
+    "hf_downloads": 1750,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -241587,7 +241587,7 @@
     "release_date": "2022-03-02",
     "hf_id": "ProsusAI/finbert",
     "provider": "ProsusAI",
-    "hf_downloads": 3303144,
+    "hf_downloads": 3338914,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -241642,7 +241642,7 @@
     "release_date": "2024-06-14",
     "hf_id": "routellm/bert_gpt4_augmented",
     "provider": "routellm",
-    "hf_downloads": 107686,
+    "hf_downloads": 107748,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -242299,7 +242299,7 @@
     "release_date": "2024-07-04",
     "hf_id": "h2oai/h2o-danube3-500m-chat",
     "provider": "h2oai",
-    "hf_downloads": 329733,
+    "hf_downloads": 342274,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -246087,7 +246087,7 @@
     "release_date": "2022-03-02",
     "hf_id": "sentence-transformers/quora-distilbert-multilingual",
     "provider": "Sentence Transformers",
-    "hf_downloads": 51786,
+    "hf_downloads": 52753,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -247958,7 +247958,7 @@
     "release_date": "2024-04-01",
     "hf_id": "fla-hub/transformer-1.3B-100B",
     "provider": "fla-hub",
-    "hf_downloads": 10139,
+    "hf_downloads": 10180,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -252906,7 +252906,7 @@
     "release_date": "2025-02-13",
     "hf_id": "humain-ai/ALLaM-7B-Instruct-preview",
     "provider": "humain-ai",
-    "hf_downloads": 8690,
+    "hf_downloads": 8268,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -253389,7 +253389,7 @@
     "release_date": "2024-07-16",
     "hf_id": "google/shieldgemma-9b",
     "provider": "Google",
-    "hf_downloads": 4000,
+    "hf_downloads": 4023,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -254240,7 +254240,7 @@
     "release_date": "2023-09-25",
     "hf_id": "pfnet/plamo-13b",
     "provider": "pfnet",
-    "hf_downloads": 285,
+    "hf_downloads": 289,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -256315,7 +256315,7 @@
     "release_date": "2024-09-25",
     "hf_id": "onnx-community/Llama-3.2-1B-Instruct-ONNX",
     "provider": "onnx-community",
-    "hf_downloads": 3838,
+    "hf_downloads": 3915,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -256370,7 +256370,7 @@
     "release_date": "2024-09-25",
     "hf_id": "onnx-community/Llama-3.2-3B-Instruct-ONNX",
     "provider": "onnx-community",
-    "hf_downloads": 993,
+    "hf_downloads": 1012,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -256425,7 +256425,7 @@
     "release_date": "2024-09-27",
     "hf_id": "onnx-community/Llama-3.2-1B-Instruct-q4f16",
     "provider": "onnx-community",
-    "hf_downloads": 1249,
+    "hf_downloads": 1266,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -256702,7 +256702,7 @@
     "release_date": "2022-03-02",
     "hf_id": "dbmdz/german-gpt2",
     "provider": "dbmdz",
-    "hf_downloads": 3885,
+    "hf_downloads": 3936,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -258353,7 +258353,7 @@
     "release_date": "2024-07-15",
     "hf_id": "HuggingFaceTB/SmolLM-1.7B-Instruct",
     "provider": "HuggingFace",
-    "hf_downloads": 13551,
+    "hf_downloads": 13712,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -258888,7 +258888,7 @@
     "release_date": "2024-12-06",
     "hf_id": "ibm-granite/granite-3.1-3b-a800m-instruct",
     "provider": "IBM",
-    "hf_downloads": 24794,
+    "hf_downloads": 25317,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -261552,7 +261552,7 @@
     "release_date": "2024-01-16",
     "hf_id": "EleutherAI/pythia-160m-weight-seed1",
     "provider": "EleutherAI",
-    "hf_downloads": 1751,
+    "hf_downloads": 1765,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -261607,7 +261607,7 @@
     "release_date": "2024-01-17",
     "hf_id": "EleutherAI/pythia-160m-weight-seed2",
     "provider": "EleutherAI",
-    "hf_downloads": 1554,
+    "hf_downloads": 1568,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -261774,7 +261774,7 @@
     "release_date": "2023-08-02",
     "hf_id": "BAAI/bge-large-zh",
     "provider": "BAAI",
-    "hf_downloads": 2622,
+    "hf_downloads": 2642,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -261829,7 +261829,7 @@
     "release_date": "2025-01-23",
     "hf_id": "Qwen/Qwen2.5-14B-Instruct-1M",
     "provider": "Alibaba",
-    "hf_downloads": 37553,
+    "hf_downloads": 19718,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -266884,7 +266884,7 @@
     "release_date": "2024-02-14",
     "hf_id": "PipableAI/pip-sql-1.3b",
     "provider": "PipableAI",
-    "hf_downloads": 971,
+    "hf_downloads": 984,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -271767,7 +271767,7 @@
     "release_date": "2024-03-16",
     "hf_id": "BAAI/bge-reranker-v2-minicpm-layerwise",
     "provider": "BAAI",
-    "hf_downloads": 179571,
+    "hf_downloads": 179830,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -272756,7 +272756,7 @@
     "release_date": "2022-03-02",
     "hf_id": "sentence-transformers/paraphrase-TinyBERT-L6-v2",
     "provider": "Sentence Transformers",
-    "hf_downloads": 27833,
+    "hf_downloads": 28159,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -272811,7 +272811,7 @@
     "release_date": "2023-08-09",
     "hf_id": "h2oai/h2ogpt-4096-llama2-70b-chat",
     "provider": "h2oai",
-    "hf_downloads": 58687,
+    "hf_downloads": 58790,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -273072,7 +273072,7 @@
     "release_date": "2023-11-08",
     "hf_id": "dh-unibe/trocr-medieval-escriptmask",
     "provider": "dh-unibe",
-    "hf_downloads": 1999,
+    "hf_downloads": 2000,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -273568,7 +273568,7 @@
     "release_date": "2024-11-18",
     "hf_id": "HuggingFaceTB/SmolVLM-Instruct",
     "provider": "HuggingFace",
-    "hf_downloads": 16953,
+    "hf_downloads": 17200,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -274163,7 +274163,7 @@
     "release_date": "2024-07-24",
     "hf_id": "dnhkng/RYS-XLarge",
     "provider": "dnhkng",
-    "hf_downloads": 197,
+    "hf_downloads": 198,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -275503,7 +275503,7 @@
     "release_date": "2024-05-22",
     "hf_id": "taroyz/timeout_prediction_model",
     "provider": "taroyz",
-    "hf_downloads": 54856,
+    "hf_downloads": 55570,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -277038,7 +277038,7 @@
     "release_date": "2023-09-29",
     "hf_id": "HiTZ/GoLLIE-34B",
     "provider": "HiTZ",
-    "hf_downloads": 265,
+    "hf_downloads": 266,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -277746,7 +277746,7 @@
     "release_date": "2024-02-05",
     "hf_id": "fblgit/UNA-SimpleSmaug-34b-v1beta",
     "provider": "fblgit",
-    "hf_downloads": 9319,
+    "hf_downloads": 9466,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -278702,7 +278702,7 @@
     "release_date": "2024-08-09",
     "hf_id": "5CD-AI/Vintern-1B-v2",
     "provider": "5CD-AI",
-    "hf_downloads": 336,
+    "hf_downloads": 341,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -278758,7 +278758,7 @@
     "release_date": "2024-10-22",
     "hf_id": "5CD-AI/Vintern-3B-beta",
     "provider": "5CD-AI",
-    "hf_downloads": 506,
+    "hf_downloads": 516,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -278814,7 +278814,7 @@
     "release_date": "2025-01-11",
     "hf_id": "5CD-AI/Vintern-1B-v3_5",
     "provider": "5CD-AI",
-    "hf_downloads": 2610,
+    "hf_downloads": 2532,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -279361,7 +279361,7 @@
     "release_date": "2023-05-30",
     "hf_id": "QuixiAI/samantha-falcon-7b",
     "provider": "QuixiAI",
-    "hf_downloads": 280,
+    "hf_downloads": 281,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -279416,7 +279416,7 @@
     "release_date": "2024-04-30",
     "hf_id": "dphn/dolphin-2.9-llama3-8b-1m",
     "provider": "dphn",
-    "hf_downloads": 60,
+    "hf_downloads": 62,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -279471,7 +279471,7 @@
     "release_date": "2024-05-22",
     "hf_id": "dphn/dolphin-2.9.1-llama-3-70b",
     "provider": "dphn",
-    "hf_downloads": 9503,
+    "hf_downloads": 9663,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -279520,7 +279520,7 @@
     "release_date": "2024-07-02",
     "hf_id": "conservationxlabs/miewid-msv2",
     "provider": "conservationxlabs",
-    "hf_downloads": 95378,
+    "hf_downloads": 98207,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -279575,7 +279575,7 @@
     "release_date": "2024-07-23",
     "hf_id": "dphn/dolphin-2.9.3-mistral-nemo-12b",
     "provider": "dphn",
-    "hf_downloads": 4683,
+    "hf_downloads": 4817,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -279630,7 +279630,7 @@
     "release_date": "2025-02-02",
     "hf_id": "dphn/Dolphin3.0-Mistral-24B",
     "provider": "dphn",
-    "hf_downloads": 1197,
+    "hf_downloads": 1145,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -279686,7 +279686,7 @@
     "release_date": "2025-02-06",
     "hf_id": "dphn/Dolphin3.0-R1-Mistral-24B",
     "provider": "dphn",
-    "hf_downloads": 847,
+    "hf_downloads": 914,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -283341,7 +283341,7 @@
     "release_date": "2025-01-25",
     "hf_id": "pritamdeb68/BERTAIDetector",
     "provider": "pritamdeb68",
-    "hf_downloads": 57835,
+    "hf_downloads": 57037,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -284292,7 +284292,7 @@
     "release_date": "2023-05-04",
     "hf_id": "jerteh/Orao1-GPT",
     "provider": "jerteh",
-    "hf_downloads": 854,
+    "hf_downloads": 865,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -284832,7 +284832,7 @@
     "release_date": "2024-04-25",
     "hf_id": "RedHatAI/Meta-Llama-3-8B-Instruct-FP8",
     "provider": "RedHatAI",
-    "hf_downloads": 1045,
+    "hf_downloads": 1063,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -284887,7 +284887,7 @@
     "release_date": "2024-05-24",
     "hf_id": "RedHatAI/Meta-Llama-3-70B-Instruct-FP8",
     "provider": "RedHatAI",
-    "hf_downloads": 568,
+    "hf_downloads": 580,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -284936,7 +284936,7 @@
     "release_date": "2024-06-06",
     "hf_id": "RedHatAI/Qwen2-72B-Instruct-FP8",
     "provider": "RedHatAI",
-    "hf_downloads": 860,
+    "hf_downloads": 873,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -284985,7 +284985,7 @@
     "release_date": "2024-06-14",
     "hf_id": "RedHatAI/Qwen2-0.5B-Instruct-FP8",
     "provider": "RedHatAI",
-    "hf_downloads": 3169,
+    "hf_downloads": 3228,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -285040,7 +285040,7 @@
     "release_date": "2024-06-14",
     "hf_id": "RedHatAI/Qwen2-1.5B-Instruct-FP8",
     "provider": "RedHatAI",
-    "hf_downloads": 1104,
+    "hf_downloads": 1120,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -285095,7 +285095,7 @@
     "release_date": "2024-06-26",
     "hf_id": "RedHatAI/Mistral-7B-Instruct-v0.3-FP8",
     "provider": "RedHatAI",
-    "hf_downloads": 640,
+    "hf_downloads": 659,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -285150,7 +285150,7 @@
     "release_date": "2024-07-18",
     "hf_id": "RedHatAI/Mistral-Nemo-Instruct-2407-FP8",
     "provider": "RedHatAI",
-    "hf_downloads": 13194,
+    "hf_downloads": 13255,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -285206,7 +285206,7 @@
     "release_date": "2024-07-21",
     "hf_id": "RedHatAI/DeepSeek-Coder-V2-Instruct-FP8",
     "provider": "RedHatAI",
-    "hf_downloads": 8498,
+    "hf_downloads": 8549,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -285255,7 +285255,7 @@
     "release_date": "2024-11-27",
     "hf_id": "RedHatAI/Qwen2.5-3B-FP8-dynamic",
     "provider": "RedHatAI",
-    "hf_downloads": 606,
+    "hf_downloads": 1114,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -285310,7 +285310,7 @@
     "release_date": "2025-01-04",
     "hf_id": "RedHatAI/DeepSeek-V2.5-1210-FP8",
     "provider": "RedHatAI",
-    "hf_downloads": 39275,
+    "hf_downloads": 40347,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -285360,7 +285360,7 @@
     "release_date": "2025-02-06",
     "hf_id": "RedHatAI/Qwen2.5-VL-3B-Instruct-FP8-dynamic",
     "provider": "RedHatAI",
-    "hf_downloads": 720,
+    "hf_downloads": 748,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -285416,7 +285416,7 @@
     "release_date": "2025-02-06",
     "hf_id": "RedHatAI/Qwen2.5-VL-7B-Instruct-FP8-Dynamic",
     "provider": "RedHatAI",
-    "hf_downloads": 197584,
+    "hf_downloads": 202764,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -285472,7 +285472,7 @@
     "release_date": "2025-02-06",
     "hf_id": "RedHatAI/Qwen2.5-VL-72B-Instruct-FP8-dynamic",
     "provider": "RedHatAI",
-    "hf_downloads": 13542,
+    "hf_downloads": 13511,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -286610,7 +286610,7 @@
     "release_date": "2022-03-02",
     "hf_id": "T-Systems-onsite/cross-en-de-roberta-sentence-transformer",
     "provider": "T-Systems-onsite",
-    "hf_downloads": 227866,
+    "hf_downloads": 250261,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -289594,6 +289594,214 @@
         "level": "Q8_0",
         "bpw": 8.0,
         "vram_mb": 56800,
+        "quality": 0.995
+      }
+    ],
+    "benchmarks": {
+      "humaneval": null,
+      "mmlu_pro": null,
+      "math": null,
+      "ifeval": null,
+      "bbh": null,
+      "mmmu": null,
+      "gpqa": null,
+      "musr": null,
+      "mbpp": null,
+      "bigcodebench": null,
+      "alpacaeval": null,
+      "mmbench": null
+    }
+  },
+  {
+    "id": "ceno-9b-a3b-1m",
+    "name": "CENO-9B-A3B-1m",
+    "family": "ceno",
+    "params_b": 8.9,
+    "architecture": "moe",
+    "capabilities": [
+      "chat"
+    ],
+    "context_length": 1048576,
+    "release_date": "2026-11-09",
+    "hf_id": "CladeTeam/CENO-9B-A3B-1m",
+    "provider": "CladeTeam",
+    "hf_downloads": 657,
+    "quantizations": [
+      {
+        "level": "Q4_K_M",
+        "bpw": 4.5,
+        "vram_mb": 5006,
+        "quality": 0.94
+      },
+      {
+        "level": "Q6_K",
+        "bpw": 6.5,
+        "vram_mb": 7231,
+        "quality": 0.97
+      },
+      {
+        "level": "Q8_0",
+        "bpw": 8.0,
+        "vram_mb": 8900,
+        "quality": 0.995
+      },
+      {
+        "level": "FP16",
+        "bpw": 16.0,
+        "vram_mb": 17800,
+        "quality": 1.0
+      }
+    ],
+    "benchmarks": {
+      "humaneval": null,
+      "mmlu_pro": null,
+      "math": null,
+      "ifeval": null,
+      "bbh": null,
+      "mmmu": null,
+      "gpqa": null,
+      "musr": null,
+      "mbpp": null,
+      "bigcodebench": null,
+      "alpacaeval": null,
+      "mmbench": null
+    }
+  },
+  {
+    "id": "minicpm5-15b-a2-5b",
+    "name": "MiniCPM5-15B-A2.5B",
+    "family": "minicpm5",
+    "params_b": 15.0,
+    "architecture": "moe",
+    "capabilities": [
+      "chat"
+    ],
+    "context_length": 524288,
+    "release_date": "2026-11-18",
+    "hf_id": "openbmb/MiniCPM5-15B-A2.5B",
+    "provider": "openbmb",
+    "hf_downloads": 15,
+    "quantizations": [
+      {
+        "level": "Q4_K_M",
+        "bpw": 4.5,
+        "vram_mb": 8438,
+        "quality": 0.94
+      },
+      {
+        "level": "Q6_K",
+        "bpw": 6.5,
+        "vram_mb": 12188,
+        "quality": 0.97
+      },
+      {
+        "level": "Q8_0",
+        "bpw": 8.0,
+        "vram_mb": 15000,
+        "quality": 0.995
+      },
+      {
+        "level": "FP16",
+        "bpw": 16.0,
+        "vram_mb": 30000,
+        "quality": 1.0
+      }
+    ],
+    "benchmarks": {
+      "humaneval": null,
+      "mmlu_pro": null,
+      "math": null,
+      "ifeval": null,
+      "bbh": null,
+      "mmmu": null,
+      "gpqa": null,
+      "musr": null,
+      "mbpp": null,
+      "bigcodebench": null,
+      "alpacaeval": null,
+      "mmbench": null
+    }
+  },
+  {
+    "id": "tenet-32b-qwen2-5-unslop-v1",
+    "name": "Tenet-32B-Qwen2.5-Unslop-v1",
+    "family": "qwen",
+    "params_b": 32.8,
+    "architecture": "dense",
+    "capabilities": [
+      "chat"
+    ],
+    "context_length": 32768,
+    "release_date": "2026-11-18",
+    "hf_id": "mr-andrey-isachenko/Tenet-32B-Qwen2.5-Unslop-v1",
+    "provider": "mr-andrey-isachenko",
+    "hf_downloads": 1225,
+    "quantizations": [
+      {
+        "level": "Q4_K_M",
+        "bpw": 4.5,
+        "vram_mb": 18450,
+        "quality": 0.94
+      },
+      {
+        "level": "Q6_K",
+        "bpw": 6.5,
+        "vram_mb": 26650,
+        "quality": 0.97
+      },
+      {
+        "level": "Q8_0",
+        "bpw": 8.0,
+        "vram_mb": 32800,
+        "quality": 0.995
+      }
+    ],
+    "benchmarks": {
+      "humaneval": null,
+      "mmlu_pro": null,
+      "math": null,
+      "ifeval": null,
+      "bbh": null,
+      "mmmu": null,
+      "gpqa": null,
+      "musr": null,
+      "mbpp": null,
+      "bigcodebench": null,
+      "alpacaeval": null,
+      "mmbench": null
+    }
+  },
+  {
+    "id": "hy4-flash-w4a16-merlin",
+    "name": "Hy4-flash-W4A16-Merlin",
+    "family": "hy4",
+    "params_b": 89.6,
+    "architecture": "dense",
+    "capabilities": [
+      "chat"
+    ],
+    "context_length": 1048576,
+    "release_date": "2026-11-21",
+    "hf_id": "halt95/Hy4-flash-W4A16-Merlin",
+    "provider": "halt95",
+    "hf_downloads": 529,
+    "quantizations": [
+      {
+        "level": "Q4_K_M",
+        "bpw": 4.5,
+        "vram_mb": 50400,
+        "quality": 0.94
+      },
+      {
+        "level": "Q6_K",
+        "bpw": 6.5,
+        "vram_mb": 72800,
+        "quality": 0.97
+      },
+      {
+        "level": "Q8_0",
+        "bpw": 8.0,
+        "vram_mb": 89600,
         "quality": 0.995
       }
     ],
