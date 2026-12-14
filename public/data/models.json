@@ -63049,9 +63049,9 @@
     ],
     "context_length": 4096,
     "release_date": "2026-01-23",
-    "hf_id": "mobilint/Qwen3-0.6B",
+    "hf_id": "mobilint/Qwen3-0.6B-aries-rb",
     "provider": "mobilint",
-    "hf_downloads": 1622,
+    "hf_downloads": 1419,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -241587,7 +241587,7 @@
     "release_date": "2022-03-02",
     "hf_id": "ProsusAI/finbert",
     "provider": "ProsusAI",
-    "hf_downloads": 3175454,
+    "hf_downloads": 3143717,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -256702,7 +256702,7 @@
     "release_date": "2022-03-02",
     "hf_id": "dbmdz/german-gpt2",
     "provider": "dbmdz",
-    "hf_downloads": 4080,
+    "hf_downloads": 3907,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -272756,7 +272756,7 @@
     "release_date": "2022-03-02",
     "hf_id": "sentence-transformers/paraphrase-TinyBERT-L6-v2",
     "provider": "Sentence Transformers",
-    "hf_downloads": 19675,
+    "hf_downloads": 20054,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -286610,7 +286610,7 @@
     "release_date": "2022-03-02",
     "hf_id": "T-Systems-onsite/cross-en-de-roberta-sentence-transformer",
     "provider": "T-Systems-onsite",
-    "hf_downloads": 436845,
+    "hf_downloads": 436624,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -296638,6 +296638,55 @@
         "bpw": 16.0,
         "vram_mb": 3000,
         "quality": 1.0
+      }
+    ],
+    "benchmarks": {
+      "humaneval": null,
+      "mmlu_pro": null,
+      "math": null,
+      "ifeval": null,
+      "bbh": null,
+      "mmmu": null,
+      "gpqa": null,
+      "musr": null,
+      "mbpp": null,
+      "bigcodebench": null,
+      "alpacaeval": null,
+      "mmbench": null
+    }
+  },
+  {
+    "id": "ternary-bonsai-2-5-27b-opencl",
+    "name": "Ternary-Bonsai-2.5-27B-OpenCL",
+    "family": "ternary",
+    "params_b": 27.0,
+    "architecture": "dense",
+    "capabilities": [
+      "chat"
+    ],
+    "context_length": 4096,
+    "release_date": "2026-12-02",
+    "hf_id": "nnopt-dev/Ternary-Bonsai-2.5-27B-OpenCL",
+    "provider": "nnopt-dev",
+    "hf_downloads": 627,
+    "quantizations": [
+      {
+        "level": "Q4_K_M",
+        "bpw": 4.5,
+        "vram_mb": 15188,
+        "quality": 0.94
+      },
+      {
+        "level": "Q6_K",
+        "bpw": 6.5,
+        "vram_mb": 21938,
+        "quality": 0.97
+      },
+      {
+        "level": "Q8_0",
+        "bpw": 8.0,
+        "vram_mb": 27000,
+        "quality": 0.995
       }
     ],
     "benchmarks": {
