@@ -175577,7 +175577,7 @@
     ],
     "context_length": 262144,
     "release_date": "2026-08-02",
-    "hf_id": "endless-frontier/BigBang-v1",
+    "hf_id": "endless-frontic/BigBang-v1",
     "provider": "endless-frontier",
     "hf_downloads": 301,
     "quantizations": [
@@ -239569,7 +239569,7 @@
     ],
     "context_length": 262144,
     "release_date": "2026-09-29",
-    "hf_id": "endless-frontier/Fx-Work",
+    "hf_id": "endless-frontic/Fx-Work",
     "provider": "endless-frontier",
     "hf_downloads": 97,
     "quantizations": [
@@ -301302,6 +301302,107 @@
         "bpw": 16.0,
         "vram_mb": 40800,
         "quality": 1.0
+      }
+    ],
+    "benchmarks": {
+      "humaneval": null,
+      "mmlu_pro": null,
+      "math": null,
+      "ifeval": null,
+      "bbh": null,
+      "mmmu": null,
+      "gpqa": null,
+      "musr": null,
+      "mbpp": null,
+      "bigcodebench": null,
+      "alpacaeval": null,
+      "mmbench": null
+    }
+  },
+  {
+    "id": "qwen4-35b-a3b-pi-agent-v4-basalt",
+    "name": "Qwen4-35B-A3B-Pi-Agent-v4-Basalt",
+    "family": "qwen",
+    "params_b": 35.0,
+    "architecture": "moe",
+    "capabilities": [
+      "chat",
+      "tool_use",
+      "vision"
+    ],
+    "context_length": 4096,
+    "release_date": "2026-12-14",
+    "hf_id": "Yanyun233/Qwen4-35B-A3B-Pi-Agent-v4-Basalt",
+    "provider": "Yanyun233",
+    "hf_downloads": 2887,
+    "quantizations": [
+      {
+        "level": "Q4_K_M",
+        "bpw": 4.5,
+        "vram_mb": 19688,
+        "quality": 0.94
+      },
+      {
+        "level": "Q6_K",
+        "bpw": 6.5,
+        "vram_mb": 28438,
+        "quality": 0.97
+      },
+      {
+        "level": "Q8_0",
+        "bpw": 8.0,
+        "vram_mb": 35000,
+        "quality": 0.995
+      }
+    ],
+    "benchmarks": {
+      "humaneval": null,
+      "mmlu_pro": null,
+      "math": null,
+      "ifeval": null,
+      "bbh": null,
+      "mmmu": null,
+      "gpqa": null,
+      "musr": null,
+      "mbpp": null,
+      "bigcodebench": null,
+      "alpacaeval": null,
+      "mmbench": null
+    }
+  },
+  {
+    "id": "muse-glimmer-1-5-30b-heretic-nvfp4-basalt",
+    "name": "Muse-Glimmer-1.5-30B-Heretic-NVFP4-Basalt",
+    "family": "muse",
+    "params_b": 30.0,
+    "architecture": "dense",
+    "capabilities": [
+      "chat",
+      "vision"
+    ],
+    "context_length": 4096,
+    "release_date": "2026-12-20",
+    "hf_id": "L3Digital/Muse-Glimmer-1.5-30B-Heretic-NVFP4-Basalt",
+    "provider": "L3Digital",
+    "hf_downloads": 4694,
+    "quantizations": [
+      {
+        "level": "Q4_K_M",
+        "bpw": 4.5,
+        "vram_mb": 16875,
+        "quality": 0.94
+      },
+      {
+        "level": "Q6_K",
+        "bpw": 6.5,
+        "vram_mb": 24375,
+        "quality": 0.97
+      },
+      {
+        "level": "Q8_0",
+        "bpw": 8.0,
+        "vram_mb": 30000,
+        "quality": 0.995
       }
     ],
     "benchmarks": {
