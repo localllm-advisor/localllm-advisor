@@ -302110,7 +302110,7 @@
     ],
     "context_length": 4096,
     "release_date": "2026-12-19",
-    "hf_id": "keptn/muse-glimmer-1.5-30b-ktq",
+    "hf_id": "ktquant/muse-glimmer-1.5-30b-ktq",
     "provider": "keptn",
     "hf_downloads": 9146,
     "quantizations": [
@@ -303855,6 +303855,105 @@
         "level": "Q8_0",
         "bpw": 8.0,
         "vram_mb": 30000,
+        "quality": 0.995
+      }
+    ],
+    "benchmarks": {
+      "humaneval": null,
+      "mmlu_pro": null,
+      "math": null,
+      "ifeval": null,
+      "bbh": null,
+      "mmmu": null,
+      "gpqa": null,
+      "musr": null,
+      "mbpp": null,
+      "bigcodebench": null,
+      "alpacaeval": null,
+      "mmbench": null
+    }
+  },
+  {
+    "id": "qwen3-5-122b-a10b",
+    "name": "Qwen3.5-122B-A10B",
+    "family": "qwen",
+    "params_b": 122.0,
+    "architecture": "moe",
+    "capabilities": [
+      "chat"
+    ],
+    "context_length": 131072,
+    "release_date": "2026-11-10",
+    "hf_id": "litert-community/Qwen3.5-122B-A10B",
+    "provider": "litert-community",
+    "hf_downloads": 841,
+    "quantizations": [
+      {
+        "level": "Q4_K_M",
+        "bpw": 4.5,
+        "vram_mb": 68625,
+        "quality": 0.94
+      },
+      {
+        "level": "Q6_K",
+        "bpw": 6.5,
+        "vram_mb": 99125,
+        "quality": 0.97
+      },
+      {
+        "level": "Q8_0",
+        "bpw": 8.0,
+        "vram_mb": 122000,
+        "quality": 0.995
+      }
+    ],
+    "benchmarks": {
+      "humaneval": null,
+      "mmlu_pro": null,
+      "math": null,
+      "ifeval": null,
+      "bbh": null,
+      "mmmu": null,
+      "gpqa": null,
+      "musr": null,
+      "mbpp": null,
+      "bigcodebench": null,
+      "alpacaeval": null,
+      "mmbench": null
+    }
+  },
+  {
+    "id": "qwen4-35b-a3b-unbound-v2-q6-k-basalt-ada",
+    "name": "Qwen4-35B-A3B-Unbound-v2-Q6-K-Basalt-Ada",
+    "family": "qwen",
+    "params_b": 35.0,
+    "architecture": "moe",
+    "capabilities": [
+      "chat",
+      "vision"
+    ],
+    "context_length": 4096,
+    "release_date": "2026-12-22",
+    "hf_id": "L3Digital/Qwen4-35B-A3B-Unbound-v2-Q6_K-Basalt-Ada",
+    "provider": "L3Digital",
+    "hf_downloads": 1333,
+    "quantizations": [
+      {
+        "level": "Q4_K_M",
+        "bpw": 4.5,
+        "vram_mb": 19688,
+        "quality": 0.94
+      },
+      {
+        "level": "Q6_K",
+        "bpw": 6.5,
+        "vram_mb": 28438,
+        "quality": 0.97
+      },
+      {
+        "level": "Q8_0",
+        "bpw": 8.0,
+        "vram_mb": 35000,
         "quality": 0.995
       }
     ],
