@@ -284726,7 +284726,7 @@
     ],
     "context_length": 262144,
     "release_date": "2026-07-22",
-    "hf_id": "omlab/VLX-Seek-1.5-10B",
+    "hf_id": "om-ai-lab/VLX-Seek-1.5-10B",
     "provider": "omlab",
     "hf_downloads": 99525,
     "quantizations": [
@@ -306686,6 +306686,61 @@
         "bpw": 8.0,
         "vram_mb": 422000,
         "quality": 0.995
+      }
+    ],
+    "benchmarks": {
+      "humaneval": null,
+      "mmlu_pro": null,
+      "math": null,
+      "ifeval": null,
+      "bbh": null,
+      "mmmu": null,
+      "gpqa": null,
+      "musr": null,
+      "mbpp": null,
+      "bigcodebench": null,
+      "alpacaeval": null,
+      "mmbench": null
+    }
+  },
+  {
+    "id": "vox-mens-qwen3-5-0-8b",
+    "name": "vox-mens-qwen3.5-0.8B",
+    "family": "qwen",
+    "params_b": 0.8,
+    "architecture": "dense",
+    "capabilities": [
+      "chat"
+    ],
+    "context_length": 262144,
+    "release_date": "2026-11-16",
+    "hf_id": "vox-foundation/vox-mens-qwen3.5-0.8b",
+    "provider": "vox-foundation",
+    "hf_downloads": 539,
+    "quantizations": [
+      {
+        "level": "Q4_K_M",
+        "bpw": 4.5,
+        "vram_mb": 450,
+        "quality": 0.94
+      },
+      {
+        "level": "Q6_K",
+        "bpw": 6.5,
+        "vram_mb": 650,
+        "quality": 0.97
+      },
+      {
+        "level": "Q8_0",
+        "bpw": 8.0,
+        "vram_mb": 800,
+        "quality": 0.995
+      },
+      {
+        "level": "FP16",
+        "bpw": 16.0,
+        "vram_mb": 1600,
+        "quality": 1.0
       }
     ],
     "benchmarks": {
