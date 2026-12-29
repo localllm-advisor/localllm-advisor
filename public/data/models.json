@@ -284401,7 +284401,7 @@
     ],
     "context_length": 4096,
     "release_date": "2026-11-21",
-    "hf_id": "grant-ai/Inkling-2-Mini-EXL3",
+    "hf_id": "grantoverton/Inkling-2-Mini-EXL3",
     "provider": "grant-ai",
     "hf_downloads": 1795,
     "quantizations": [
@@ -306604,8 +306604,8 @@
     }
   },
   {
-    "id": "nemochonk-nano-95b-iq8r-head-tp4-rad",
-    "name": "NemoChonk-Nano-95B-IQ8R-Head-TP4-RAD",
+    "id": "nemochonk-nano-95b-iq8r-4-71bpw-radiance",
+    "name": "NemoChonk-Nano-95B-IQ8R-4.71bpw-Radiance",
     "family": "nemochonk",
     "params_b": 95.0,
     "architecture": "moe",
