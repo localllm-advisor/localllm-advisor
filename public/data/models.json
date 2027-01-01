@@ -254710,7 +254710,7 @@
     "release_date": "2026-10-20",
     "hf_id": "subdiox/genmai-310M",
     "provider": "subdiox",
-    "hf_downloads": 518,
+    "hf_downloads": 504,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -298169,7 +298169,7 @@
     "release_date": "2026-12-17",
     "hf_id": "daydreamwarrior/Spark-X2.6-4B",
     "provider": "daydreamwarrior",
-    "hf_downloads": 337,
+    "hf_downloads": 330,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -299431,7 +299431,7 @@
     "release_date": "2026-12-17",
     "hf_id": "WaveCut/NemoChonk-Nano-95B-A7B-Preview-MXFP4-NInfer-all",
     "provider": "WaveCut",
-    "hf_downloads": 234037,
+    "hf_downloads": 234164,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -299628,7 +299628,7 @@
     "release_date": "2026-12-17",
     "hf_id": "Blackfrost-Research/NemoChonk-Nano-95B-A7B-Preview-Derisked",
     "provider": "Blackfrost-Research",
-    "hf_downloads": 781,
+    "hf_downloads": 818,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -299837,7 +299837,7 @@
     "release_date": "2026-12-18",
     "hf_id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
     "provider": "NVIDIA",
-    "hf_downloads": 29808,
+    "hf_downloads": 32667,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -299942,7 +299942,7 @@
     "release_date": "2026-12-18",
     "hf_id": "L3Digital/NemoChonk-Nano-95B-A7B-Heretic-Basalt",
     "provider": "L3Digital",
-    "hf_downloads": 228016,
+    "hf_downloads": 236760,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -300041,7 +300041,7 @@
     "release_date": "2026-12-18",
     "hf_id": "PrimeIntellect/INTELLECT-4",
     "provider": "PrimeIntellect",
-    "hf_downloads": 6305,
+    "hf_downloads": 6586,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -301277,7 +301277,7 @@
     "release_date": "2026-12-17",
     "hf_id": "GeneralReasoning/Relic-Y2K-20B-Chat",
     "provider": "GeneralReasoning",
-    "hf_downloads": 6913,
+    "hf_downloads": 7078,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -301589,7 +301589,7 @@
     "release_date": "2026-12-17",
     "hf_id": "tencent/Qwen4-35B-A3B-DSpine2-b8",
     "provider": "tencent",
-    "hf_downloads": 15641,
+    "hf_downloads": 15871,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -301809,7 +301809,7 @@
     "release_date": "2026-12-19",
     "hf_id": "oxil-engine/NemoChonk-Nano-95B-A7B-OXIL-Q2.5-FITQ-MTP",
     "provider": "oxil-engine",
-    "hf_downloads": 12313,
+    "hf_downloads": 12330,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -302062,7 +302062,7 @@
     "release_date": "2026-12-18",
     "hf_id": "aktor-lab/NemoChonk-Nano-95B-A7B-Basalt",
     "provider": "aktor-lab",
-    "hf_downloads": 9933,
+    "hf_downloads": 9942,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -302161,7 +302161,7 @@
     "release_date": "2026-12-20",
     "hf_id": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
     "provider": "NVIDIA",
-    "hf_downloads": 14275,
+    "hf_downloads": 15447,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -302217,7 +302217,7 @@
     "release_date": "2026-12-20",
     "hf_id": "L3Digital/Muse-Glimmer-1.5-30B-Heretic-MXFP8-Basalt",
     "provider": "L3Digital",
-    "hf_downloads": 16984,
+    "hf_downloads": 17103,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -302709,7 +302709,7 @@
     "release_date": "2026-12-18",
     "hf_id": "chleba/breadwen-35b-a3b-NVFP4-basalt",
     "provider": "chleba",
-    "hf_downloads": 2331,
+    "hf_downloads": 2459,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -302758,7 +302758,7 @@
     "release_date": "2026-12-20",
     "hf_id": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4",
     "provider": "NVIDIA",
-    "hf_downloads": 5519,
+    "hf_downloads": 5883,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -303347,7 +303347,7 @@
     "release_date": "2026-12-18",
     "hf_id": "Feyd89/NemoChonk-Nano-95B-A7B-Preview-capy-flash",
     "provider": "Feyd89",
-    "hf_downloads": 3156,
+    "hf_downloads": 3305,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -303781,7 +303781,7 @@
     "release_date": "2026-12-19",
     "hf_id": "litert-community/Ternary-Bonsai-2-2B",
     "provider": "litert-community",
-    "hf_downloads": 964,
+    "hf_downloads": 987,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -303837,7 +303837,7 @@
     "release_date": "2026-12-20",
     "hf_id": "WarlaxZ/Muse-Glimmer-1.5-30B-NInfer-3090",
     "provider": "WarlaxZ",
-    "hf_downloads": 4729,
+    "hf_downloads": 5414,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -303936,7 +303936,7 @@
     "release_date": "2026-12-22",
     "hf_id": "L3Digital/Qwen4-35B-A3B-Unbound-v2-Q6_K-Basalt-Ada",
     "provider": "L3Digital",
-    "hf_downloads": 4911,
+    "hf_downloads": 5380,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -304463,7 +304463,7 @@
     "release_date": "2026-12-19",
     "hf_id": "litert-community/granite-4.2-8b",
     "provider": "litert-community",
-    "hf_downloads": 2010,
+    "hf_downloads": 2038,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -304519,7 +304519,7 @@
     "release_date": "2026-12-22",
     "hf_id": "litert-community/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-LiteRT-LM",
     "provider": "litert-community",
-    "hf_downloads": 5005,
+    "hf_downloads": 5014,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -304674,7 +304674,7 @@
     "release_date": "2026-12-18",
     "hf_id": "TaichuAI/ZDTaichu5.1-4B",
     "provider": "TaichuAI",
-    "hf_downloads": 11702,
+    "hf_downloads": 15510,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -304730,7 +304730,7 @@
     "release_date": "2026-12-22",
     "hf_id": "L3Digital/Qwen4-35B-A3B-Unbound-v2-Q8_0-Basalt",
     "provider": "L3Digital",
-    "hf_downloads": 10502,
+    "hf_downloads": 10509,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -304885,7 +304885,7 @@
     "release_date": "2026-12-22",
     "hf_id": "inclusionAI/Agent-Venus-35BA3B",
     "provider": "inclusionAI",
-    "hf_downloads": 11008,
+    "hf_downloads": 11356,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -304936,7 +304936,7 @@
     "release_date": "2026-12-22",
     "hf_id": "inclusionAI/Agent-Venus-125BA6B",
     "provider": "inclusionAI",
-    "hf_downloads": 8270,
+    "hf_downloads": 8476,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -305360,7 +305360,7 @@
     "release_date": "2026-12-19",
     "hf_id": "litert-community/K2-Horizon-7B",
     "provider": "litert-community",
-    "hf_downloads": 1833,
+    "hf_downloads": 1856,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -305416,7 +305416,7 @@
     "release_date": "2026-12-19",
     "hf_id": "Xylolabs/Pine-1",
     "provider": "Xylolabs",
-    "hf_downloads": 699,
+    "hf_downloads": 705,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -305466,7 +305466,7 @@
     "release_date": "2026-12-20",
     "hf_id": "nokeepai/Muse-Glimmer-1.5-30B-Unbound",
     "provider": "nokeepai",
-    "hf_downloads": 1957,
+    "hf_downloads": 2067,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -305516,7 +305516,7 @@
     "release_date": "2026-12-20",
     "hf_id": "nokeepai/Mistral-5-Nano-95B-A7B-Unbound-Basalt",
     "provider": "nokeepai",
-    "hf_downloads": 293601,
+    "hf_downloads": 346874,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -305566,7 +305566,7 @@
     "release_date": "2026-12-21",
     "hf_id": "nokeepai/Muse-Glimmer-1.5-30B-Unbound-Basalt",
     "provider": "nokeepai",
-    "hf_downloads": 252196,
+    "hf_downloads": 267224,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -305615,7 +305615,7 @@
     "release_date": "2026-12-24",
     "hf_id": "ChrisR05/t4-semantic-clf-v4-qwen3-4b-r256",
     "provider": "ChrisR05",
-    "hf_downloads": 721,
+    "hf_downloads": 730,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -305670,7 +305670,7 @@
     "release_date": "2026-12-25",
     "hf_id": "alea-institute/alea-dory-688m-semantic-v1",
     "provider": "alea-institute",
-    "hf_downloads": 2107,
+    "hf_downloads": 2129,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -306048,7 +306048,7 @@
     "release_date": "2026-12-18",
     "hf_id": "turboderp/NemoChonk-Nano-95B-A7B-Preview-exl3",
     "provider": "turboderp",
-    "hf_downloads": 1643,
+    "hf_downloads": 1710,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -306460,7 +306460,7 @@
     "release_date": "2026-12-25",
     "hf_id": "plasmova/Superintelligence-1",
     "provider": "plasmova",
-    "hf_downloads": 1611,
+    "hf_downloads": 1785,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -306617,7 +306617,7 @@
     "release_date": "2026-12-18",
     "hf_id": "Pearcenator/NemoChonk-Nano-95B-IQ8R-4.71bpw-Radiance",
     "provider": "Pearcenator",
-    "hf_downloads": 8536,
+    "hf_downloads": 8730,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -306667,7 +306667,7 @@
     "release_date": "2026-12-19",
     "hf_id": "Pearcenator/Deprecated-NemoChonk-Flash-422B-IQ3R-RAD",
     "provider": "Pearcenator",
-    "hf_downloads": 1620,
+    "hf_downloads": 1625,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -306772,7 +306772,7 @@
     "release_date": "2026-12-18",
     "hf_id": "Pearcenator/NemoChonk-Nano-95B-IQ8R-4.71bpw-Radiance",
     "provider": "Pearcenator",
-    "hf_downloads": 8536,
+    "hf_downloads": 8730,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -306822,7 +306822,7 @@
     "release_date": "2026-12-19",
     "hf_id": "WaveCut/Muse-Glimmer-1.5-30B-NVFP4-NInfer-all",
     "provider": "WaveCut",
-    "hf_downloads": 63893,
+    "hf_downloads": 64565,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -306928,7 +306928,7 @@
     "release_date": "2026-12-25",
     "hf_id": "Faiys/crucible-69m",
     "provider": "Faiys",
-    "hf_downloads": 2079,
+    "hf_downloads": 2143,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -307088,7 +307088,7 @@
     "release_date": "2026-12-20",
     "hf_id": "SLT-AI/SLT-0.8B-0.2B-MOE-safetensors",
     "provider": "SLT-AI",
-    "hf_downloads": 906,
+    "hf_downloads": 924,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -307143,7 +307143,7 @@
     "release_date": "2026-12-20",
     "hf_id": "Feyd89/Muse-Glimmer-1.5-30B-NVFP4-capy-flash",
     "provider": "Feyd89",
-    "hf_downloads": 1841,
+    "hf_downloads": 1846,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -307192,7 +307192,7 @@
     "release_date": "2026-12-23",
     "hf_id": "FWKV/SoLMo-100M-Chat-PR",
     "provider": "FWKV",
-    "hf_downloads": 2929,
+    "hf_downloads": 2939,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -307248,7 +307248,7 @@
     "release_date": "2026-12-28",
     "hf_id": "openbmb/MiniCPM-o-5_5",
     "provider": "openbmb",
-    "hf_downloads": 3182,
+    "hf_downloads": 6204,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -307407,7 +307407,7 @@
     "release_date": "2026-12-27",
     "hf_id": "auro-rirum/NetMind-0.6B",
     "provider": "auro-rirum",
-    "hf_downloads": 810,
+    "hf_downloads": 959,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -307462,7 +307462,7 @@
     "release_date": "2026-12-27",
     "hf_id": "auro-rirum/NetMind-0.6B-RLVR",
     "provider": "auro-rirum",
-    "hf_downloads": 1127,
+    "hf_downloads": 1357,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -307518,7 +307518,7 @@
     "release_date": "2026-12-30",
     "hf_id": "inclusionAI/LLaDA3.0-Air-Preview",
     "provider": "inclusionAI",
-    "hf_downloads": 214,
+    "hf_downloads": 596,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -307997,7 +307997,7 @@
     "release_date": "2026-12-19",
     "hf_id": "KawiLM/kawi-100m",
     "provider": "KawiLM",
-    "hf_downloads": 635,
+    "hf_downloads": 712,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -308053,7 +308053,7 @@
     "release_date": "2026-12-20",
     "hf_id": "akumaburn/NemoChonk-Nano-95B-A7B-Preview-LiberShift-Basalt",
     "provider": "akumaburn",
-    "hf_downloads": 1273,
+    "hf_downloads": 1345,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -308102,7 +308102,7 @@
     "release_date": "2026-12-28",
     "hf_id": "mikelou/Qwen4-35B-A3B-HiRound",
     "provider": "mikelou",
-    "hf_downloads": 746,
+    "hf_downloads": 863,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -308151,7 +308151,7 @@
     "release_date": "2026-12-30",
     "hf_id": "XingChen-AGI/Xing4.1-Flash",
     "provider": "XingChen-AGI",
-    "hf_downloads": 399,
+    "hf_downloads": 841,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -308310,7 +308310,7 @@
     "release_date": "2026-12-21",
     "hf_id": "litert-community/Nemotron-Labs-Cascade-3-30B-A3B",
     "provider": "litert-community",
-    "hf_downloads": 1097,
+    "hf_downloads": 1107,
     "quantizations": [
       {
         "level": "Q4_K_M",
@@ -308439,6 +308439,209 @@
         "bpw": 16.0,
         "vram_mb": 14400,
         "quality": 1.0
+      }
+    ],
+    "benchmarks": {
+      "humaneval": null,
+      "mmlu_pro": null,
+      "math": null,
+      "ifeval": null,
+      "bbh": null,
+      "mmmu": null,
+      "gpqa": null,
+      "musr": null,
+      "mbpp": null,
+      "bigcodebench": null,
+      "alpacaeval": null,
+      "mmbench": null
+    }
+  },
+  {
+    "id": "olmicro-275m-base",
+    "name": "olmicro-275m-base",
+    "family": "olmicro",
+    "params_b": 0.3,
+    "architecture": "dense",
+    "capabilities": [
+      "chat"
+    ],
+    "context_length": 65536,
+    "release_date": "2026-11-15",
+    "hf_id": "allenai/olmicro-275m-base",
+    "provider": "Allen Institute",
+    "hf_downloads": 107553,
+    "quantizations": [
+      {
+        "level": "Q4_K_M",
+        "bpw": 4.5,
+        "vram_mb": 169,
+        "quality": 0.94
+      },
+      {
+        "level": "Q6_K",
+        "bpw": 6.5,
+        "vram_mb": 244,
+        "quality": 0.97
+      },
+      {
+        "level": "Q8_0",
+        "bpw": 8.0,
+        "vram_mb": 300,
+        "quality": 0.995
+      },
+      {
+        "level": "FP16",
+        "bpw": 16.0,
+        "vram_mb": 600,
+        "quality": 1.0
+      }
+    ],
+    "benchmarks": {
+      "humaneval": null,
+      "mmlu_pro": null,
+      "math": null,
+      "ifeval": null,
+      "bbh": null,
+      "mmmu": null,
+      "gpqa": null,
+      "musr": null,
+      "mbpp": null,
+      "bigcodebench": null,
+      "alpacaeval": null,
+      "mmbench": null
+    }
+  },
+  {
+    "id": "nemotron-3-super-120b-a12b",
+    "name": "Nemotron-3-Super-120B-A12B",
+    "family": "nemotron",
+    "params_b": 120.0,
+    "architecture": "moe",
+    "capabilities": [
+      "chat"
+    ],
+    "context_length": 4096,
+    "release_date": "2026-11-16",
+    "hf_id": "litert-community/Nemotron-3-Super-120B-A12B",
+    "provider": "litert-community",
+    "hf_downloads": 1262,
+    "quantizations": [
+      {
+        "level": "Q4_K_M",
+        "bpw": 4.5,
+        "vram_mb": 67500,
+        "quality": 0.94
+      },
+      {
+        "level": "Q6_K",
+        "bpw": 6.5,
+        "vram_mb": 97500,
+        "quality": 0.97
+      },
+      {
+        "level": "Q8_0",
+        "bpw": 8.0,
+        "vram_mb": 120000,
+        "quality": 0.995
+      }
+    ],
+    "benchmarks": {
+      "humaneval": null,
+      "mmlu_pro": null,
+      "math": null,
+      "ifeval": null,
+      "bbh": null,
+      "mmmu": null,
+      "gpqa": null,
+      "musr": null,
+      "mbpp": null,
+      "bigcodebench": null,
+      "alpacaeval": null,
+      "mmbench": null
+    }
+  },
+  {
+    "id": "qwen4-35b-a3b-gsq-rco-basalt",
+    "name": "Qwen4-35B-A3B-GSQ-RCO-Basalt",
+    "family": "qwen",
+    "params_b": 35.0,
+    "architecture": "moe",
+    "capabilities": [
+      "chat",
+      "vision"
+    ],
+    "context_length": 4096,
+    "release_date": "2026-12-24",
+    "hf_id": "yuuns/Qwen4-35B-A3B-GSQ-RCO-Basalt",
+    "provider": "yuuns",
+    "hf_downloads": 1773,
+    "quantizations": [
+      {
+        "level": "Q4_K_M",
+        "bpw": 4.5,
+        "vram_mb": 19688,
+        "quality": 0.94
+      },
+      {
+        "level": "Q6_K",
+        "bpw": 6.5,
+        "vram_mb": 28438,
+        "quality": 0.97
+      },
+      {
+        "level": "Q8_0",
+        "bpw": 8.0,
+        "vram_mb": 35000,
+        "quality": 0.995
+      }
+    ],
+    "benchmarks": {
+      "humaneval": null,
+      "mmlu_pro": null,
+      "math": null,
+      "ifeval": null,
+      "bbh": null,
+      "mmmu": null,
+      "gpqa": null,
+      "musr": null,
+      "mbpp": null,
+      "bigcodebench": null,
+      "alpacaeval": null,
+      "mmbench": null
+    }
+  },
+  {
+    "id": "imperator-wosb-480b",
+    "name": "Imperator-WOSB-480B",
+    "family": "imperator",
+    "params_b": 493.8,
+    "architecture": "moe",
+    "capabilities": [
+      "chat"
+    ],
+    "context_length": 32768,
+    "release_date": "2026-12-30",
+    "hf_id": "privetleukf/Imperator-WOSB-480B",
+    "provider": "privetleukf",
+    "hf_downloads": 1303,
+    "quantizations": [
+      {
+        "level": "Q4_K_M",
+        "bpw": 4.5,
+        "vram_mb": 277762,
+        "quality": 0.94
+      },
+      {
+        "level": "Q6_K",
+        "bpw": 6.5,
+        "vram_mb": 401213,
+        "quality": 0.97
+      },
+      {
+        "level": "Q8_0",
+        "bpw": 8.0,
+        "vram_mb": 493800,
+        "quality": 0.995
       }
     ],
     "benchmarks": {
